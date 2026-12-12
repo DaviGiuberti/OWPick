@@ -4,6 +4,101 @@ Todas as mudanças relevantes de versão são documentadas aqui.
 
 ---
 
+## [v1.2.19] — 2026-12-12
+
+Entra o **Hudson**, DPS novo da Season 6, com counters, sinergias, regras de
+dupla, templates e ícone de ban. As **stats de meta** passam a sair de um
+estimador de **Mestre + Grão-Mestre** que pesa cada fonte pelo que os dados
+justificam e dá prioridade ao dado mais recente: some o ruído de começo de
+patch (winrates de 0% e 100% por mapa). O `coletar_stats2` ganhou duas
+correções: o Watchpoint: Grímsvötn, que desde a v1.2.16 recebia os dados de todos
+os mapas, e o regex que fazia o herói seguinte a um `-1` perder o dado.
+
+### Novo DPS: Hudson
+
+- **Classes de dupla** (definidas pelo autor, `data/dps_duo_rules.json`): dano
+  **Médio**, estilo **Flex** e **flanker**, as mesmas do Genji. Ele entra nas
+  regras por tank inimigo da coluna DUO como qualquer DPS.
+- **Mercy**: `Y(Mercy, Hudson) = −2` na escala do DPS prioritário; ele fica fora
+  da lista de prioritários.
+- **Counters** (pesquisa, `heroes enemy.xlsx` → `counters.csv`), contra os outros
+  54: *counter rating* do counterwatch.gg na Season 6 (16.746 partidas), com os
+  limiares calibrados na D.Mon. O Hudson **pune** Wrecking Ball (−2, único ±2), D.Va,
+  Zarya, Soldier: 76, Jetpack Cat, Mercy, Mauga, Echo, Hazard e Doctrine (−1), e
+  **sofre** com Symmetra, Brigitte, Shion, Moira, D.Mon, Sombra, Junkrat, Kiriko e
+  Reinhardt (+1). Nenhum guia teve as 2 fontes exigidas para mover um valor.
+- **Sinergias** (`heroes ally.xlsx` → `synergies.csv`) **só contra Tanks e
+  Suportes**. O bloco DPS × DPS fica vazio (a dupla é a coluna DUO). +1 com Zarya,
+  Winston, Reinhardt, Sombra, Ana, Lifeweaver e Moira (dado de dupla), Kiriko e Lúcio
+  (um guia só, confiança baixa). Sem evidência: a média dos DPS de perfil mais
+  próximo (Venture, Shion, Genji, Reaper, Vendetta).
+- **Templates do lineup**: o recorte 2K saiu de um replay do OBS (mediana de ~90
+  frames da tela de seleção), e o 720p foi reduzido com LANCZOS para 41×41. **Ícone
+  de ban**: o retrato oficial (OverFast), pelo processo de sempre.
+- **Stats** nos 30 mapas como DPS (ver abaixo).
+
+Detalhes, fontes e valores de menor confiança em DOCUMENTACAO.md ("Tabela do
+Hudson"). Testes: `tests/test_hudson.py` (novo, 102 testes).
+
+### Stats de meta: Mestre + GM com estimador bayesiano
+
+A página de rates da Blizzard só mostra dados desde o início do patch mais
+recente, e o patch de correção de 11/12 zerou a janela: em 12/12 havia ~1,5 dia
+de dados. Por mapa em GM, a coleta crua tinha 204 winrates de 0% e 108 de 100%.
+
+- **Novo `tools/coletar_stats3.py`** (é o que publica o `stats_inputs.csv`): baixa
+  Mestre, GM e todos os ranks da região-alvo (Americas) e Mestre/GM de Europa e
+  Ásia, guarda cada coleta em **`data/stats_history/`** (uma por patch e região,
+  JSON com um mapa por linha) e estima pelo **novo `tools/stats_bayes.py`**. O
+  início do patch é lido das patch notes oficiais.
+- **O modelo**: winrate = força do herói no alto rank + efeito do mapa. O ruído de
+  cada número (que depende de quanto o mapa é jogado no tier e da pickrate do
+  herói), o quanto o alto rank se afasta de todos os ranks e a **deriva** de cada
+  fonte auxiliar (patch anterior, outra região) saem dos próprios dados, por
+  máxima verossimilhança. Patch anterior perde peso com a idade (meia-vida de 28
+  dias), e uma fonte que destoa num herói (buff/nerf) perde peso só nele.
+- **Pesos hoje**: no nível do herói, todos os ranks 42%, Mestre+GM atual 25%,
+  Europa+Ásia 31%, Season 5 2,5%. A Europa tem hoje só diferença de ruído em
+  relação às Américas e pesa 26%; a Ásia joga diferente e o próprio ajuste a reduz
+  a 5%. O dado **por mapa** de Mestre+GM pesa 1,8% em média. Esse peso cresce
+  sozinho à medida que o patch acumula partidas.
+- **Resultado**: nenhuma célula vazia; winrates entre 35,7% e 60,1%; desvio por
+  role de 3,0–4,1 pp (o GM cru tinha 27–29 pp); incerteza mediana ±1,35 pp;
+  pickrates somando 100/200/200 por mapa. Ex.: Hanzo em Circuit Royal, GM cru 0% →
+  52,8%.
+- O histórico já traz a Season 5 (reconstruída do CSV da v1.2.18) e as coletas de
+  12/12 das três regiões. A pasta **não** entra no executável. Commite-a junto com o
+  CSV.
+
+Modelo, validação e passo a passo em DOCUMENTACAO.md ("Stats de meta").
+
+### Correções no `coletar_stats2`
+
+- **Watchpoint: Grímsvötn**: a Blizzard chama o mapa de `grimsvotn`, e um slug
+  desconhecido cai **em silêncio** no agregado de todos os mapas. Da v1.2.16 à
+  v1.2.18, as linhas do Grímsvötn no `stats_inputs.csv` eram cópia dos dados
+  gerais. Novo `BLIZZARD_SLUGS` no `build_url`.
+- **Herói sem dados (`-1`)**: o regex não aceitava número negativo, e o nome
+  "engolia" o bloco seguinte (a Ashe perdia o dado nos mapas em que a Anran vinha
+  com `-1`). Agora o `-1` vira célula vazia e o vizinho fica intacto.
+
+### Testes
+
+- Novos: `tests/test_stats_bayes.py` (18; mundo sintético com a verdade conhecida:
+  o estimador erra ~4× menos que o GM cru, recupera o ruído, e cobre recência,
+  região e robustez) e `tests/test_coletar_stats3.py` (19; servidor falso da
+  Blizzard, sem rede, mais os invariantes do CSV e do histórico publicados).
+- Reescritos: os testes de stats de `test_dmon.py`, `test_doctrine.py` e
+  `test_suportes.py` ainda esperavam stats vazias ou zeradas, o que deixou de ser
+  verdade com os dados reais da v1.2.17 (5 falhavam). Contagens e classes
+  atualizadas em `test_utils.py`, `test_duo.py` e `test_scoring.py`.
+- Suíte: 696 passaram, 1 pulado, 4 xfailed.
+
+> O filtro de mapas da Blizzard tem o **Aatlis** (Flashpoint), que o projeto não
+> tem. O `coletar_stats3` avisa e ignora; adicionar o mapa fica para outra versão.
+
+---
+
 ## [v1.2.18] — 2026-11-13
 
 O Doctrine e a Sombra Suporte passam a ter counters contra todos os heróis, e a

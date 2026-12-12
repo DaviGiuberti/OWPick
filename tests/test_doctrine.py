@@ -207,25 +207,31 @@ def test_counters_ancorados_na_pesquisa(heroi, valor):
 
 
 # ---------------------------------------------------------------------------
-# Stats: presente nos 30 mapas, sem dados
+# Stats: presente nos 30 mapas (dados reais desde a coleta da v1.2.17)
 # ---------------------------------------------------------------------------
-def test_stats_vazias_nos_29_mapas():
+def test_stats_nos_30_mapas():
+    """Uma linha por mapa, como SUP. Os números mudam a cada coleta, então só se
+    fixa o formato: numérico entre 0 e 100 ou célula vazia (ausência de dado)."""
     df = _repo_stats()
     meus = df[df["hero"] == HERO]
     assert len(meus) == len(heroes.get_map_names())
     assert set(meus["role"]) == {ROLE}
-    assert all(pd.isna(v) for v in meus["winrate"])
-    assert all(pd.isna(v) for v in meus["pickrate"])
+    for col in ("winrate", "pickrate"):
+        assert all(pd.isna(v) or 0.0 <= float(v) <= 100.0 for v in meus[col]), col
 
 
 def test_stats_vazias_nao_mexem_na_regua_dos_suportes():
     """Célula vazia = ausência de dado: o Doctrine não ganha MetaStrength e a
     média/desvio dos suportes fica idêntica à de um CSV sem as linhas dele (ao
-    contrário do winrate 0, que comprimiria o z-score da role)."""
-    df = _repo_stats()
+    contrário do winrate 0, que comprimiria o z-score da role). Cenário montado
+    sobre o CSV real: as linhas dele são esvaziadas (o estado da v1.2.16)."""
+    df = _repo_stats().copy()
+    meus = df["hero"] == HERO
+    df.loc[meus, "winrate"] = float("nan")
+    df.loc[meus, "pickrate"] = float("nan")
     for mapa in ("Ilios", "Route 66", "Busan"):
         com = scoring.load_meta_strength(df, mapa)
-        sem = scoring.load_meta_strength(df[df["hero"] != HERO], mapa)  # pyright: ignore[reportArgumentType]
+        sem = scoring.load_meta_strength(df[~meus], mapa)  # pyright: ignore[reportArgumentType]
         assert KEY not in com
         assert com == sem
 

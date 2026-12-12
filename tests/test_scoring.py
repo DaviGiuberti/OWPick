@@ -298,6 +298,7 @@ _MERCY_Y: dict[str, float] = {
             "Anran",
             "Bastion",
             "Genji",
+            "Hudson",  # v1.2.19
             "Junkrat",
             "Mei",
             "Reaper",

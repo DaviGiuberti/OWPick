@@ -1,5 +1,5 @@
 """
-coletar_stats2.py  –  v1.0
+coletar_stats2.py  –  v1.1
 ==========================
 Scraper ALTERNATIVO de winrate/pickrate por mapa, coletado direto do site
 OFICIAL da Blizzard (não do owtics.gg usado por `coletar_stats.py`):
@@ -26,7 +26,8 @@ uma entrada por herói, no formato (após des-escapar as entidades HTML):
 
 Cada entrada aparece DUAS vezes na página (SSR + hidratação do cliente); a
 des-duplicação é feita por nome (os valores são idênticos). O projeto usa apenas
-`winrate` e `pickrate` — `banrate` é ignorado.
+`winrate` e `pickrate` — `banrate` é ignorado. Herói sem dados no mapa/tier vem
+com `-1` nos três campos e sai como célula VAZIA no CSV (nunca -1 nem 0).
 
 Estratégia (robusta a pequenas mudanças de layout):
   1. Baixa o HTML da página (GET com User-Agent de navegador).
@@ -122,20 +123,30 @@ USER_AGENT = (
 
 # Regex do bloco de dados de cada herói, aplicado sobre o HTML JÁ DES-ESCAPADO.
 # Ex.: "cells":{"name":"D.Va","winrate":57.8,"pickrate":12.4,"banrate":3.1}
-# O nome é capturado de forma preguiçosa até a próxima chave para tolerar nomes
-# com pontuação ("D.Va", "Soldier: 76", "Wrecking Ball", "Lúcio").
+# O nome vai até a próxima aspa ([^"]*), o que tolera pontuação ("D.Va",
+# "Soldier: 76", "Wrecking Ball", "Lúcio") sem nunca atravessar para o bloco
+# seguinte. Os números aceitam sinal: a Blizzard marca herói SEM DADOS no
+# mapa/tier com -1 (ex.: "cells":{"name":"Anran","winrate":-1,"pickrate":-1,...}).
+# Até a v1.2.18 o nome era casado de forma preguiçosa (.*?) e os números sem
+# sinal: o -1 não casava, o nome "engolia" o bloco do herói seguinte e esse
+# herói (a Ashe, logo depois da Anran) perdia os dados do mapa.
 _CELL_RE = re.compile(
-    r'"cells":\{"name":"(?P<name>.*?)",'
-    r'"winrate":(?P<winrate>[0-9.]+),'
-    r'"pickrate":(?P<pickrate>[0-9.]+)'
+    r'"cells":\{"name":"(?P<name>[^"]*)",'
+    r'"winrate":(?P<winrate>-?[0-9.]+),'
+    r'"pickrate":(?P<pickrate>-?[0-9.]+)'
 )
 
 # ─────────────────────────────────────────────────────────────────────────────
 #  Heróis e mapas — fonte única: owpick.core.heroes
 # ─────────────────────────────────────────────────────────────────────────────
-# Mapas competitivos (nome, slug, modo). O slug do projeto já bate com o slug
-# usado pela Blizzard (ex.: "watchpoint-gibraltar", "kings-row", "paraiso").
+# Mapas competitivos (nome, slug, modo). O slug do projeto bate com o slug usado
+# pela Blizzard (ex.: "watchpoint-gibraltar", "kings-row", "paraiso") — com UMA
+# exceção, traduzida em BLIZZARD_SLUGS: a Blizzard chama o Watchpoint: Grímsvötn
+# só de "grimsvotn". Um slug desconhecido NÃO dá erro: a página cai em silêncio no
+# agregado "All Maps". Foi o que aconteceu da v1.2.16 à v1.2.18 — as linhas do
+# Grímsvötn no stats_inputs.csv eram cópia dos dados de todos os mapas.
 MAPS: list[tuple[str, str, str]] = heroes.MAPS_DATA
+BLIZZARD_SLUGS: dict[str, str] = {"watchpoint-grimsvotn": "grimsvotn"}
 
 # Função canônica de normalização de nomes (fonte única).
 slugify = heroes.normalize_hero_name
@@ -176,9 +187,10 @@ def fmt(value: float | None) -> str:
 
 
 def build_url(slug: str, region: str, tier: str) -> str:
-    """Monta a URL da página de rates da Blizzard para um mapa."""
+    """Monta a URL da página de rates da Blizzard para um mapa (slug do projeto)."""
+    blizzard_slug = BLIZZARD_SLUGS.get(slug, slug)
     return (
-        f"{BASE_URL}?input=PC&map={slug}&region={region}"
+        f"{BASE_URL}?input=PC&map={blizzard_slug}&region={region}"
         f"&role=All&rq=1&tier={tier}"
     )
 
@@ -200,13 +212,25 @@ def fetch_html(url: str) -> str | None:
         return None
 
 
+def rate_or_none(raw: str) -> float | None:
+    """Converte um rate da Blizzard; negativo (-1 = "sem dados") vira `None`.
+
+    `None` é gravado como célula VAZIA no CSV — a ausência de dado que
+    `load_meta_strength` descarta. Gravar o -1 (ou um 0) contaminaria a média e
+    o desvio da role.
+    """
+    value = safe_float(raw)
+    return None if value is None or value < 0 else value
+
+
 def parse_stats(page_html: str) -> dict[str, dict]:
     """Extrai {nome_da_blizzard: {winrate, pickrate}} do HTML da página.
 
     Des-escapa as entidades HTML e casa cada bloco `"cells":{...}`. Cada entrada
     aparece duplicada na página (SSR + hidratação) — a des-duplicação é natural,
     pois usamos um dict por nome (valores idênticos). Retorna {} se o layout não
-    for reconhecido (nenhum bloco encontrado).
+    for reconhecido (nenhum bloco encontrado). Herói marcado pela Blizzard como
+    sem dados (-1) entra com `None` nos dois campos.
     """
     unescaped = html.unescape(page_html)
     result: dict[str, dict] = {}
@@ -215,8 +239,8 @@ def parse_stats(page_html: str) -> dict[str, dict]:
         if not name or len(name) < 2:
             continue
         result[name] = {
-            "winrate": safe_float(m.group("winrate")),
-            "pickrate": safe_float(m.group("pickrate")),
+            "winrate": rate_or_none(m.group("winrate")),
+            "pickrate": rate_or_none(m.group("pickrate")),
         }
     return result
 

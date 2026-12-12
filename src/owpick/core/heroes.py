@@ -26,6 +26,7 @@ HEROES_ROLES: dict[str, list[str]] = {
         "Freja",
         "Genji",
         "Hanzo",
+        "Hudson",
         "Junkrat",
         "Mei",
         "Pharah",

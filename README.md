@@ -62,6 +62,8 @@ OWPick/
 │
 ├── tools/                   # Ferramentas de desenvolvimento (fora do app)
 │   ├── coletar_stats.py     # Scraper externo → data/stats_inputs.csv
+│   ├── coletar_stats3.py    # Publica data/stats_inputs.csv (Mestre + GM, estimador bayesiano)
+│   ├── stats_bayes.py       # O estimador (winrate/pickrate por mapa com recência)
 │   ├── xlsx_to_csv.py       # Converte as matrizes .xlsx (edição) → .csv (runtime)
 │   ├── enemy_mult.py        # Diagnóstico de threat weight (consumidor do core)
 │   ├── bump.py              # Sincroniza version.txt + CHANGELOG p/ release
@@ -79,6 +81,7 @@ OWPick/
 │   ├── heroes ally.xlsx     # Fonte de EDIÇÃO das sinergias (não empacotada)
 │   ├── heroes enemy.xlsx    # Fonte de EDIÇÃO dos counters (não empacotada)
 │   ├── layouts/ow_hero_select.json  # Layout de captura versionado
+│   ├── stats_history/       # Coletas da Blizzard por patch/região (histórico; não empacotado)
 │   └── stats_inputs.csv     # Winrate/pickrate por mapa (fonte do MetaStrength)
 │
 ├── packaging/               # Build e distribuição
@@ -190,7 +193,7 @@ RANK  | HERO               |    META |      CTR |    SYN |    TOTAL
 |---|---|
 | `2` + ENTER | Alterar Role/Função |
 | `3` + ENTER | Adicionar/remover heróis favoritos |
-| `4` + ENTER | Atualizar as stats de meta (avançado; requer Playwright) |
+| `4` + ENTER | Atualizar as stats de meta (baixa o `stats_inputs.csv` publicado; não requer Playwright) |
 | `5` + ENTER | Configurar a hotkey de captura |
 | `6` + ENTER | Ligar/desligar a explicação do ranking |
 | `7` + ENTER | Perfis (role + favoritos + preset de pesos + tier) |
@@ -204,7 +207,7 @@ RANK  | HERO               |    META |      CTR |    SYN |    TOTAL
 
 A versão pronta para uso está disponível na página de [Releases do GitHub](https://github.com/DaviGiuberti/OWPick/releases).
 
-**Versão atual**: `1.2.18`
+**Versão atual**: `1.2.19`
 
 Para instalar:
 1. Baixe o arquivo **`OWPick Installer.exe`**

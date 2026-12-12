@@ -29,7 +29,8 @@ from owpick.infra import datasource, validation
 RULES = datasource.load_duo_rules()
 DATA = datasource.read_duo_rules_data()
 
-# As listas exatamente como definidas pelo autor (v1.2.17).
+# As listas exatamente como definidas pelo autor (v1.2.17; Hudson entrou na
+# v1.2.19 como Médio, Flex e flanker).
 FORTE = [
     "Ashe",
     "Bastion",
@@ -49,6 +50,7 @@ MEDIO = [
     "Echo",
     "Freja",
     "Genji",
+    "Hudson",
     "Mei",
     "Pharah",
     "Shion",
@@ -57,9 +59,20 @@ MEDIO = [
     "Venture",
     "Widowmaker",
 ]
-FLANKER = ["Anran", "Genji", "Shion", "Tracer", "Vendetta", "Venture"]
+FLANKER = ["Anran", "Genji", "Hudson", "Shion", "Tracer", "Vendetta", "Venture"]
 HITSCAN = ["Ashe", "Bastion", "Cassidy", "Emre", "Sierra", "Sojourn", "Soldier: 76", "Widowmaker"]
-FLEX = ["Anran", "Echo", "Genji", "Hanzo", "Junkrat", "Mei", "Pharah", "Vendetta", "Venture"]
+FLEX = [
+    "Anran",
+    "Echo",
+    "Genji",
+    "Hanzo",
+    "Hudson",
+    "Junkrat",
+    "Mei",
+    "Pharah",
+    "Vendetta",
+    "Venture",
+]
 OS_DOIS = ["Freja", "Reaper", "Shion", "Symmetra", "Torbjörn", "Tracer"]
 RUIM_CONTRA_FORTE = [
     "D.Mon",
@@ -102,7 +115,7 @@ def test_eixo_estilo_hitscan_flex_e_os_dois():
 
 
 @pytest.mark.parametrize("axis", ["dano", "estilo"])
-def test_cada_eixo_cobre_os_23_dps(axis):
+def test_cada_eixo_cobre_os_24_dps(axis):
     assert set(RULES.classes[axis]) == _keys(heroes.HEROES_ROLES["DPS"])
 
 

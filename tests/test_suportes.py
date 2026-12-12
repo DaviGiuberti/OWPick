@@ -116,13 +116,15 @@ def test_resto_da_sombra_preenchido_pela_pesquisa():
     assert {h for h, row in enemy.items() if "sombra" in row} == todos - {"sombra"}
 
 
-def test_stats_da_sombra_como_suporte_e_sem_dados():
+def test_stats_da_sombra_como_suporte():
+    """A v1.2.16 esvaziou os números (eram da Sombra DPS, outro kit); desde a
+    coleta da v1.2.17 eles são da Sombra suporte. Fixa-se a role e o formato:
+    numérico entre 0 e 100 ou célula vazia (ausência de dado)."""
     df = datasource.read_stats_inputs(resource_path(datasource.STATS_FILE))
     sombra = df[df["hero"] == "Sombra"]
     assert len(sombra) == len(heroes.get_map_names())
     assert set(sombra["role"]) == {"SUP"}
-    # Os números antigos eram da Sombra DPS (outro kit): vazio = sem dado.
-    assert all(pd.isna(v) for v in sombra["winrate"])
+    assert all(pd.isna(v) or 0.0 <= float(v) <= 100.0 for v in sombra["winrate"])
 
 
 def test_par_mercy_sombra_usa_o_peso_de_sup_x_sup():

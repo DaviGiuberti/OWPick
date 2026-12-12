@@ -86,6 +86,9 @@ OWPick/
 ├── tools/                   # Ferramentas de desenvolvimento (não empacotadas)
 │   ├── coletar_stats.py     # Scraper externo (owtics.gg) → data/stats_inputs.csv (aceita destino via argv)
 │   ├── coletar_stats2.py    # Scraper alternativo (site oficial da Blizzard, sem Playwright) → mesmo CSV
+│   ├── coletar_stats3.py    # Coletor PUBLICADO: Blizzard (Mestre, GM, todos os ranks, outras
+│   │                        # regiões) + histórico → stats_bayes → data/stats_inputs.csv
+│   ├── stats_bayes.py       # Estimador bayesiano das stats por mapa (puro, numpy)
 │   ├── xlsx_to_csv.py       # Converte as matrizes .xlsx (edição) → .csv (runtime)
 │   ├── enemy_mult.py        # Diagnóstico de threat weight (consumidor do core)
 │   └── resolucao.py         # Seletor visual de coordenadas
@@ -111,6 +114,8 @@ OWPick/
 │   │   └── ow_hero_select.json  # Layout de captura versionado: slots do lineup,
 │   │                            # perks, slots de ban, região do nome do herói do
 │   │                            # jogador e âncoras da região do mapa
+│   ├── stats_history/       # Coletas da Blizzard por patch e região (JSON) — histórico do
+│   │                        # coletar_stats3 (NÃO empacotado; commitado junto com o CSV)
 │   └── stats_inputs.csv     # Winrate/pickrate por mapa (fonte do MetaStrength;
 │                            # override do usuário em %APPDATA%\OWPick tem prioridade)
 │
@@ -208,6 +213,8 @@ current_map.txt   # Mapa identificado na última captura (fluxo CLI)
 | infra | `infra/updater.py` | Auto-update via GitHub |
 | tool | `tools/coletar_stats.py` | Scraper (owtics.gg, Playwright) que gera `stats_inputs.csv` (destino via argv) |
 | tool | `tools/coletar_stats2.py` | Scraper alternativo/independente (site oficial da Blizzard, sem Playwright) → mesmo `stats_inputs.csv` |
+| tool | `tools/coletar_stats3.py` | Coletor usado na publicação: Mestre + GM + todos os ranks + outras regiões + histórico (`data/stats_history/`) → `stats_bayes` → `stats_inputs.csv` |
+| tool | `tools/stats_bayes.py` | Estimador bayesiano de winrate/pickrate por mapa em Mestre + GM (puro, numpy) |
 | tool | `tools/xlsx_to_csv.py` | Converte as matrizes `.xlsx` (edição) em `.csv` (runtime) |
 | tool | `tools/enemy_mult.py` | Diagnóstico de threat weight (consumidor do core) |
 | tool | `tools/bump.py` | Sincroniza `version.txt` + `CHANGELOG` para um novo release |
@@ -507,7 +514,7 @@ O build completo é feito pelo **`packaging/build.bat`**, que executa três etap
 1. **PyInstaller** (`packaging/overwatch.spec`) → `dist/OWPick/` (one-folder). O spec espelha no bundle:
    - Todos os módulos Python do pacote `owpick`
    - `assets/` — templates de heróis (`heroes/720p|2k|bans`), Tesseract OCR (`ocr/`), strings de UI (`i18n/`) e o ícone
-   - `data/` — as matrizes **CSV** (`synergies.csv`, `counters.csv`), as regras de dupla de DPS (`dps_duo_rules.json`), o layout de captura (`layouts/ow_hero_select.json`) e `stats_inputs.csv`
+   - `data/` — as matrizes **CSV** (`synergies.csv`, `counters.csv`), as regras de dupla de DPS (`dps_duo_rules.json`), o layout de captura (`layouts/ow_hero_select.json`) e `stats_inputs.csv` (o histórico `data/stats_history/` fica de fora: é insumo da publicação, não do app)
    - `version.txt`
    - Os `.xlsx` de edição e as ferramentas de `tools/` **não** são empacotados
 2. **Zip do auto-updater** → `dist/OWPick_v<versão>.zip` (a pasta `dist/OWPick/` inteira; formato consumido pelo `updater.py`)
@@ -680,7 +687,7 @@ lidos dentro dele. `core` não importa `infra` nem `ui`.
 
 Fonte de verdade dos dados embutidos e da normalização:
 
-- `HEROES_ROLES` (23 DPS, 15 TANK, 16 SUP), `MAPS_DATA` (30 mapas), `SLOTS`, `VALID_ROLES`
+- `HEROES_ROLES` (24 DPS, 15 TANK, 16 SUP), `MAPS_DATA` (30 mapas), `SLOTS`, `VALID_ROLES`
 - `MAP_ALIASES` + `get_map_search_index()`: aliases por idioma (ex.: `"Rota 66"`)
   mapeados de volta ao nome **canônico** (chave do `stats_inputs.csv`) — só entram
   aliases ancorados em token distintivo (evita falso positivo com OCR ruidoso)
@@ -1000,8 +1007,9 @@ sintéticas dos testes usam. O que o validador **detecta** não mudou: coluna
 mínimas, grava de forma atômica no **override do usuário** e invalida o cache.
 Usa só stdlib (`urllib`) + pandas → funciona no **executável congelado sem nenhuma
 dependência externa** (sem Playwright/navegador/código-fonte). O usuário só baixa o
-app e atualiza. Publicação (autor): regenerar `data/stats_inputs.csv` com o scraper
-`tools/coletar_stats.py` e commitar na main. Falha de rede/CSV inválido → aviso
+app e atualiza. Publicação (autor): regenerar `data/stats_inputs.csv` com
+`tools/coletar_stats3.py` (ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano))
+e commitar na main, junto com `data/stats_history/`. Falha de rede/CSV inválido → aviso
 claro e as stats atuais são preservadas.
 
 #### `infra/storage.py`
@@ -1129,7 +1137,9 @@ injetável para testes.
 | Ferramenta | Descrição |
 |---|---|
 | `coletar_stats.py` | Scraper Playwright (owtics.gg) → `stats_inputs.csv`. `argv[1]` = destino (o app passa o override do usuário); `argv[2]`/`argv[3]` = região/tier. Estratégias: JS direto → XHR interceptado → regex no texto |
-| `coletar_stats2.py` | Scraper **alternativo e independente** → mesmo `stats_inputs.csv`, coletado do site **oficial da Blizzard** (`overwatch.blizzard.com/en-us/rates/`). **Sem Playwright**: os dados vêm embutidos no HTML (SSR) como JSON HTML-escapado (`"cells":{"name",…,"winrate",…,"pickrate",…}`) — GET `urllib` + des-escape + regex/`json`. Locale `en-us` para casar os nomes canônicos; slugs do projeto = slugs da Blizzard. `argv[1]` = destino; `argv[2]`/`argv[3]` = região/tier (aliases dos códigos do settings). `banrate` ignorado; página 200 sem dados vira aviso claro |
+| `coletar_stats2.py` | Scraper **alternativo e independente** → mesmo `stats_inputs.csv`, coletado do site **oficial da Blizzard** (`overwatch.blizzard.com/en-us/rates/`). **Sem Playwright**: os dados vêm embutidos no HTML (SSR) como JSON HTML-escapado (`"cells":{"name",…,"winrate",…,"pickrate",…}`) — GET `urllib` + des-escape + regex/`json`. Locale `en-us` para casar os nomes canônicos; slugs do projeto = slugs da Blizzard, **exceto** o Watchpoint: Grímsvötn (`grimsvotn` na Blizzard, via `BLIZZARD_SLUGS` — slug desconhecido cai em silêncio no agregado de todos os mapas, o que aconteceu da v1.2.16 à v1.2.18). Herói sem dados vem como `-1` e sai como célula vazia (até a v1.2.18 o `-1` quebrava o regex e o herói seguinte perdia o dado). `argv[1]` = destino; `argv[2]`/`argv[3]` = região/tier (aliases dos códigos do settings). `banrate` ignorado; página 200 sem dados vira aviso claro |
+| `coletar_stats3.py` | **Coletor usado na publicação** do `stats_inputs.csv` (v1.2.19). Reusa download/parse/URLs do `coletar_stats2` e baixa Mestre, GM e todos os ranks da região-alvo + Mestre/GM das regiões auxiliares, guarda cada coleta em `data/stats_history/<início-do-patch>_<região>.json` e gera o CSV pelo `stats_bayes`. Opções: `--regiao`, `--regioes-aux`, `--inicio-patch` (padrão: lido das patch notes), `--sem-coleta`, `--sem-historico`, `--meia-vida`. Ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano) |
+| `stats_bayes.py` | Estimador bayesiano (puro, só numpy) de winrate/pickrate por mapa em Mestre + GM: ruído amostral, desvios verdadeiros e deriva das fontes antigas/de outras regiões estimados por máxima verossimilhança. Ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano) |
 | `xlsx_to_csv.py` | Converte as matrizes de **edição** (`heroes ally.xlsx`/`heroes enemy.xlsx`) nos CSVs lidos em runtime (`synergies.csv`/`counters.csv`) — rodar antes de cada release com mudança de dados. `preserve_integers` converte as colunas para o dtype nullable `Int64` antes de gravar: uma célula vazia vira `NaN`, o pandas promoveria a coluna a `float64` e o CSV passaria a ter `1.0` onde sempre houve `1` |
 | `enemy_mult.py` | Diagnóstico de threat weight (consumidor do core). **Atenção**: lê o lineup com perspectiva **invertida** (do ponto de vista do herói inimigo avaliado) — intencional |
 | `bump.py` | `python tools/bump.py X.Y.Z`: grava `version.txt` e insere o cabeçalho no `CHANGELOG` (o `version.json` é atualizado pelo workflow de release) |
@@ -1139,11 +1149,11 @@ injetável para testes.
 
 ## Dados do Jogo
 
-### Heróis Suportados (54 total)
+### Heróis Suportados (55 total)
 
 | Role | Heróis |
 |---|---|
-| **DPS** (23) | Anran, Ashe, Bastion, Cassidy, Echo, Emre, Freja, Genji, Hanzo, Junkrat, Mei, Pharah, Reaper, Shion, Sierra, Sojourn, Soldier: 76, Symmetra, Torbjörn, Tracer, Vendetta, Venture, Widowmaker |
+| **DPS** (24) | Anran, Ashe, Bastion, Cassidy, Echo, Emre, Freja, Genji, Hanzo, Hudson, Junkrat, Mei, Pharah, Reaper, Shion, Sierra, Sojourn, Soldier: 76, Symmetra, Torbjörn, Tracer, Vendetta, Venture, Widowmaker |
 | **TANK** (15) | D.Mon, D.Va, Domina, Doomfist, Hazard, Junker Queen, Mauga, Orisa, Ramattra, Reinhardt, Roadhog, Sigma, Winston, Wrecking Ball, Zarya |
 | **SUP** (16) | Ana, Baptiste, Brigitte, Doctrine, Illari, Jetpack Cat, Juno, Kiriko, Lifeweaver, Lúcio, Mercy, Mizuki, Moira, Sombra, Wuyang, Zenyatta |
 
@@ -1152,11 +1162,12 @@ injetável para testes.
 > [Tabela da D.Mon](#tabela-da-dmon-pesquisa-v1216)) e o ícone de ban foi gerado.
 > Na **v1.2.18**, depois dos nerfs da Season 5, a tabela foi revisada (ver
 > [Revisão pós-Season 5](#revisão-pós-season-5-v1218)).
-> O `stats_inputs.csv` continua com winrate/pickrate `0.00` nos 30 mapas.
+> O `stats_inputs.csv` teve winrate/pickrate `0.00` provisórios até a v1.2.16; desde
+> a v1.2.17 tem os dados reais dela.
 >
 > **Doctrine (v1.2.16)** — Suporte novo da Season 5. Entrou com só o bloco SUP × SUP
 > das sinergias (categoria Flex, igual à Kiriko) e o cruzamento com a D.Mon; as
-> stats ficaram **vazias** (ver
+> stats ficaram **vazias** até a v1.2.17, que trouxe os dados da Season 5 (ver
 > [Herói sem dados](#herói-sem-dados-linhacoluna-vazia-e-winrate-0)). Na **v1.2.18**,
 > a linha e a coluna de **counters** foram preenchidas por pesquisa (ver
 > [Tabela do Doctrine e da Sombra](#tabela-do-doctrine-e-da-sombra-pesquisa-v1218)). As
@@ -1164,13 +1175,21 @@ injetável para testes.
 > pesquisa).
 >
 > **Sombra (v1.2.16)** passou de **DPS para Suporte** (rework da Season 5). As
-> stats ficaram vazias (os números antigos eram da Sombra DPS, outro kit), as
+> stats ficaram vazias até a v1.2.17 (os números antigos eram da Sombra DPS, outro kit), as
 > matrizes ficaram só com o bloco SUP × SUP (categoria Meio, igual à Mizuki) e o
 > cruzamento com a D.Mon, e os templates do lineup foram para `sup/`. Ver
 > [Mudança de role de um herói](#mudança-de-role-de-um-herói). Na **v1.2.18**, os
 > **counters** (contra todos) e as **sinergias contra DPS e Tanks** foram
 > preenchidos por pesquisa (ver
 > [Tabela do Doctrine e da Sombra](#tabela-do-doctrine-e-da-sombra-pesquisa-v1218)).
+>
+> **Hudson (v1.2.19)** — DPS novo da Season 6 (8/12/2026). Entrou completo: classes
+> de dupla definidas pelo autor (**Médio**, **Flex** e **flanker**, as mesmas do
+> Genji), `Y(Mercy, Hudson) = −2`, counters contra todos e sinergias contra Tanks e
+> Suportes por pesquisa (ver [Tabela do Hudson](#tabela-do-hudson-pesquisa-v1219)),
+> templates do lineup tirados de um replay em 2K, ícone de ban e stats nos 30 mapas.
+> Como não há patch anterior dele, as stats vêm do alto rank do patch atual e da
+> âncora de todos os ranks (ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano)).
 
 ### Herói sem dados (linha/coluna vazia e winrate 0)
 
@@ -1194,6 +1213,13 @@ ele. O projeto trata isso como estado normal, sem caminho de código especial:
 > **neutra** é a **célula vazia**; o `0` é um valor de winrate como outro
 > qualquer para a estatística por role.
 
+> **Desde a v1.2.19 o `stats_inputs.csv` publicado não tem célula vazia nem
+> winrate cru de 0 ou 100.** Ele é gerado pelo `tools/coletar_stats3.py`, cujo
+> estimador preenche todo herói × mapa (sem dado no alto rank, o valor cai na âncora
+> de todos os ranks; ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano)).
+> As linhas da tabela acima continuam valendo para um CSV gerado pelos scrapers
+> crus (`coletar_stats.py`/`coletar_stats2.py`) ou para um override antigo do usuário.
+
 ### Classes de DPS e regras por tank (coluna DUO)
 
 Desde a **v1.2.17** a matriz de sinergias não tem valores entre dois DPS: o bloco
@@ -1203,18 +1229,19 @@ inimigo**. Classes, regras e valores ficam em `data/dps_duo_rules.json`, lido po
 `infra/datasource.load_duo_rules` e conferido por `infra/validation.validate_duo_rules`.
 A lógica fica em `core/duo.py`.
 
-**Classes** — dois eixos, e cada um cobre os 23 DPS:
+**Classes** — dois eixos, e cada um cobre os 24 DPS:
 
 | Eixo | Classe | Heróis |
 |---|---|---|
 | dano | **Forte** | Ashe, Bastion, Cassidy, Emre, Hanzo, Junkrat, Reaper, Sierra, Sojourn, Soldier: 76, Symmetra, Torbjörn |
-| dano | **Médio** | Anran, Echo, Freja, Genji, Mei, Pharah, Shion, Tracer, Vendetta, Venture, Widowmaker |
+| dano | **Médio** | Anran, Echo, Freja, Genji, Hudson, Mei, Pharah, Shion, Tracer, Vendetta, Venture, Widowmaker |
 | estilo | **Hitscan** | Ashe, Bastion, Cassidy, Emre, Sierra, Sojourn, Soldier: 76, Widowmaker |
-| estilo | **Flex** | Anran, Echo, Genji, Hanzo, Junkrat, Mei, Pharah, Vendetta, Venture |
+| estilo | **Flex** | Anran, Echo, Genji, Hanzo, Hudson, Junkrat, Mei, Pharah, Vendetta, Venture |
 | estilo | **Os dois** | Freja, Reaper, Shion, Symmetra, Torbjörn, Tracer |
 
-A **Flanker** (Anran, Genji, Shion, Tracer, Vendetta, Venture) é registrada como
-subconjunto do Dano Médio e ainda **não** tem efeito no score.
+A **Flanker** (Anran, Genji, Hudson, Shion, Tracer, Vendetta, Venture) é registrada como
+subconjunto do Dano Médio e ainda **não** tem efeito no score. O Hudson (v1.2.19)
+tem as mesmas classes do Genji.
 
 **Regras por tank inimigo** — valor da dupla. O par não tem ordem, e par ausente
 vale 0:
@@ -1336,8 +1363,9 @@ amplificado, sustain e mobilidade do *guardian angel*.
 | **+2** | Pharah, Sojourn, Ashe, Freja, Echo |
 | **+1** | Sierra, Emre, Cassidy, Soldier: 76 |
 | **0** | Torbjörn, Hanzo |
-| **−2** | Anran, Bastion, Genji, Junkrat, Mei, Reaper, Shion, Symmetra, Tracer, Vendetta, Venture, Widowmaker |
+| **−2** | Anran, Bastion, Genji, Hudson, Junkrat, Mei, Reaper, Shion, Symmetra, Tracer, Vendetta, Venture, Widowmaker |
 
+O Hudson entrou na faixa −2 na v1.2.19 (escolha do autor; não é DPS prioritário).
 A Sombra saiu desta escala na v1.2.16: virou Suporte, e o par Mercy × Sombra agora
 segue as [Categorias de Suporte](#categorias-de-suporte-sinergias-sup--sup) (Main ×
 Meio = −8), sem o peso fixo de Mercy × DPS.
@@ -1632,6 +1660,183 @@ ficaram como estavam. O de counters D.Mon × Sombra só mudou (−1 → 0) na
 ficam no repositório. Os valores finais são conferidos em `tests/test_doctrine.py`
 e `tests/test_sombra.py`.
 
+### Tabela do Hudson (pesquisa, v1.2.19)
+
+O Hudson (DPS, Season 6, lançado em 8/12/2026) entrou com as duas matrizes
+preenchidas por pesquisa feita em 12/12/2026, quatro dias depois do lançamento,
+com a metodologia da [Tabela da D.Mon](#tabela-da-dmon-pesquisa-v1216) e **sem
+passar por cima das categorias**:
+
+| Matriz | O que foi preenchido |
+|---|---|
+| Counters (`heroes enemy.xlsx`) | linha e coluna, contra os outros 54 (antissimétrico; diagonal 0) |
+| Sinergias (`heroes ally.xlsx`) | linha e coluna **só contra Tanks e Suportes**; o bloco DPS × DPS fica **vazio** (a dupla de DPS é a [coluna DUO](#classes-de-dps-e-regras-por-tank-coluna-duo)) e `Y(Mercy, Hudson) = −2` segue a [escala do DPS prioritário](#dps-prioritário-sinergia-mercy--dps) |
+
+**Counters** — fonte principal: o *counter rating* do counterwatch.gg na Season 6
+(16.746 partidas do Hudson), convertido pelos limiares calibrados na D.Mon
+(`|rating| < 3.0 → 0`, `< 11.5 → ±1`, `≥ 11.5 → ±2`). Guias só moveriam um valor
+com ≥ 2 fontes independentes contra o rating: nenhum par chegou lá (Cassidy e
+Doomfist, games.gg; Zenyatta, Ana e Widowmaker, dexerto — uma fonte cada), então
+**nenhum ajuste**.
+
+| Quem countera o Hudson (`C(X, Hudson)`) | Valor |
+|---|---|
+| Symmetra, Brigitte, Shion, Moira (+6.5 / +6.0 / +4.5 / +4.5), D.Mon, Sombra, Junkrat, Kiriko, Reinhardt (+3.0, no limiar) | **+1** |
+| Os outros 35 (inclusive Anran, Wuyang, Lifeweaver −2.7, Cassidy, Doomfist, Zenyatta, Ana, Widowmaker) | 0 |
+| D.Va (−3.1, logo acima do limiar), Zarya, Soldier: 76, Jetpack Cat, Mercy, Mauga, Echo, Hazard, Doctrine (−9.8) | −1 (o Hudson leva vantagem) |
+| Wrecking Ball (−16.2) | **−2** |
+
+**Sinergias × Tank/Suporte** — a regra de pontos da D.Mon, mesmo valor nos dois
+sentidos: dado de dupla do counterwatch "acima do esperado" (na página do Hudson
+ou na do parceiro) vale 2 pontos; cada guia independente vale 1.
+
+- **+1** com dado de dupla: Zarya (+1.6), Winston (+1.3), Sombra (+1.1),
+  Reinhardt (+1.0), Ana (+1.0), Lifeweaver (+0.9), Moira (+0.7, na página dela);
+- **+1** com um guia só (dexerto — **confiança baixa**): Kiriko, Lúcio;
+- **sem evidência**: média do que a planilha dá aos DPS de perfil mais próximo no
+  counterwatch (Poke/Rush/Dive com distância L1 ≤ 50: **Venture, Shion, Genji,
+  Reaper, Vendetta**), arredondada para o neutro (`|média| ≤ 0.5 → 0`). A linha usa
+  as linhas desses DPS e a coluna as colunas, então as assimetrias se repetem:
+
+| Sem evidência | `Y(Hudson, a)` | `Y(a, Hudson)` |
+|---|---|---|
+| D.Mon, Roadhog, Doctrine | +1 | +1 |
+| Baptiste, Jetpack Cat | +1 | 0 |
+| D.Va, Sigma, Zenyatta | 0 | +1 |
+| Brigitte, Wuyang | 0 | −1 |
+| Domina, Doomfist, Hazard, Illari, Junker Queen, Juno, Mauga, Mizuki, Orisa, Ramattra, Wrecking Ball | 0 | 0 |
+
+`Y(Hudson, Mercy) = 0` (a direção inversa segue a média dos vizinhos, +0.4).
+
+**Fontes usadas**: [counterwatch.gg](https://www.counterwatch.gg/) (counters,
+duplas e perfil do Hudson, Season 6), games.gg, owherostats e dexerto (guias
+posteriores ao lançamento). **Descartados**: Mobalytics e namu.wiki (bloquearam
+o acesso, HTTP 403) e o "win rate combinado" do counterwatch (não reproduz o
+"acima do esperado" publicado).
+
+> **Valores de menor confiança**: Reinhardt (+3.0, exatamente no limiar), D.Va
+> (−3.1), o único ±2 (Wrecking Ball, com 4 dias de dados), Kiriko e Lúcio (um guia
+> só) e os pares por média dos vizinhos (ex.: Doctrine × Hudson). Vale recoletar o
+> rating quando a Season 6 tiver mais partidas.
+
+Os valores finais são conferidos em `tests/test_hudson.py`.
+
+### Stats de meta (Mestre + GM, estimador bayesiano)
+
+Desde a **v1.2.19** o `data/stats_inputs.csv` publicado é gerado por
+`tools/coletar_stats3.py` + `tools/stats_bayes.py`. O formato do CSV não mudou
+(`map, map_type, map_slug, hero, role, winrate, pickrate`), e o app o lê como
+antes (`load_meta_strength`, opção 4 de download).
+
+**O problema.** A página de rates da Blizzard só mostra dados **desde o início do
+patch mais recente** ("All stats are pulled from the start of the most recent
+patch"). Até um patch de correção de bugs zera a janela: em 12/12/2026 ela tinha
+~1,5 dia (patch de 11/12). Não existe série histórica pública por mapa em
+Mestre/GM (a Wayback Machine tem um snapshot por mapa, e o counterwatch tem ~200
+partidas do Hudson em Mestre). Em GM, **por mapa**, a amostra de começo de patch é
+minúscula: a coleta crua de 12/12 tinha 204 winrates de **0%** e 108 de **100%**,
+com desvio-padrão do winrate por role de 27–29 pp. Usado cru, o ruído decide o
+MetaStrength.
+
+**O modelo.** O winrate do herói h no mapa m, em Mestre + GM, é
+
+    p(h, m) = W(h) + D(h, m)
+
+- **W(h)** — força geral do herói no alto rank. Fontes, cada uma pesando 1/variância:
+  o agregado "todos os mapas" de Mestre e de GM do patch atual (~30× a amostra de um
+  mapa); o winrate em **todos os ranks** do patch atual como âncora (variância
+  τ_W² = o quanto o alto rank costuma se afastar dele); Mestre/GM de **outras
+  regiões** no mesmo patch; e os **patches anteriores**.
+- **D(h, m)** — efeito do mapa. Prior: o efeito do mapa em todos os ranks (amostra
+  enorme) escalado por β; observações: os dados por mapa de Mestre/GM (atuais e
+  das fontes auxiliares).
+
+Todas as variâncias saem dos próprios dados, por máxima verossimilhança:
+
+- **Ruído amostral**: `var = K_tier · q / (s_mapa · pickrate^γ)`, com `q` = p(1−p)
+  normalizado. `s_mapa` é a fatia do tempo de jogo do tier naquele mapa, estimada
+  pela identidade `pickrate_todos-os-mapas = Σ s · pickrate_mapa` (NNLS — no tier
+  All ela fecha com erro de 0,02 pp de pickrate). O número de partidas cresce
+  linearmente com `s`; γ < 1 é o achado empírico de que herói de pickrate baixa
+  aparece em mais partidas do que o tempo de jogo dele sugere (γ = 0,75 teve a
+  melhor verossimilhança e a calibração por faixa de pickrate fica entre 1,00 e
+  1,19). Em Mestre e GM as fatias são muito desiguais (Control 6–9%, Hollywood e
+  Junkertown 0,1–0,4% em GM).
+- **Desvios verdadeiros** (τ_W², τ² do mapa): componentes de variância, com pisos
+  `TAU_HEROI_MIN = 0,5 pp` e `TAU_MAPA_MIN = 1,0 pp` (no começo de patch o τ do
+  mapa no alto rank não é identificável: a verossimilhança aponta 0).
+- **Fontes auxiliares**: cada uma soma ao próprio ruído a sua **deriva**, estimada à
+  parte — o quanto aquela fonte se afasta do presente na região-alvo (mudança de
+  patch, diferença de meta entre regiões), com piso `DERIVA_MIN = 0,5 pp`. Uma
+  região que joga diferente ganha deriva alta e pesa pouco, sem regra manual.
+- **Recência**: a variância de um patch anterior ainda é multiplicada por
+  `2^(idade / 28 dias)` (meia-vida `--meia-vida`, padrão 28).
+- **Robustez**: uma fonte que destoa muito do presente num herói (buff/nerf) perde
+  peso **naquele herói** na proporção da discrepância (peso Student-t, ν = 4).
+
+O winrate final é a média posterior (limitado a [1, 99]). A **pickrate** passa pelo
+mesmo tratamento: prior = pickrate geral do herói no alto rank × popularidade
+relativa do mapa em todos os ranks, encolhimento por máxima verossimilhança e
+renormalização para somar 100% por vaga em cada role e mapa (100 / 200 / 200).
+
+**Validação nos dados reais** (coleta de 12/12/2026, Americas):
+
+| Checagem | Resultado |
+|---|---|
+| Ruído de Mestre × GM (agregado, Americas) | z² médio 0,90: a diferença é só ruído — juntar os dois tiers é legítimo |
+| Américas × Europa (Mestre / GM) | z² médio 0,91 / 0,97: hoje a diferença é só ruído (deriva estimada ≤ piso) |
+| Américas × Ásia | z² 1,3–1,6, desvio extra 1,4–2,8 pp: a Ásia joga diferente e é rebaixada sozinha |
+| β (efeito de mapa de todos os ranks → alto rank) | 1,0–1,2: o efeito de mapa de todos os ranks transfere |
+| Pickrate por mapa | desvio próprio do alto rank ≈ 9% relativo (tirá-lo custa 17 pontos de log-verossimilhança); peso mediano do dado por mapa 6,5% |
+
+**Resultado da v1.2.19** (o diagnóstico que o `coletar_stats3` imprime):
+
+| Fonte | Peso médio |
+|---|---|
+| Nível do herói: todos os ranks (âncora) / Mestre+GM atual / Europa+Ásia / Season 5 | 41,8% / 24,5% / 31,1% / 2,5% |
+| Efeito do mapa: todos os ranks (prior) / outras regiões / Season 5 | 97,7% / 1,5% / 0,7% |
+| Dado **por mapa** de Mestre+GM do patch atual | 1,8% |
+
+Ruído: Mestre K = 21,3, GM K = 46,0 (GM tem ~metade da amostra relativa do
+Mestre). Season 5 (51 dias, variância ×3,53): deriva do herói 2,73 pp. Europa:
+deriva no piso (0,5 pp), peso 26,2% no herói. Ásia: deriva 3,14 pp no herói e
+7,14 pp no mapa, peso 4,9%. Incerteza mediana do winrate: **±1,35 pp**. O desvio do
+winrate por role ficou em 3,0–4,1 pp (o tier All tem 3,0–4,1), contra 27–29 pp do GM
+cru e 9–11 pp da Season 5 crua; o MetaStrength resultante tem correlação 0,88–0,92
+com o de todos os ranks (o alto rank reordena parte do ranking). Exemplos: Hanzo em Circuit Royal (GM cru 0%) → 52,8%;
+Moira em Circuit Royal (GM cru 0%) → 50,7%; Widowmaker em Junkertown (GM sem
+dado; Season 5 67,1%) → 52,4%.
+
+> **O peso migra sozinho.** No começo de um patch quase tudo vem da âncora de todos
+> os ranks e do agregado do alto rank. À medida que a amostra cresce, o ruído
+> (`K/s`) cai, e o dado de Mestre/GM — inclusive o **por mapa** — passa a mandar,
+> sem mudar nenhum parâmetro. Coletar de novo **no mesmo patch** substitui a coleta
+> salva (a janela da Blizzard é cumulativa).
+
+**Como publicar** (autor):
+
+    python tools/coletar_stats3.py            # ~12 min: 3 regiões, ~217 páginas
+    # confira o diagnóstico impresso; depois commite data/stats_inputs.csv E data/stats_history/
+
+- O início do patch vem da página de patch notes (âncora `patch-AAAA-MM-DD`);
+  `--inicio-patch AAAA-MM-DD` força a data.
+- Se a região-alvo vier incompleta (rede, layout), **nada** é gravado (código 1); uma
+  região auxiliar ruim é só descartada. Página idêntica ao agregado (slug que a
+  Blizzard não reconhece) é descartada com aviso, e mapas do filtro da Blizzard que
+  o projeto não tem são listados (hoje: **Aatlis**, Flashpoint).
+- `--sem-coleta` reestima a partir de `data/stats_history/` sem rede (resultado
+  idêntico byte a byte).
+- `data/stats_history/` **não** entra no executável. A coleta da Season 5
+  (`2026-10-13_Americas.json`) foi reconstruída do CSV da v1.2.18 (só GM; o início
+  do patch é aproximado; as linhas do Grímsvötn daquele CSV eram o agregado, então
+  viraram o "todos os mapas" dela).
+
+Testes: `tests/test_stats_bayes.py` (mundo sintético gerado pelo próprio modelo:
+encolhimento erra ~4× menos que o GM cru, recupera K, recência, região, robustez,
+pickrate somando 100% por vaga) e `tests/test_coletar_stats3.py` (servidor falso
+da Blizzard, sem rede: patch notes, descarte de páginas ruins, histórico, pipeline
+completo, e os invariantes do CSV e do histórico publicados).
+
 ### Mapas Suportados (30 total)
 
 | Modo | Mapas |
@@ -1655,7 +1860,8 @@ Convenções do banco de lineup (conferidas pelos testes):
 - **Nome do arquivo sem pontuação** (`DVa`, `DMon`, `Soldier 76`) — a
   `normalize_hero_name` resolve para a mesma chave do nome canônico.
 - **Canal RGB, sem alfa.** O tamanho em pixels não precisa ser exato: o banco 2K
-  é homogêneo em **84×80** e o 720p tem entre 41×41 e 86×86, porque
+  é quase todo **84×80** (Shion, Sierra e Hudson têm 86×86 e o Doctrine 82×84 e
+  87×88, recortes nativos) e o 720p tem entre 41×41 e 86×86, porque
   `load_all_templates` redimensiona **todo** template para o tamanho da
   resolução atual na carga. O que precisa bater é o **enquadramento**.
 - **Sem captura 2K do herói?** Derive o template 2K do 720p por reamostragem
@@ -1671,6 +1877,12 @@ Convenções do banco de lineup (conferidas pelos testes):
   correlaciona 0.765 (CCOEFF médio) com o 720p real, contra 0.696 do 2K usado
   direto — melhor em 98% dos pares. (Shion e Sierra ainda usam a cópia 2K no
   banco 720p.)
+- **Só tem o herói em vídeo?** (caso do Hudson na v1.2.19, que entrou com a
+  Season 6 antes de existir print.) Tire o recorte 2K de um replay do OBS em
+  2560×1440: a **mediana pixel a pixel** de ~90 frames da tela de seleção, com o
+  herói parado no slot, apaga o ruído de compressão do vídeo. Um recorte do slot
+  aliado (fundo azul, `.png`) e um do inimigo (fundo vermelho, `.jpg`); o 720p sai
+  do 2K por LANCZOS para 41×41, como no Doctrine.
 - **Um herói por role.** O matching compara cada slot só com a pasta da role do
   slot (`FILE_TO_CATEGORY`), então o template precisa estar na pasta da role
   **atual** do herói.
@@ -1683,13 +1895,14 @@ servido pela CDN da Blizzard), componha sobre um fundo sólido **(40, 40, 40)** 
 reduza com **LANCZOS para 128×128**, gravando em RGB. Regerando 7 ícones
 existentes por esse caminho a diferença foi **zero** pixel a pixel — é o mesmo
 processo dos 52 originais. Foi assim que a D.Mon e o Doctrine ganharam o ícone na
-v1.2.16.
+v1.2.16, e o Hudson na v1.2.19 (antes, regerar Doctrine, Hazard e Sombra pelo
+mesmo caminho deu diferença zero de novo).
 
 > O ícone de ban **não pode ser derivado do retrato do lineup** — é outra arte.
 > Enquanto ele não existir para um herói, `match_bans` apenas nunca o aponta como
 > banido (ele não é removido do ranking se for banido) e o validador reporta a
 > ausência. A D.Mon ficou nessa situação entre a v1.2.14 e a v1.2.15; desde a
-> v1.2.16 os 54 heróis têm ícone.
+> v1.2.16 todos os heróis têm ícone (55 na v1.2.19).
 
 ---
 
@@ -1905,8 +2118,10 @@ um observador passivo, indistinguível de um software de captura de tela comum.
    **vazia** é que representa ausência — `load_meta_strength` a descarta antes de
    calcular `wr̄_role`/`σ_role`. Um `0` explícito é um valor como outro qualquer:
    ele entra na estatística da role e comprime o z-score de **todos** os heróis
-   dela. É o estado atual da D.Mon; detalhes e números em
-   [Herói sem dados](#herói-sem-dados-linhacoluna-vazia-e-winrate-0).
+   dela. Foi o caso da D.Mon até a v1.2.16; detalhes e números em
+   [Herói sem dados](#herói-sem-dados-linhacoluna-vazia-e-winrate-0). Desde a
+   v1.2.19 o CSV publicado vem do estimador (`coletar_stats3`), sem 0 cru nem
+   célula vazia.
 
 ### Adição de Novos Heróis
 
@@ -1922,7 +2137,8 @@ A ordem abaixo é a que a v1.2.14 (D.Mon) seguiu.
    (a regra atual já apaga `: . ' \``: `"D.Va"`→`dva`, `"D.Mon"`→`dmon`).
 2. **Templates do lineup** em `assets/heroes/720p/<role>/` e `assets/heroes/2k/<role>/`
    — ver as convenções em [Templates de Imagem](#templates-de-imagem), inclusive
-   como derivar o 2K do 720p quando só existe uma captura.
+   como derivar o 2K do 720p quando só existe uma captura e como tirar o recorte
+   de um replay em vídeo (Hudson, v1.2.19).
 3. **Ícone de ban** em `assets/heroes/bans/` (128×128, ícone 3D oficial — ver
    [como gerar](#templates-de-imagem)). É o único item **opcional**: sem ele o
    herói apenas nunca é detectado como banido (o validador avisa). Não improvise a
@@ -1948,16 +2164,21 @@ A ordem abaixo é a que a v1.2.14 (D.Mon) seguiu.
    se fizer sentido). Ver
    [Classes de DPS e regras por tank](#classes-de-dps-e-regras-por-tank-coluna-duo).
    Suporte novo não entra aqui, a menos que vire suporte de um trio.
-6. **Stats**: rode `tools/coletar_stats.py` (ou `coletar_stats2.py`) para
-   regenerar `data/stats_inputs.csv` com o herói novo nos 30 mapas. Enquanto o
-   site não tiver dados dele, as células saem **vazias** — leia o aviso sobre
-   winrate `0` vs vazio em [Herói sem dados](#herói-sem-dados-linhacoluna-vazia-e-winrate-0)
-   antes de preencher à mão.
+6. **Stats**: rode `python tools/coletar_stats3.py` para regenerar
+   `data/stats_inputs.csv` com o herói novo nos 30 mapas e commite junto
+   `data/stats_history/` (ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano)).
+   Herói novo não tem patch anterior: o valor vem do alto rank do patch atual e
+   da âncora de todos os ranks, e nenhuma célula sai vazia. Só os scrapers crus
+   (`coletar_stats.py`/`coletar_stats2.py`) deixam células **vazias** enquanto o
+   site não tem dados — leia o aviso sobre winrate `0` vs vazio em
+   [Herói sem dados](#herói-sem-dados-linhacoluna-vazia-e-winrate-0) antes de
+   preencher à mão.
 7. **Testes**: atualize as contagens oficiais em `tests/test_utils.py`
    (`TestCanonicalData`) e as listas de classes/regras em `tests/test_duo.py`, e
-   use `tests/test_dmon.py` (Tank) ou `tests/test_doctrine.py` (Suporte) como
-   gabarito da aceitação ponta a ponta do herói novo. Para fixar valores vindos de
-   pesquisa, `tests/test_sombra.py` é o modelo mais curto.
+   use `tests/test_hudson.py` (DPS), `tests/test_dmon.py` (Tank) ou
+   `tests/test_doctrine.py` (Suporte) como gabarito da aceitação ponta a ponta do
+   herói novo. Para fixar valores vindos de pesquisa, `tests/test_sombra.py` é o
+   modelo mais curto.
 
 O validador (`infra/validation.py`, roda nos testes e no boot com `--debug`)
 aponta exatamente o que estiver faltando em cada um desses pontos.
@@ -1985,7 +2206,10 @@ role precisa acompanhar:
    comparado no MetaStrength. Troque a role nas 30 linhas e mova-as para o bloco
    da role nova (a ordem de `HEROES_ROLES` é a que os scrapers gravam). Se o
    rework mudou o kit, os números antigos descrevem outro herói — deixe vazio até
-   a próxima coleta.
+   a próxima coleta. Com o `coletar_stats3`, a coleta seguinte já sai com a role
+   nova; como o histórico de `data/stats_history/` descreve o kit antigo, rode
+   essa primeira coleta com `--sem-historico` (o peso robusto já corta a fonte
+   discrepante, mas não precisa contar com ele).
 5. **Favoritos dos usuários**: nada a fazer. `storage.sync_role_files` roda no
    boot e refaz `DPS/SUP/TANK.txt` a partir do `ALL.txt` com a role atual.
 6. **Testes que fixam contagens** (`tests/test_utils.py`) e listas por role nos

@@ -4,15 +4,15 @@
   "axes": {
     "dano": {
       "Forte": ["Ashe", "Bastion", "Cassidy", "Emre", "Hanzo", "Junkrat", "Reaper", "Sierra", "Sojourn", "Soldier: 76", "Symmetra", "Torbjörn"],
-      "Médio": ["Anran", "Echo", "Freja", "Genji", "Mei", "Pharah", "Shion", "Tracer", "Vendetta", "Venture", "Widowmaker"]
+      "Médio": ["Anran", "Echo", "Freja", "Genji", "Hudson", "Mei", "Pharah", "Shion", "Tracer", "Vendetta", "Venture", "Widowmaker"]
     },
     "estilo": {
       "Hitscan": ["Ashe", "Bastion", "Cassidy", "Emre", "Sierra", "Sojourn", "Soldier: 76", "Widowmaker"],
-      "Flex": ["Anran", "Echo", "Genji", "Hanzo", "Junkrat", "Mei", "Pharah", "Vendetta", "Venture"],
+      "Flex": ["Anran", "Echo", "Genji", "Hanzo", "Hudson", "Junkrat", "Mei", "Pharah", "Vendetta", "Venture"],
       "Os dois": ["Freja", "Reaper", "Shion", "Symmetra", "Torbjörn", "Tracer"]
     }
   },
-  "flanker": ["Anran", "Genji", "Shion", "Tracer", "Vendetta", "Venture"],
+  "flanker": ["Anran", "Genji", "Hudson", "Shion", "Tracer", "Vendetta", "Venture"],
   "rules": [
     {
       "name": "ruim contra dupla de Dano Forte",

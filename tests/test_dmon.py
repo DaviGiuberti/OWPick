@@ -12,8 +12,10 @@ de dupla atualizado nas sinergias — mudaram 8 pares de counters e 3 de sinergi
 
 Cobre o caminho inteiro de uma hero nova: fonte de verdade (`HEROES_ROLES`),
 normalização, templates de lineup nos dois bancos, ícone de ban, matrizes, stats
-com winrate 0 e o scoring rodando com ela dos dois lados. Serve de gabarito para
-a próxima hero: se algum passo da adição for esquecido, um destes testes cai.
+(winrate 0 provisório até a v1.2.16; dados reais desde a coleta da v1.2.17 — os
+testes de stats fixam o formato e simulam o cenário de winrate 0) e o scoring
+rodando com ela dos dois lados. Serve de gabarito para a próxima hero: se algum
+passo da adição for esquecido, um destes testes cai.
 """
 
 from __future__ import annotations
@@ -288,21 +290,29 @@ def test_matrizes_sem_linhas_ou_colunas_duplicadas():
 # ---------------------------------------------------------------------------
 # Stats
 # ---------------------------------------------------------------------------
-def test_dmon_no_stats_inputs_com_winrate_zero():
+def test_dmon_no_stats_inputs_em_todos_os_mapas():
+    """Uma linha por mapa, como TANK. Os números mudam a cada coleta (a v1.2.17
+    trocou o winrate 0 provisório por dados reais), então só se fixa o formato:
+    winrate numérico entre 0 e 100 ou célula vazia (ausência de dado)."""
     df = _repo_stats()
     minhas = df[df["hero"] == HERO]
     assert len(minhas) == len(heroes.get_map_names()), (
         f"{HERO} em {len(minhas)} mapas, esperado {len(heroes.get_map_names())}"
     )
     assert set(minhas["role"]) == {ROLE}
-    assert [float(v) for v in minhas["winrate"]] == [0.0] * len(minhas), "winrate de D.Mon != 0"
+    assert all(pd.isna(v) or 0.0 <= float(v) <= 100.0 for v in minhas["winrate"])
     assert len(set(minhas["map"])) == len(minhas)  # um mapa por linha, sem duplicata
 
 
-def test_meta_strength_de_dmon_e_praticamente_neutro():
-    """Com pickrate 0 a confiança vai a ~0, então o winrate 0 NÃO vira uma
-    penalidade artificial no MetaStrength da própria D.Mon."""
-    meta = scoring.load_meta_strength(_repo_stats(), "Ilios")
+def test_meta_strength_com_winrate_e_pickrate_zero_e_praticamente_neutro():
+    """Com pickrate 0 a confiança vai a ~0, então um winrate 0 provisório (o estado
+    da D.Mon entre a v1.2.14 e a v1.2.16) NÃO vira uma penalidade artificial no
+    MetaStrength. Cenário montado sobre o CSV real, que já tem dados dela."""
+    df = _repo_stats().copy()
+    minhas = df["hero"] == HERO
+    df.loc[minhas, "winrate"] = 0.0
+    df.loc[minhas, "pickrate"] = 0.0
+    meta = scoring.load_meta_strength(df, "Ilios")
     assert abs(meta.get(KEY, 0.0)) < 0.5, f"MetaStrength de {HERO} = {meta.get(KEY)}"
 
 
