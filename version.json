@@ -1,5 +1,5 @@
 {
-    "version": "1.2.19",
-    "download_url": "https://github.com/DaviGiuberti/OWPick/releases/download/v1.2.19/OWPick_v1.2.19.zip",
-    "notas": "Entra o **Hudson**, DPS novo da Season 6, com counters, sinergias, regras de dupla, templates e ícone de ban. As **stats de meta** passam a sair de um estimador de **Mestre + Grão-Mestre** que pesa cada fonte pelo que os dados justificam e dá prioridade ao dado mais recente: some o ruído de começo de patch (winrates de 0% e 100% por mapa). O `coletar_stats2` ganhou duas correções: o Watchpoint: Gr"
+    "version": "1.2.20",
+    "download_url": "https://github.com/DaviGiuberti/OWPick/releases/download/v1.2.20/OWPick_v1.2.20.zip",
+    "notas": "O OWPick passa a funcionar no **6v6** e descobre sozinho se a partida é 5v5 ou 6v6. D.Va, Mei e Ana passam a ser reconhecidas pela imagem do nome. O mapa **Aatlis** (descrito na v1.2.19, mas fora da tag dela) entra nesta versão. ### 6v6 com detecção automática - **Detecção pela scoreboard**: no 6v6 as linhas são mais baixas e a tabela inimiga começa mais acima. O `infra/format_detect.py` (novo) lê"
 }
