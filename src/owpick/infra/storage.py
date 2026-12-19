@@ -157,15 +157,19 @@ def sync_role_files(role_of) -> bool:
 # Lineup / bans / mapa (gerados pelo pipeline; lidos pelo scoring standalone)
 # ---------------------------------------------------------------------------
 def read_lineup(filepath: str | None = None) -> tuple[list[str], list[str]]:
-    """Lê lineup.txt: linhas [:4] = aliados; linhas [4:9] = inimigos."""
+    """Lê lineup.txt (um slot por linha, sem o do jogador; vazia = não identificado).
+
+    5v5: linhas [:4] = aliados e [4:9] = inimigos. 6v6 (11 linhas): [:5] e [5:11].
+    """
     if filepath is None:
         filepath = paths.cache_file(LINEUP_FILE)
     if not os.path.exists(filepath):
         raise FileNotFoundError(filepath)
     with open(filepath, encoding="utf-8") as f:
         lines = [line.strip() for line in f.readlines()]
-    allies = [a for a in lines[:4] if a]
-    enemies = [e for e in lines[4:9] if e]
+    team = 6 if len(lines) >= 11 else 5
+    allies = [a for a in lines[: team - 1] if a]
+    enemies = [e for e in lines[team - 1 : 2 * team - 1] if e]
     return allies, enemies
 
 

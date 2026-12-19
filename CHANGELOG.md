@@ -4,10 +4,46 @@ Todas as mudanças relevantes de versão são documentadas aqui.
 
 ---
 
+## [v1.2.20] — 2026-12-18
+
+O OWPick passa a funcionar no **6v6** e descobre sozinho se a partida é 5v5 ou 6v6.
+D.Va, Mei e Ana passam a ser reconhecidas pela imagem do nome. O mapa **Aatlis**
+(descrito na v1.2.19, mas fora da tag dela) entra nesta versão.
+
+### 6v6 com detecção automática
+
+- **Detecção pela scoreboard**: no 6v6 as linhas são mais baixas e a tabela inimiga
+  começa mais acima. O `infra/format_detect.py` (novo) lê essa diferença na própria
+  captura, sem depender das cores de time. O console mostra o formato
+  (`Formato da partida: 6v6`). Se não der para decidir, vale o 5v5.
+- **Slots do 6v6**: 2 tanks, 2 DPS e 2 suportes por time, com geometria, tamanho de
+  retrato e região do nome do herói próprios (`formats` em
+  `data/layouts/ow_hero_select.json`). O slot do jogador passa a ser ally3 de DPS e
+  ally5 de Suporte.
+- **Coluna DUO**: continua valendo só no 5v5; no 6v6 aparece zerada.
+
+### Corrigido
+
+- **D.Va, Mei e Ana**: nomes de três letras eram o ponto fraco do OCR, e em algumas
+  resoluções a D.Va e a Mei não eram lidas (o ranking caía na role do menu). Os três
+  agora são reconhecidos comparando a imagem do nome (`assets/heroes/nomes/`), antes do
+  OCR. D.Va e Mei acertam de 720p a 4K nas 5 capturas reais. O modelo da Ana foi
+  montado com as letras de outro nome e ainda não foi conferido em captura real.
+- **Heróis fantasmas antes da partida**: a silhueta "?" de quem ainda não revelou o
+  herói era lida como D.Mon, Soldier: 76 ou Moira. Agora o slot fica fora do ranking e
+  o console avisa (`Herói ainda não revelado: ...`). Vale também no 5v5.
+
+Calibrado em um replay de 18/12/2026 (2K, antes de a partida começar). Retratos inimigos
+e a tabela com perks no 6v6 ainda não têm captura real, só montagens. Testes:
+`tests/test_team_format.py` (novo).
+
+---
+
 ## [v1.2.19] — 2026-12-12
 
 Entra o **Hudson**, DPS novo da Season 6, com counters, sinergias, regras de
-dupla, templates e ícone de ban. As **stats de meta** passam a sair de um
+dupla, templates e ícone de ban, e o mapa **Aatlis** (Flashpoint), que o OCR lia
+como Ilios. As **stats de meta** passam a sair de um
 estimador de **Mestre + Grão-Mestre** que pesa cada fonte pelo que os dados
 justificam e dá prioridade ao dado mais recente: some o ruído de começo de
 patch (winrates de 0% e 100% por mapa). O `coletar_stats2` ganhou duas
@@ -25,8 +61,9 @@ os mapas, e o regex que fazia o herói seguinte a um `-1` perder o dado.
   54: *counter rating* do counterwatch.gg na Season 6 (16.746 partidas), com os
   limiares calibrados na D.Mon. O Hudson **pune** Wrecking Ball (−2, único ±2), D.Va,
   Zarya, Soldier: 76, Jetpack Cat, Mercy, Mauga, Echo, Hazard e Doctrine (−1), e
-  **sofre** com Symmetra, Brigitte, Shion, Moira, D.Mon, Sombra, Junkrat, Kiriko e
-  Reinhardt (+1). Nenhum guia teve as 2 fontes exigidas para mover um valor.
+  **sofre** com Symmetra, Brigitte, Shion, Moira, D.Mon, Sombra, Junkrat, Kiriko,
+  Reinhardt e Domina (+1). Nenhum guia teve as 2 fontes exigidas para mover um
+  valor. A Domina (rating +2.6, abaixo do limiar) é +1 por decisão do autor.
 - **Sinergias** (`heroes ally.xlsx` → `synergies.csv`) **só contra Tanks e
   Suportes**. O bloco DPS × DPS fica vazio (a dupla é a coluna DUO). +1 com Zarya,
   Winston, Reinhardt, Sombra, Ana, Lifeweaver e Moira (dado de dupla), Kiriko e Lúcio
@@ -35,16 +72,16 @@ os mapas, e o regex que fazia o herói seguinte a um `-1` perder o dado.
 - **Templates do lineup**: o recorte 2K saiu de um replay do OBS (mediana de ~90
   frames da tela de seleção), e o 720p foi reduzido com LANCZOS para 41×41. **Ícone
   de ban**: o retrato oficial (OverFast), pelo processo de sempre.
-- **Stats** nos 30 mapas como DPS (ver abaixo).
+- **Stats** nos 31 mapas como DPS (ver abaixo).
 
 Detalhes, fontes e valores de menor confiança em DOCUMENTACAO.md ("Tabela do
-Hudson"). Testes: `tests/test_hudson.py` (novo, 102 testes).
+Hudson"). Testes: `tests/test_hudson.py` (novo, 103 testes).
 
 ### Stats de meta: Mestre + GM com estimador bayesiano
 
 A página de rates da Blizzard só mostra dados desde o início do patch mais
 recente, e o patch de correção de 11/12 zerou a janela: em 12/12 havia ~1,5 dia
-de dados. Por mapa em GM, a coleta crua tinha 204 winrates de 0% e 108 de 100%.
+de dados. Por mapa em GM, a coleta crua tinha 213 winrates de 0% e 122 de 100%.
 
 - **Novo `tools/coletar_stats3.py`** (é o que publica o `stats_inputs.csv`): baixa
   Mestre, GM e todos os ranks da região-alvo (Americas) e Mestre/GM de Europa e
@@ -57,20 +94,42 @@ de dados. Por mapa em GM, a coleta crua tinha 204 winrates de 0% e 108 de 100%.
   fonte auxiliar (patch anterior, outra região) saem dos próprios dados, por
   máxima verossimilhança. Patch anterior perde peso com a idade (meia-vida de 28
   dias), e uma fonte que destoa num herói (buff/nerf) perde peso só nele.
-- **Pesos hoje**: no nível do herói, todos os ranks 42%, Mestre+GM atual 25%,
-  Europa+Ásia 31%, Season 5 2,5%. A Europa tem hoje só diferença de ruído em
-  relação às Américas e pesa 26%; a Ásia joga diferente e o próprio ajuste a reduz
+- **Pesos hoje**: no nível do herói, todos os ranks 39%, Mestre+GM atual 26%,
+  Europa+Ásia 32%, Season 5 3%. A Europa tem hoje só diferença de ruído em
+  relação às Américas e pesa 27%; a Ásia joga diferente e o próprio ajuste a reduz
   a 5%. O dado **por mapa** de Mestre+GM pesa 1,8% em média. Esse peso cresce
   sozinho à medida que o patch acumula partidas.
-- **Resultado**: nenhuma célula vazia; winrates entre 35,7% e 60,1%; desvio por
-  role de 3,0–4,1 pp (o GM cru tinha 27–29 pp); incerteza mediana ±1,35 pp;
+- **Resultado**: nenhuma célula vazia; winrates entre 34,5% e 60,9%; desvio por
+  role de 3,2–4,3 pp (o GM cru tinha 28–30 pp); incerteza mediana ±1,37 pp;
   pickrates somando 100/200/200 por mapa. Ex.: Hanzo em Circuit Royal, GM cru 0% →
-  52,8%.
+  53,0%.
 - O histórico já traz a Season 5 (reconstruída do CSV da v1.2.18) e as coletas de
   12/12 das três regiões. A pasta **não** entra no executável. Commite-a junto com o
   CSV.
 
 Modelo, validação e passo a passo em DOCUMENTACAO.md ("Stats de meta").
+
+### Novo mapa: Aatlis
+
+- **`MAPS_DATA`** passa a ter **31 mapas**: `("Aatlis", "aatlis", "Flashpoint")`.
+  O mapa já estava no filtro da Blizzard e no competitivo.
+- **Por que importava**: sem ele, o OCR lia `"AATLIS"` como **Ilios** (score 54,5,
+  acima do `MIN_CONFIDENCE` de 30), e o ranking usava o meta do Ilios. Agora
+  `"AATLIS"` dá 100 e `"ATLIS"` 90,9. Nenhuma de 2.248 variantes ruidosas dos
+  outros nomes e aliases passou a casar com o Aatlis.
+- O nome é o mesmo em PT-BR (e em es-MX), então **não precisa de alias**.
+- **Stats**: a página do Aatlis foi baixada nos três tiers das Américas e em
+  Mestre/GM de Europa e Ásia, no mesmo dia das outras, e entrou nas coletas de
+  11/12 de `data/stats_history/` (campo `nota`). A coleta da Season 5 não tem o
+  mapa, que nela só não contribui. Com o Aatlis, a identidade das fatias de tempo
+  de jogo fecha com todos os mapas. Isso reajustou o modelo: o expoente da pickrate
+  no ruído passou de 0,75 para 0,625, e os outros mapas mudaram 0,16 pp na
+  mediana (no máximo 1,31 pp). No Aatlis, o topo do MetaStrength é Junker Queen,
+  Brigitte e Tracer, e o fundo é Ana e Sojourn.
+- **Quem baixou stats pela opção 4 antes desta versão** tem um override em
+  `%APPDATA%` sem o Aatlis, que tem prioridade sobre o CSV embutido. Até a opção 4
+  ser usada de novo, o Aatlis fica com o MetaStrength neutro, e no modo `--debug` a
+  validação acusa o mapa faltando.
 
 ### Correções no `coletar_stats2`
 
@@ -92,10 +151,9 @@ Modelo, validação e passo a passo em DOCUMENTACAO.md ("Stats de meta").
   `test_suportes.py` ainda esperavam stats vazias ou zeradas, o que deixou de ser
   verdade com os dados reais da v1.2.17 (5 falhavam). Contagens e classes
   atualizadas em `test_utils.py`, `test_duo.py` e `test_scoring.py`.
-- Suíte: 696 passaram, 1 pulado, 4 xfailed.
-
-> O filtro de mapas da Blizzard tem o **Aatlis** (Flashpoint), que o projeto não
-> tem. O `coletar_stats3` avisa e ignora; adicionar o mapa fica para outra versão.
+- `tests/test_map_aliases.py`: o OCR do Aatlis não cai mais no Ilios (e o Ilios
+  continua Ilios).
+- Suíte: 701 passaram, 1 pulado, 4 xfailed.
 
 ---
 

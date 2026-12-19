@@ -159,7 +159,7 @@ class TestCanonicalData:
         assert len(heroes.HEROES_ROLES["SUP"]) == 16  # +Doctrine, +Sombra (v1.2.16)
 
     def test_map_count(self):
-        assert len(heroes.MAPS_DATA) == 30  # +Watchpoint: Grímsvötn (v1.2.16)
+        assert len(heroes.MAPS_DATA) == 31  # +Aatlis (v1.2.19)
 
     def test_neutral_pickrates(self):
         pr = heroes.get_role_neutral_pickrates()

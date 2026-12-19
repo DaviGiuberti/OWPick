@@ -92,6 +92,7 @@ def analyze(
         role = storage.read_role()
     with perf.stage("recorte", timed):
         cap = capture_mod.crop_capture(full_img, role)
+    _report(report, t("pipeline.format_detected", format=cap.team_format.name))
     if save_debug:
         capture_mod.save_debug_artifacts(cap)
 
@@ -126,9 +127,14 @@ def analyze(
 
     # Reporta slots do lineup NÃO identificados (score acima do limiar de
     # confiança) — a pior falha silenciosa era ranquear sobre lineup fictício.
+    # Os que o jogo ainda esconde (silhueta "?") saem juntos, numa linha só: antes
+    # de a partida começar é o time inimigo inteiro.
+    hidden = [slot_name[:-4] for slot_name in sorted(slots) if slots[slot_name].hidden]
+    if hidden:
+        _report(report, t("pipeline.slots_hidden", slots=", ".join(hidden)))
     for slot_name in sorted(slots):
         mr = slots[slot_name]
-        if not mr.confident:
+        if not mr.confident and not mr.hidden:
             _report(
                 report,
                 t("pipeline.slot_unidentified", slot=slot_name[:-4], score=f"{mr.score:.2f}"),

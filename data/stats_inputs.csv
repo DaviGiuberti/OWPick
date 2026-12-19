@@ -1,1651 +1,1706 @@
 map,map_type,map_slug,hero,role,winrate,pickrate
-Antarctic Peninsula,Control,antarctic-peninsula,Anran,DPS,51.38,2.22
-Antarctic Peninsula,Control,antarctic-peninsula,Ashe,DPS,52.42,4.66
-Antarctic Peninsula,Control,antarctic-peninsula,Bastion,DPS,46.88,2.09
-Antarctic Peninsula,Control,antarctic-peninsula,Cassidy,DPS,48.74,20.99
-Antarctic Peninsula,Control,antarctic-peninsula,Echo,DPS,52.42,5.59
-Antarctic Peninsula,Control,antarctic-peninsula,Emre,DPS,41.72,2.11
-Antarctic Peninsula,Control,antarctic-peninsula,Freja,DPS,49.21,4.88
-Antarctic Peninsula,Control,antarctic-peninsula,Genji,DPS,50.67,18.99
-Antarctic Peninsula,Control,antarctic-peninsula,Hanzo,DPS,52.58,2.38
-Antarctic Peninsula,Control,antarctic-peninsula,Hudson,DPS,47.92,32.69
-Antarctic Peninsula,Control,antarctic-peninsula,Junkrat,DPS,50.94,3.64
-Antarctic Peninsula,Control,antarctic-peninsula,Mei,DPS,54.82,3.08
-Antarctic Peninsula,Control,antarctic-peninsula,Pharah,DPS,48.79,3.18
-Antarctic Peninsula,Control,antarctic-peninsula,Reaper,DPS,50.17,10.76
-Antarctic Peninsula,Control,antarctic-peninsula,Shion,DPS,51.90,23.33
-Antarctic Peninsula,Control,antarctic-peninsula,Sierra,DPS,46.30,2.20
-Antarctic Peninsula,Control,antarctic-peninsula,Sojourn,DPS,45.90,13.05
-Antarctic Peninsula,Control,antarctic-peninsula,Soldier: 76,DPS,51.40,8.65
-Antarctic Peninsula,Control,antarctic-peninsula,Symmetra,DPS,58.67,2.31
-Antarctic Peninsula,Control,antarctic-peninsula,Torbjörn,DPS,56.12,3.23
-Antarctic Peninsula,Control,antarctic-peninsula,Tracer,DPS,50.32,23.62
-Antarctic Peninsula,Control,antarctic-peninsula,Vendetta,DPS,50.89,3.16
-Antarctic Peninsula,Control,antarctic-peninsula,Venture,DPS,49.14,1.51
-Antarctic Peninsula,Control,antarctic-peninsula,Widowmaker,DPS,35.95,1.67
-Antarctic Peninsula,Control,antarctic-peninsula,D.Mon,TANK,56.93,4.08
-Antarctic Peninsula,Control,antarctic-peninsula,D.Va,TANK,47.41,3.33
-Antarctic Peninsula,Control,antarctic-peninsula,Domina,TANK,56.61,2.06
-Antarctic Peninsula,Control,antarctic-peninsula,Doomfist,TANK,49.88,14.82
-Antarctic Peninsula,Control,antarctic-peninsula,Hazard,TANK,45.25,9.57
-Antarctic Peninsula,Control,antarctic-peninsula,Junker Queen,TANK,54.63,13.25
-Antarctic Peninsula,Control,antarctic-peninsula,Mauga,TANK,49.99,6.25
-Antarctic Peninsula,Control,antarctic-peninsula,Orisa,TANK,49.24,6.94
-Antarctic Peninsula,Control,antarctic-peninsula,Ramattra,TANK,46.15,2.04
-Antarctic Peninsula,Control,antarctic-peninsula,Reinhardt,TANK,51.70,7.94
-Antarctic Peninsula,Control,antarctic-peninsula,Roadhog,TANK,51.26,3.95
-Antarctic Peninsula,Control,antarctic-peninsula,Sigma,TANK,46.31,2.88
-Antarctic Peninsula,Control,antarctic-peninsula,Winston,TANK,50.80,9.77
-Antarctic Peninsula,Control,antarctic-peninsula,Wrecking Ball,TANK,40.39,5.25
-Antarctic Peninsula,Control,antarctic-peninsula,Zarya,TANK,50.50,7.86
-Antarctic Peninsula,Control,antarctic-peninsula,Ana,SUP,43.50,21.81
-Antarctic Peninsula,Control,antarctic-peninsula,Baptiste,SUP,54.56,2.74
-Antarctic Peninsula,Control,antarctic-peninsula,Brigitte,SUP,55.09,23.84
-Antarctic Peninsula,Control,antarctic-peninsula,Doctrine,SUP,47.64,14.75
-Antarctic Peninsula,Control,antarctic-peninsula,Illari,SUP,53.46,2.66
-Antarctic Peninsula,Control,antarctic-peninsula,Jetpack Cat,SUP,44.87,4.43
-Antarctic Peninsula,Control,antarctic-peninsula,Juno,SUP,51.77,20.20
-Antarctic Peninsula,Control,antarctic-peninsula,Kiriko,SUP,48.88,43.94
-Antarctic Peninsula,Control,antarctic-peninsula,Lifeweaver,SUP,50.50,5.17
-Antarctic Peninsula,Control,antarctic-peninsula,Lúcio,SUP,51.97,8.76
-Antarctic Peninsula,Control,antarctic-peninsula,Mercy,SUP,49.76,9.79
-Antarctic Peninsula,Control,antarctic-peninsula,Mizuki,SUP,52.92,7.77
-Antarctic Peninsula,Control,antarctic-peninsula,Moira,SUP,51.79,13.56
-Antarctic Peninsula,Control,antarctic-peninsula,Sombra,SUP,47.53,8.92
-Antarctic Peninsula,Control,antarctic-peninsula,Wuyang,SUP,53.07,3.84
-Antarctic Peninsula,Control,antarctic-peninsula,Zenyatta,SUP,52.85,7.83
-Busan,Control,busan,Anran,DPS,51.24,2.12
-Busan,Control,busan,Ashe,DPS,48.84,6.11
-Busan,Control,busan,Bastion,DPS,48.50,2.00
-Busan,Control,busan,Cassidy,DPS,50.49,17.71
-Busan,Control,busan,Echo,DPS,51.16,5.01
-Busan,Control,busan,Emre,DPS,49.29,2.44
-Busan,Control,busan,Freja,DPS,46.96,5.69
-Busan,Control,busan,Genji,DPS,50.54,19.61
-Busan,Control,busan,Hanzo,DPS,51.04,2.37
-Busan,Control,busan,Hudson,DPS,47.24,32.34
-Busan,Control,busan,Junkrat,DPS,48.61,2.98
-Busan,Control,busan,Mei,DPS,51.68,2.74
-Busan,Control,busan,Pharah,DPS,51.56,3.22
-Busan,Control,busan,Reaper,DPS,47.70,9.47
-Busan,Control,busan,Shion,DPS,53.45,22.62
-Busan,Control,busan,Sierra,DPS,48.62,2.53
-Busan,Control,busan,Sojourn,DPS,46.02,12.60
-Busan,Control,busan,Soldier: 76,DPS,52.57,10.40
-Busan,Control,busan,Symmetra,DPS,56.16,1.67
-Busan,Control,busan,Torbjörn,DPS,55.90,3.26
-Busan,Control,busan,Tracer,DPS,49.43,23.97
-Busan,Control,busan,Vendetta,DPS,50.68,3.43
-Busan,Control,busan,Venture,DPS,48.88,1.43
-Busan,Control,busan,Widowmaker,DPS,52.25,4.28
-Busan,Control,busan,D.Mon,TANK,54.42,4.46
-Busan,Control,busan,D.Va,TANK,48.85,4.50
-Busan,Control,busan,Domina,TANK,49.87,2.15
-Busan,Control,busan,Doomfist,TANK,45.68,13.84
-Busan,Control,busan,Hazard,TANK,45.33,8.16
-Busan,Control,busan,Junker Queen,TANK,55.93,11.99
-Busan,Control,busan,Mauga,TANK,46.62,6.50
-Busan,Control,busan,Orisa,TANK,46.42,6.72
-Busan,Control,busan,Ramattra,TANK,49.76,1.88
-Busan,Control,busan,Reinhardt,TANK,53.46,7.24
-Busan,Control,busan,Roadhog,TANK,51.86,4.04
-Busan,Control,busan,Sigma,TANK,46.44,3.03
-Busan,Control,busan,Winston,TANK,53.54,13.37
-Busan,Control,busan,Wrecking Ball,TANK,47.38,5.38
-Busan,Control,busan,Zarya,TANK,50.44,6.73
-Busan,Control,busan,Ana,SUP,44.13,24.16
-Busan,Control,busan,Baptiste,SUP,50.40,2.51
-Busan,Control,busan,Brigitte,SUP,54.75,24.13
-Busan,Control,busan,Doctrine,SUP,48.50,15.22
-Busan,Control,busan,Illari,SUP,47.97,2.53
-Busan,Control,busan,Jetpack Cat,SUP,48.55,5.09
-Busan,Control,busan,Juno,SUP,51.34,19.73
-Busan,Control,busan,Kiriko,SUP,49.74,42.50
-Busan,Control,busan,Lifeweaver,SUP,52.61,5.60
-Busan,Control,busan,Lúcio,SUP,48.04,7.44
-Busan,Control,busan,Mercy,SUP,49.02,9.25
-Busan,Control,busan,Mizuki,SUP,49.63,6.63
-Busan,Control,busan,Moira,SUP,52.43,13.56
-Busan,Control,busan,Sombra,SUP,49.52,9.08
-Busan,Control,busan,Wuyang,SUP,51.34,3.77
-Busan,Control,busan,Zenyatta,SUP,53.80,8.80
-Ilios,Control,ilios,Anran,DPS,51.70,2.33
-Ilios,Control,ilios,Ashe,DPS,46.65,4.57
-Ilios,Control,ilios,Bastion,DPS,46.02,1.83
-Ilios,Control,ilios,Cassidy,DPS,46.11,17.31
-Ilios,Control,ilios,Echo,DPS,51.94,8.51
-Ilios,Control,ilios,Emre,DPS,40.74,1.82
-Ilios,Control,ilios,Freja,DPS,50.75,7.10
-Ilios,Control,ilios,Genji,DPS,51.43,19.63
-Ilios,Control,ilios,Hanzo,DPS,48.43,2.34
-Ilios,Control,ilios,Hudson,DPS,47.93,32.80
-Ilios,Control,ilios,Junkrat,DPS,56.33,3.92
-Ilios,Control,ilios,Mei,DPS,46.59,2.69
-Ilios,Control,ilios,Pharah,DPS,58.53,6.83
-Ilios,Control,ilios,Reaper,DPS,52.81,10.49
-Ilios,Control,ilios,Shion,DPS,52.26,19.21
-Ilios,Control,ilios,Sierra,DPS,45.86,2.37
-Ilios,Control,ilios,Sojourn,DPS,46.13,9.60
-Ilios,Control,ilios,Soldier: 76,DPS,48.28,7.61
-Ilios,Control,ilios,Symmetra,DPS,54.87,2.17
-Ilios,Control,ilios,Torbjörn,DPS,50.80,3.25
-Ilios,Control,ilios,Tracer,DPS,51.46,24.44
-Ilios,Control,ilios,Vendetta,DPS,52.67,3.44
-Ilios,Control,ilios,Venture,DPS,54.75,2.15
-Ilios,Control,ilios,Widowmaker,DPS,47.50,3.58
-Ilios,Control,ilios,D.Mon,TANK,55.45,2.97
-Ilios,Control,ilios,D.Va,TANK,45.15,4.41
-Ilios,Control,ilios,Domina,TANK,54.78,2.01
-Ilios,Control,ilios,Doomfist,TANK,49.32,14.98
-Ilios,Control,ilios,Hazard,TANK,47.13,10.00
-Ilios,Control,ilios,Junker Queen,TANK,57.27,10.67
-Ilios,Control,ilios,Mauga,TANK,46.19,5.23
-Ilios,Control,ilios,Orisa,TANK,48.00,7.12
-Ilios,Control,ilios,Ramattra,TANK,47.73,1.53
-Ilios,Control,ilios,Reinhardt,TANK,53.06,6.24
-Ilios,Control,ilios,Roadhog,TANK,51.40,6.23
-Ilios,Control,ilios,Sigma,TANK,44.17,2.42
-Ilios,Control,ilios,Winston,TANK,53.70,14.97
-Ilios,Control,ilios,Wrecking Ball,TANK,43.12,5.60
-Ilios,Control,ilios,Zarya,TANK,49.09,5.62
-Ilios,Control,ilios,Ana,SUP,43.80,18.23
-Ilios,Control,ilios,Baptiste,SUP,48.77,2.59
-Ilios,Control,ilios,Brigitte,SUP,55.09,24.01
-Ilios,Control,ilios,Doctrine,SUP,46.17,12.22
-Ilios,Control,ilios,Illari,SUP,48.60,2.47
-Ilios,Control,ilios,Jetpack Cat,SUP,50.16,7.44
-Ilios,Control,ilios,Juno,SUP,50.42,19.29
-Ilios,Control,ilios,Kiriko,SUP,49.10,41.14
-Ilios,Control,ilios,Lifeweaver,SUP,50.43,6.03
-Ilios,Control,ilios,Lúcio,SUP,57.03,15.97
-Ilios,Control,ilios,Mercy,SUP,50.97,11.39
-Ilios,Control,ilios,Mizuki,SUP,49.39,7.09
-Ilios,Control,ilios,Moira,SUP,51.99,12.94
-Ilios,Control,ilios,Sombra,SUP,50.82,9.21
-Ilios,Control,ilios,Wuyang,SUP,47.54,2.96
-Ilios,Control,ilios,Zenyatta,SUP,50.13,7.02
-Lijiang Tower,Control,lijiang-tower,Anran,DPS,50.83,2.12
-Lijiang Tower,Control,lijiang-tower,Ashe,DPS,45.39,3.99
-Lijiang Tower,Control,lijiang-tower,Bastion,DPS,44.39,2.01
-Lijiang Tower,Control,lijiang-tower,Cassidy,DPS,46.46,19.39
-Lijiang Tower,Control,lijiang-tower,Echo,DPS,51.15,6.19
-Lijiang Tower,Control,lijiang-tower,Emre,DPS,46.84,1.80
-Lijiang Tower,Control,lijiang-tower,Freja,DPS,48.98,5.19
-Lijiang Tower,Control,lijiang-tower,Genji,DPS,50.59,19.86
-Lijiang Tower,Control,lijiang-tower,Hanzo,DPS,49.38,2.71
-Lijiang Tower,Control,lijiang-tower,Hudson,DPS,48.78,31.11
-Lijiang Tower,Control,lijiang-tower,Junkrat,DPS,53.49,4.48
-Lijiang Tower,Control,lijiang-tower,Mei,DPS,50.48,3.00
-Lijiang Tower,Control,lijiang-tower,Pharah,DPS,58.57,6.98
-Lijiang Tower,Control,lijiang-tower,Reaper,DPS,49.98,11.25
-Lijiang Tower,Control,lijiang-tower,Shion,DPS,50.48,20.92
-Lijiang Tower,Control,lijiang-tower,Sierra,DPS,50.73,2.33
-Lijiang Tower,Control,lijiang-tower,Sojourn,DPS,47.83,12.87
-Lijiang Tower,Control,lijiang-tower,Soldier: 76,DPS,48.40,8.06
-Lijiang Tower,Control,lijiang-tower,Symmetra,DPS,59.30,3.06
-Lijiang Tower,Control,lijiang-tower,Torbjörn,DPS,54.37,2.76
-Lijiang Tower,Control,lijiang-tower,Tracer,DPS,49.28,22.52
-Lijiang Tower,Control,lijiang-tower,Vendetta,DPS,53.83,3.51
-Lijiang Tower,Control,lijiang-tower,Venture,DPS,50.80,1.94
-Lijiang Tower,Control,lijiang-tower,Widowmaker,DPS,44.31,1.96
-Lijiang Tower,Control,lijiang-tower,D.Mon,TANK,51.99,3.71
-Lijiang Tower,Control,lijiang-tower,D.Va,TANK,45.94,3.24
-Lijiang Tower,Control,lijiang-tower,Domina,TANK,55.30,1.93
-Lijiang Tower,Control,lijiang-tower,Doomfist,TANK,48.25,14.97
-Lijiang Tower,Control,lijiang-tower,Hazard,TANK,48.30,7.76
-Lijiang Tower,Control,lijiang-tower,Junker Queen,TANK,57.43,12.34
-Lijiang Tower,Control,lijiang-tower,Mauga,TANK,46.77,6.10
-Lijiang Tower,Control,lijiang-tower,Orisa,TANK,48.08,8.44
-Lijiang Tower,Control,lijiang-tower,Ramattra,TANK,48.78,1.97
-Lijiang Tower,Control,lijiang-tower,Reinhardt,TANK,56.09,8.27
-Lijiang Tower,Control,lijiang-tower,Roadhog,TANK,47.88,4.41
-Lijiang Tower,Control,lijiang-tower,Sigma,TANK,45.78,2.84
-Lijiang Tower,Control,lijiang-tower,Winston,TANK,52.84,9.65
-Lijiang Tower,Control,lijiang-tower,Wrecking Ball,TANK,43.27,6.04
-Lijiang Tower,Control,lijiang-tower,Zarya,TANK,45.56,8.36
-Lijiang Tower,Control,lijiang-tower,Ana,SUP,43.26,21.66
-Lijiang Tower,Control,lijiang-tower,Baptiste,SUP,46.91,2.58
-Lijiang Tower,Control,lijiang-tower,Brigitte,SUP,55.05,23.27
-Lijiang Tower,Control,lijiang-tower,Doctrine,SUP,45.30,12.89
-Lijiang Tower,Control,lijiang-tower,Illari,SUP,45.07,2.57
-Lijiang Tower,Control,lijiang-tower,Jetpack Cat,SUP,51.35,6.09
-Lijiang Tower,Control,lijiang-tower,Juno,SUP,50.87,20.18
-Lijiang Tower,Control,lijiang-tower,Kiriko,SUP,49.68,41.39
-Lijiang Tower,Control,lijiang-tower,Lifeweaver,SUP,49.47,5.26
-Lijiang Tower,Control,lijiang-tower,Lúcio,SUP,55.09,14.42
-Lijiang Tower,Control,lijiang-tower,Mercy,SUP,48.75,9.55
-Lijiang Tower,Control,lijiang-tower,Mizuki,SUP,53.83,7.59
-Lijiang Tower,Control,lijiang-tower,Moira,SUP,51.48,13.07
-Lijiang Tower,Control,lijiang-tower,Sombra,SUP,52.28,7.92
-Lijiang Tower,Control,lijiang-tower,Wuyang,SUP,49.12,3.43
-Lijiang Tower,Control,lijiang-tower,Zenyatta,SUP,52.88,8.14
-Nepal,Control,nepal,Anran,DPS,47.46,2.29
-Nepal,Control,nepal,Ashe,DPS,46.91,4.27
-Nepal,Control,nepal,Bastion,DPS,42.69,1.99
-Nepal,Control,nepal,Cassidy,DPS,49.47,17.42
-Nepal,Control,nepal,Echo,DPS,48.56,6.41
-Nepal,Control,nepal,Emre,DPS,43.35,2.08
-Nepal,Control,nepal,Freja,DPS,51.37,4.75
-Nepal,Control,nepal,Genji,DPS,50.52,20.03
-Nepal,Control,nepal,Hanzo,DPS,52.44,2.54
-Nepal,Control,nepal,Hudson,DPS,47.97,32.68
-Nepal,Control,nepal,Junkrat,DPS,55.37,4.29
-Nepal,Control,nepal,Mei,DPS,51.23,3.22
-Nepal,Control,nepal,Pharah,DPS,52.58,4.57
-Nepal,Control,nepal,Reaper,DPS,51.43,10.95
-Nepal,Control,nepal,Shion,DPS,52.47,22.39
-Nepal,Control,nepal,Sierra,DPS,47.77,2.50
-Nepal,Control,nepal,Sojourn,DPS,45.05,13.90
-Nepal,Control,nepal,Soldier: 76,DPS,50.64,8.69
-Nepal,Control,nepal,Symmetra,DPS,57.18,2.93
-Nepal,Control,nepal,Torbjörn,DPS,54.76,3.35
-Nepal,Control,nepal,Tracer,DPS,51.65,21.60
-Nepal,Control,nepal,Vendetta,DPS,52.85,3.87
-Nepal,Control,nepal,Venture,DPS,52.41,1.83
-Nepal,Control,nepal,Widowmaker,DPS,44.92,1.45
-Nepal,Control,nepal,D.Mon,TANK,55.11,3.77
-Nepal,Control,nepal,D.Va,TANK,47.17,3.55
-Nepal,Control,nepal,Domina,TANK,51.30,2.11
-Nepal,Control,nepal,Doomfist,TANK,47.67,15.30
-Nepal,Control,nepal,Hazard,TANK,48.63,8.36
-Nepal,Control,nepal,Junker Queen,TANK,54.02,11.25
-Nepal,Control,nepal,Mauga,TANK,47.13,5.82
-Nepal,Control,nepal,Orisa,TANK,51.36,8.27
-Nepal,Control,nepal,Ramattra,TANK,48.09,1.95
-Nepal,Control,nepal,Reinhardt,TANK,54.93,8.45
-Nepal,Control,nepal,Roadhog,TANK,50.47,5.33
-Nepal,Control,nepal,Sigma,TANK,46.84,3.12
-Nepal,Control,nepal,Winston,TANK,50.78,10.52
-Nepal,Control,nepal,Wrecking Ball,TANK,42.03,4.49
-Nepal,Control,nepal,Zarya,TANK,44.95,7.70
-Nepal,Control,nepal,Ana,SUP,45.05,22.92
-Nepal,Control,nepal,Baptiste,SUP,47.95,2.47
-Nepal,Control,nepal,Brigitte,SUP,56.06,23.53
-Nepal,Control,nepal,Doctrine,SUP,45.98,13.10
-Nepal,Control,nepal,Illari,SUP,47.03,2.32
-Nepal,Control,nepal,Jetpack Cat,SUP,49.81,5.63
-Nepal,Control,nepal,Juno,SUP,51.56,17.59
-Nepal,Control,nepal,Kiriko,SUP,49.77,43.57
-Nepal,Control,nepal,Lifeweaver,SUP,48.05,5.32
-Nepal,Control,nepal,Lúcio,SUP,50.19,11.77
-Nepal,Control,nepal,Mercy,SUP,49.66,10.37
-Nepal,Control,nepal,Mizuki,SUP,51.83,7.30
-Nepal,Control,nepal,Moira,SUP,52.54,14.01
-Nepal,Control,nepal,Sombra,SUP,50.44,8.14
-Nepal,Control,nepal,Wuyang,SUP,52.69,3.57
-Nepal,Control,nepal,Zenyatta,SUP,51.91,8.40
-Oasis,Control,oasis,Anran,DPS,48.48,2.15
-Oasis,Control,oasis,Ashe,DPS,48.96,3.53
-Oasis,Control,oasis,Bastion,DPS,46.77,2.08
-Oasis,Control,oasis,Cassidy,DPS,47.95,19.91
-Oasis,Control,oasis,Echo,DPS,50.15,6.14
-Oasis,Control,oasis,Emre,DPS,48.93,1.84
-Oasis,Control,oasis,Freja,DPS,41.11,5.00
-Oasis,Control,oasis,Genji,DPS,52.78,18.82
-Oasis,Control,oasis,Hanzo,DPS,47.61,2.24
-Oasis,Control,oasis,Hudson,DPS,50.94,35.40
-Oasis,Control,oasis,Junkrat,DPS,53.50,3.63
-Oasis,Control,oasis,Mei,DPS,48.67,2.85
-Oasis,Control,oasis,Pharah,DPS,54.40,3.78
-Oasis,Control,oasis,Reaper,DPS,50.57,10.71
-Oasis,Control,oasis,Shion,DPS,53.22,24.41
-Oasis,Control,oasis,Sierra,DPS,48.03,2.38
-Oasis,Control,oasis,Sojourn,DPS,47.68,12.17
-Oasis,Control,oasis,Soldier: 76,DPS,47.86,8.37
-Oasis,Control,oasis,Symmetra,DPS,54.46,2.10
-Oasis,Control,oasis,Torbjörn,DPS,56.45,3.17
-Oasis,Control,oasis,Tracer,DPS,49.41,22.88
-Oasis,Control,oasis,Vendetta,DPS,51.63,3.11
-Oasis,Control,oasis,Venture,DPS,52.13,1.79
-Oasis,Control,oasis,Widowmaker,DPS,41.47,1.55
-Oasis,Control,oasis,D.Mon,TANK,50.10,3.92
-Oasis,Control,oasis,D.Va,TANK,45.98,3.96
-Oasis,Control,oasis,Domina,TANK,55.91,1.94
-Oasis,Control,oasis,Doomfist,TANK,47.08,13.86
-Oasis,Control,oasis,Hazard,TANK,43.62,9.04
-Oasis,Control,oasis,Junker Queen,TANK,59.16,11.87
-Oasis,Control,oasis,Mauga,TANK,50.03,6.74
-Oasis,Control,oasis,Orisa,TANK,48.38,7.73
-Oasis,Control,oasis,Ramattra,TANK,50.24,1.96
-Oasis,Control,oasis,Reinhardt,TANK,52.39,7.13
-Oasis,Control,oasis,Roadhog,TANK,50.70,4.11
-Oasis,Control,oasis,Sigma,TANK,48.11,2.93
-Oasis,Control,oasis,Winston,TANK,53.39,11.83
-Oasis,Control,oasis,Wrecking Ball,TANK,38.97,5.30
-Oasis,Control,oasis,Zarya,TANK,48.16,7.68
-Oasis,Control,oasis,Ana,SUP,43.83,18.62
-Oasis,Control,oasis,Baptiste,SUP,48.15,2.84
-Oasis,Control,oasis,Brigitte,SUP,55.51,25.39
-Oasis,Control,oasis,Doctrine,SUP,47.71,13.38
-Oasis,Control,oasis,Illari,SUP,47.36,2.68
-Oasis,Control,oasis,Jetpack Cat,SUP,50.91,4.77
-Oasis,Control,oasis,Juno,SUP,51.31,19.65
-Oasis,Control,oasis,Kiriko,SUP,48.36,46.32
-Oasis,Control,oasis,Lifeweaver,SUP,47.25,4.98
-Oasis,Control,oasis,Lúcio,SUP,49.98,9.56
-Oasis,Control,oasis,Mercy,SUP,50.97,10.01
-Oasis,Control,oasis,Mizuki,SUP,52.86,7.32
-Oasis,Control,oasis,Moira,SUP,53.35,13.98
-Oasis,Control,oasis,Sombra,SUP,52.19,8.91
-Oasis,Control,oasis,Wuyang,SUP,45.99,3.63
-Oasis,Control,oasis,Zenyatta,SUP,53.74,7.96
-Samoa,Control,samoa,Anran,DPS,52.12,2.45
-Samoa,Control,samoa,Ashe,DPS,46.97,4.48
-Samoa,Control,samoa,Bastion,DPS,47.00,2.23
-Samoa,Control,samoa,Cassidy,DPS,49.00,21.00
-Samoa,Control,samoa,Echo,DPS,50.20,5.78
-Samoa,Control,samoa,Emre,DPS,48.48,2.32
-Samoa,Control,samoa,Freja,DPS,48.40,4.73
-Samoa,Control,samoa,Genji,DPS,52.66,19.08
-Samoa,Control,samoa,Hanzo,DPS,48.31,2.48
-Samoa,Control,samoa,Hudson,DPS,49.22,32.03
-Samoa,Control,samoa,Junkrat,DPS,52.07,3.48
-Samoa,Control,samoa,Mei,DPS,49.17,2.86
-Samoa,Control,samoa,Pharah,DPS,52.64,3.76
-Samoa,Control,samoa,Reaper,DPS,50.21,10.23
-Samoa,Control,samoa,Shion,DPS,51.65,23.90
-Samoa,Control,samoa,Sierra,DPS,47.09,2.37
-Samoa,Control,samoa,Sojourn,DPS,49.29,13.34
-Samoa,Control,samoa,Soldier: 76,DPS,48.29,8.43
-Samoa,Control,samoa,Symmetra,DPS,58.96,2.23
-Samoa,Control,samoa,Torbjörn,DPS,56.73,3.24
-Samoa,Control,samoa,Tracer,DPS,51.16,23.43
-Samoa,Control,samoa,Vendetta,DPS,47.45,2.93
-Samoa,Control,samoa,Venture,DPS,54.00,1.50
-Samoa,Control,samoa,Widowmaker,DPS,41.03,1.73
-Samoa,Control,samoa,D.Mon,TANK,48.89,3.56
-Samoa,Control,samoa,D.Va,TANK,44.43,3.35
-Samoa,Control,samoa,Domina,TANK,50.15,1.99
-Samoa,Control,samoa,Doomfist,TANK,49.15,14.60
-Samoa,Control,samoa,Hazard,TANK,42.95,8.41
-Samoa,Control,samoa,Junker Queen,TANK,58.12,13.67
-Samoa,Control,samoa,Mauga,TANK,51.29,6.98
-Samoa,Control,samoa,Orisa,TANK,45.41,7.35
-Samoa,Control,samoa,Ramattra,TANK,48.69,1.98
-Samoa,Control,samoa,Reinhardt,TANK,54.28,7.79
-Samoa,Control,samoa,Roadhog,TANK,52.05,3.80
-Samoa,Control,samoa,Sigma,TANK,47.71,3.02
-Samoa,Control,samoa,Winston,TANK,53.22,10.69
-Samoa,Control,samoa,Wrecking Ball,TANK,43.46,5.26
-Samoa,Control,samoa,Zarya,TANK,49.89,7.54
-Samoa,Control,samoa,Ana,SUP,46.74,22.67
-Samoa,Control,samoa,Baptiste,SUP,48.59,2.58
-Samoa,Control,samoa,Brigitte,SUP,53.54,24.51
-Samoa,Control,samoa,Doctrine,SUP,45.04,14.42
-Samoa,Control,samoa,Illari,SUP,52.51,2.48
-Samoa,Control,samoa,Jetpack Cat,SUP,47.12,4.59
-Samoa,Control,samoa,Juno,SUP,52.31,19.57
-Samoa,Control,samoa,Kiriko,SUP,49.11,44.10
-Samoa,Control,samoa,Lifeweaver,SUP,49.74,4.84
-Samoa,Control,samoa,Lúcio,SUP,52.54,8.93
-Samoa,Control,samoa,Mercy,SUP,48.82,9.52
-Samoa,Control,samoa,Mizuki,SUP,51.05,7.30
-Samoa,Control,samoa,Moira,SUP,52.67,13.43
-Samoa,Control,samoa,Sombra,SUP,50.39,8.72
-Samoa,Control,samoa,Wuyang,SUP,46.61,3.87
-Samoa,Control,samoa,Zenyatta,SUP,52.93,8.47
-Circuit Royal,Escort,circuit-royal,Anran,DPS,52.13,1.88
-Circuit Royal,Escort,circuit-royal,Ashe,DPS,57.49,12.97
-Circuit Royal,Escort,circuit-royal,Bastion,DPS,45.47,3.86
-Circuit Royal,Escort,circuit-royal,Cassidy,DPS,46.60,13.43
-Circuit Royal,Escort,circuit-royal,Echo,DPS,50.65,7.18
-Circuit Royal,Escort,circuit-royal,Emre,DPS,47.93,3.77
-Circuit Royal,Escort,circuit-royal,Freja,DPS,48.29,8.64
-Circuit Royal,Escort,circuit-royal,Genji,DPS,51.86,17.41
-Circuit Royal,Escort,circuit-royal,Hanzo,DPS,52.79,4.58
-Circuit Royal,Escort,circuit-royal,Hudson,DPS,50.29,26.55
-Circuit Royal,Escort,circuit-royal,Junkrat,DPS,48.99,4.79
-Circuit Royal,Escort,circuit-royal,Mei,DPS,49.85,3.57
-Circuit Royal,Escort,circuit-royal,Pharah,DPS,48.14,4.28
-Circuit Royal,Escort,circuit-royal,Reaper,DPS,46.68,7.42
-Circuit Royal,Escort,circuit-royal,Shion,DPS,50.15,16.16
-Circuit Royal,Escort,circuit-royal,Sierra,DPS,49.12,3.44
-Circuit Royal,Escort,circuit-royal,Sojourn,DPS,47.22,19.28
-Circuit Royal,Escort,circuit-royal,Soldier: 76,DPS,47.18,10.95
-Circuit Royal,Escort,circuit-royal,Symmetra,DPS,56.05,1.96
-Circuit Royal,Escort,circuit-royal,Torbjörn,DPS,55.21,5.26
-Circuit Royal,Escort,circuit-royal,Tracer,DPS,47.86,11.03
-Circuit Royal,Escort,circuit-royal,Vendetta,DPS,49.38,2.65
-Circuit Royal,Escort,circuit-royal,Venture,DPS,55.82,1.39
-Circuit Royal,Escort,circuit-royal,Widowmaker,DPS,54.20,7.57
-Circuit Royal,Escort,circuit-royal,D.Mon,TANK,46.10,2.96
-Circuit Royal,Escort,circuit-royal,D.Va,TANK,42.97,3.83
-Circuit Royal,Escort,circuit-royal,Domina,TANK,57.35,4.12
-Circuit Royal,Escort,circuit-royal,Doomfist,TANK,50.75,11.89
-Circuit Royal,Escort,circuit-royal,Hazard,TANK,41.89,5.44
-Circuit Royal,Escort,circuit-royal,Junker Queen,TANK,52.26,8.15
-Circuit Royal,Escort,circuit-royal,Mauga,TANK,48.47,6.35
-Circuit Royal,Escort,circuit-royal,Orisa,TANK,48.75,9.33
-Circuit Royal,Escort,circuit-royal,Ramattra,TANK,50.51,3.14
-Circuit Royal,Escort,circuit-royal,Reinhardt,TANK,53.91,8.49
-Circuit Royal,Escort,circuit-royal,Roadhog,TANK,41.25,4.01
-Circuit Royal,Escort,circuit-royal,Sigma,TANK,53.43,8.88
-Circuit Royal,Escort,circuit-royal,Winston,TANK,51.05,11.26
-Circuit Royal,Escort,circuit-royal,Wrecking Ball,TANK,42.11,4.58
-Circuit Royal,Escort,circuit-royal,Zarya,TANK,48.47,7.58
-Circuit Royal,Escort,circuit-royal,Ana,SUP,48.14,33.17
-Circuit Royal,Escort,circuit-royal,Baptiste,SUP,47.12,3.70
-Circuit Royal,Escort,circuit-royal,Brigitte,SUP,47.84,11.29
-Circuit Royal,Escort,circuit-royal,Doctrine,SUP,47.70,17.17
-Circuit Royal,Escort,circuit-royal,Illari,SUP,47.06,4.41
-Circuit Royal,Escort,circuit-royal,Jetpack Cat,SUP,44.23,4.00
-Circuit Royal,Escort,circuit-royal,Juno,SUP,55.29,20.90
-Circuit Royal,Escort,circuit-royal,Kiriko,SUP,49.75,38.79
-Circuit Royal,Escort,circuit-royal,Lifeweaver,SUP,51.73,6.97
-Circuit Royal,Escort,circuit-royal,Lúcio,SUP,45.68,5.43
-Circuit Royal,Escort,circuit-royal,Mercy,SUP,50.18,12.74
-Circuit Royal,Escort,circuit-royal,Mizuki,SUP,47.46,6.17
-Circuit Royal,Escort,circuit-royal,Moira,SUP,50.67,12.68
-Circuit Royal,Escort,circuit-royal,Sombra,SUP,49.25,6.36
-Circuit Royal,Escort,circuit-royal,Wuyang,SUP,50.73,4.28
-Circuit Royal,Escort,circuit-royal,Zenyatta,SUP,55.86,11.94
-Dorado,Escort,dorado,Anran,DPS,51.42,2.14
-Dorado,Escort,dorado,Ashe,DPS,54.90,7.89
-Dorado,Escort,dorado,Bastion,DPS,44.23,2.96
-Dorado,Escort,dorado,Cassidy,DPS,48.70,16.87
-Dorado,Escort,dorado,Echo,DPS,51.38,7.50
-Dorado,Escort,dorado,Emre,DPS,49.04,3.06
-Dorado,Escort,dorado,Freja,DPS,55.28,6.50
-Dorado,Escort,dorado,Genji,DPS,55.72,17.92
-Dorado,Escort,dorado,Hanzo,DPS,53.52,3.21
-Dorado,Escort,dorado,Hudson,DPS,51.41,33.42
-Dorado,Escort,dorado,Junkrat,DPS,49.28,4.76
-Dorado,Escort,dorado,Mei,DPS,46.48,3.58
-Dorado,Escort,dorado,Pharah,DPS,51.57,5.07
-Dorado,Escort,dorado,Reaper,DPS,49.66,11.70
-Dorado,Escort,dorado,Shion,DPS,50.12,16.55
-Dorado,Escort,dorado,Sierra,DPS,48.19,2.85
-Dorado,Escort,dorado,Sojourn,DPS,44.60,13.77
-Dorado,Escort,dorado,Soldier: 76,DPS,47.52,10.37
-Dorado,Escort,dorado,Symmetra,DPS,46.83,2.82
-Dorado,Escort,dorado,Torbjörn,DPS,52.25,4.66
-Dorado,Escort,dorado,Tracer,DPS,49.56,14.04
-Dorado,Escort,dorado,Vendetta,DPS,48.35,3.22
-Dorado,Escort,dorado,Venture,DPS,50.27,1.55
-Dorado,Escort,dorado,Widowmaker,DPS,51.46,3.58
-Dorado,Escort,dorado,D.Mon,TANK,56.30,2.92
-Dorado,Escort,dorado,D.Va,TANK,48.93,5.39
-Dorado,Escort,dorado,Domina,TANK,50.94,2.82
-Dorado,Escort,dorado,Doomfist,TANK,53.46,11.95
-Dorado,Escort,dorado,Hazard,TANK,49.90,8.88
-Dorado,Escort,dorado,Junker Queen,TANK,52.23,8.67
-Dorado,Escort,dorado,Mauga,TANK,44.98,5.97
-Dorado,Escort,dorado,Orisa,TANK,46.92,8.28
-Dorado,Escort,dorado,Ramattra,TANK,50.52,2.35
-Dorado,Escort,dorado,Reinhardt,TANK,50.40,7.31
-Dorado,Escort,dorado,Roadhog,TANK,48.60,4.06
-Dorado,Escort,dorado,Sigma,TANK,48.51,4.97
-Dorado,Escort,dorado,Winston,TANK,55.70,15.81
-Dorado,Escort,dorado,Wrecking Ball,TANK,47.87,4.40
-Dorado,Escort,dorado,Zarya,TANK,50.79,6.22
-Dorado,Escort,dorado,Ana,SUP,46.06,23.91
-Dorado,Escort,dorado,Baptiste,SUP,44.93,3.58
-Dorado,Escort,dorado,Brigitte,SUP,49.79,18.02
-Dorado,Escort,dorado,Doctrine,SUP,52.13,15.97
-Dorado,Escort,dorado,Illari,SUP,48.33,4.18
-Dorado,Escort,dorado,Jetpack Cat,SUP,46.16,5.12
-Dorado,Escort,dorado,Juno,SUP,52.63,18.85
-Dorado,Escort,dorado,Kiriko,SUP,47.76,41.85
-Dorado,Escort,dorado,Lifeweaver,SUP,52.40,6.63
-Dorado,Escort,dorado,Lúcio,SUP,46.17,6.44
-Dorado,Escort,dorado,Mercy,SUP,53.69,12.29
-Dorado,Escort,dorado,Mizuki,SUP,50.63,7.06
-Dorado,Escort,dorado,Moira,SUP,49.55,14.52
-Dorado,Escort,dorado,Sombra,SUP,53.99,8.02
-Dorado,Escort,dorado,Wuyang,SUP,49.88,3.88
-Dorado,Escort,dorado,Zenyatta,SUP,54.63,9.67
-Havana,Escort,havana,Anran,DPS,51.92,1.95
-Havana,Escort,havana,Ashe,DPS,51.18,11.97
-Havana,Escort,havana,Bastion,DPS,46.35,3.49
-Havana,Escort,havana,Cassidy,DPS,45.89,14.70
-Havana,Escort,havana,Echo,DPS,45.78,5.38
-Havana,Escort,havana,Emre,DPS,50.57,3.78
-Havana,Escort,havana,Freja,DPS,49.52,7.59
-Havana,Escort,havana,Genji,DPS,50.44,17.70
-Havana,Escort,havana,Hanzo,DPS,52.85,4.65
-Havana,Escort,havana,Hudson,DPS,53.78,28.41
-Havana,Escort,havana,Junkrat,DPS,49.73,3.88
-Havana,Escort,havana,Mei,DPS,50.62,3.71
-Havana,Escort,havana,Pharah,DPS,49.11,3.10
-Havana,Escort,havana,Reaper,DPS,44.59,7.81
-Havana,Escort,havana,Shion,DPS,49.85,16.45
-Havana,Escort,havana,Sierra,DPS,48.38,3.44
-Havana,Escort,havana,Sojourn,DPS,47.11,17.53
-Havana,Escort,havana,Soldier: 76,DPS,51.02,10.50
-Havana,Escort,havana,Symmetra,DPS,52.60,1.92
-Havana,Escort,havana,Torbjörn,DPS,53.65,4.90
-Havana,Escort,havana,Tracer,DPS,49.81,13.78
-Havana,Escort,havana,Vendetta,DPS,50.12,2.65
-Havana,Escort,havana,Venture,DPS,54.45,1.39
-Havana,Escort,havana,Widowmaker,DPS,50.94,9.34
-Havana,Escort,havana,D.Mon,TANK,55.22,2.75
-Havana,Escort,havana,D.Va,TANK,41.78,4.11
-Havana,Escort,havana,Domina,TANK,56.58,4.04
-Havana,Escort,havana,Doomfist,TANK,51.78,11.70
-Havana,Escort,havana,Hazard,TANK,42.12,5.44
-Havana,Escort,havana,Junker Queen,TANK,49.81,8.21
-Havana,Escort,havana,Mauga,TANK,49.76,6.81
-Havana,Escort,havana,Orisa,TANK,48.43,9.72
-Havana,Escort,havana,Ramattra,TANK,49.01,3.20
-Havana,Escort,havana,Reinhardt,TANK,54.40,8.74
-Havana,Escort,havana,Roadhog,TANK,45.61,4.09
-Havana,Escort,havana,Sigma,TANK,51.45,7.59
-Havana,Escort,havana,Winston,TANK,51.37,10.84
-Havana,Escort,havana,Wrecking Ball,TANK,39.92,4.36
-Havana,Escort,havana,Zarya,TANK,50.76,8.39
-Havana,Escort,havana,Ana,SUP,47.22,32.56
-Havana,Escort,havana,Baptiste,SUP,47.28,3.76
-Havana,Escort,havana,Brigitte,SUP,44.28,11.88
-Havana,Escort,havana,Doctrine,SUP,52.34,17.05
-Havana,Escort,havana,Illari,SUP,49.56,4.48
-Havana,Escort,havana,Jetpack Cat,SUP,44.90,3.76
-Havana,Escort,havana,Juno,SUP,49.66,19.00
-Havana,Escort,havana,Kiriko,SUP,49.54,41.58
-Havana,Escort,havana,Lifeweaver,SUP,54.51,6.90
-Havana,Escort,havana,Lúcio,SUP,45.89,5.29
-Havana,Escort,havana,Mercy,SUP,49.73,12.54
-Havana,Escort,havana,Mizuki,SUP,50.00,6.03
-Havana,Escort,havana,Moira,SUP,50.57,12.31
-Havana,Escort,havana,Sombra,SUP,49.96,6.43
-Havana,Escort,havana,Wuyang,SUP,49.62,3.83
-Havana,Escort,havana,Zenyatta,SUP,56.40,12.59
-Junkertown,Escort,junkertown,Anran,DPS,51.74,2.03
-Junkertown,Escort,junkertown,Ashe,DPS,55.04,11.42
-Junkertown,Escort,junkertown,Bastion,DPS,39.26,3.14
-Junkertown,Escort,junkertown,Cassidy,DPS,50.29,16.80
-Junkertown,Escort,junkertown,Echo,DPS,52.31,6.02
-Junkertown,Escort,junkertown,Emre,DPS,47.23,3.53
-Junkertown,Escort,junkertown,Freja,DPS,49.75,7.68
-Junkertown,Escort,junkertown,Genji,DPS,52.53,16.56
-Junkertown,Escort,junkertown,Hanzo,DPS,46.49,3.66
-Junkertown,Escort,junkertown,Hudson,DPS,54.84,29.19
-Junkertown,Escort,junkertown,Junkrat,DPS,50.56,3.79
-Junkertown,Escort,junkertown,Mei,DPS,48.57,3.46
-Junkertown,Escort,junkertown,Pharah,DPS,48.39,3.36
-Junkertown,Escort,junkertown,Reaper,DPS,43.70,9.16
-Junkertown,Escort,junkertown,Shion,DPS,50.29,16.95
-Junkertown,Escort,junkertown,Sierra,DPS,50.12,3.29
-Junkertown,Escort,junkertown,Sojourn,DPS,43.31,14.60
-Junkertown,Escort,junkertown,Soldier: 76,DPS,51.31,11.51
-Junkertown,Escort,junkertown,Symmetra,DPS,47.61,1.86
-Junkertown,Escort,junkertown,Torbjörn,DPS,52.94,4.61
-Junkertown,Escort,junkertown,Tracer,DPS,52.36,14.98
-Junkertown,Escort,junkertown,Vendetta,DPS,49.78,2.99
-Junkertown,Escort,junkertown,Venture,DPS,52.34,1.73
-Junkertown,Escort,junkertown,Widowmaker,DPS,52.40,7.68
-Junkertown,Escort,junkertown,D.Mon,TANK,52.73,2.63
-Junkertown,Escort,junkertown,D.Va,TANK,47.31,4.73
-Junkertown,Escort,junkertown,Domina,TANK,54.36,3.27
-Junkertown,Escort,junkertown,Doomfist,TANK,48.67,10.53
-Junkertown,Escort,junkertown,Hazard,TANK,42.76,7.20
-Junkertown,Escort,junkertown,Junker Queen,TANK,52.12,9.58
-Junkertown,Escort,junkertown,Mauga,TANK,46.48,6.21
-Junkertown,Escort,junkertown,Orisa,TANK,47.73,9.14
-Junkertown,Escort,junkertown,Ramattra,TANK,46.34,2.75
-Junkertown,Escort,junkertown,Reinhardt,TANK,59.18,7.61
-Junkertown,Escort,junkertown,Roadhog,TANK,49.62,4.41
-Junkertown,Escort,junkertown,Sigma,TANK,47.85,6.36
-Junkertown,Escort,junkertown,Winston,TANK,52.53,13.21
-Junkertown,Escort,junkertown,Wrecking Ball,TANK,49.03,5.06
-Junkertown,Escort,junkertown,Zarya,TANK,48.93,7.33
-Junkertown,Escort,junkertown,Ana,SUP,45.98,29.59
-Junkertown,Escort,junkertown,Baptiste,SUP,46.62,3.35
-Junkertown,Escort,junkertown,Brigitte,SUP,53.64,13.54
-Junkertown,Escort,junkertown,Doctrine,SUP,51.23,15.40
-Junkertown,Escort,junkertown,Illari,SUP,54.65,3.73
-Junkertown,Escort,junkertown,Jetpack Cat,SUP,50.37,4.21
-Junkertown,Escort,junkertown,Juno,SUP,50.95,19.52
-Junkertown,Escort,junkertown,Kiriko,SUP,49.02,43.22
-Junkertown,Escort,junkertown,Lifeweaver,SUP,49.61,6.77
-Junkertown,Escort,junkertown,Lúcio,SUP,49.26,5.37
-Junkertown,Escort,junkertown,Mercy,SUP,51.08,12.06
-Junkertown,Escort,junkertown,Mizuki,SUP,47.92,6.18
-Junkertown,Escort,junkertown,Moira,SUP,51.19,13.67
-Junkertown,Escort,junkertown,Sombra,SUP,49.88,7.74
-Junkertown,Escort,junkertown,Wuyang,SUP,50.38,4.16
-Junkertown,Escort,junkertown,Zenyatta,SUP,55.07,11.48
-Rialto,Escort,rialto,Anran,DPS,54.00,1.94
-Rialto,Escort,rialto,Ashe,DPS,53.00,10.52
-Rialto,Escort,rialto,Bastion,DPS,46.30,3.37
-Rialto,Escort,rialto,Cassidy,DPS,48.24,14.61
-Rialto,Escort,rialto,Echo,DPS,51.61,7.25
-Rialto,Escort,rialto,Emre,DPS,47.57,3.51
-Rialto,Escort,rialto,Freja,DPS,42.17,6.49
-Rialto,Escort,rialto,Genji,DPS,52.83,17.09
-Rialto,Escort,rialto,Hanzo,DPS,52.35,4.06
-Rialto,Escort,rialto,Hudson,DPS,49.98,30.85
-Rialto,Escort,rialto,Junkrat,DPS,49.80,4.65
-Rialto,Escort,rialto,Mei,DPS,49.96,3.72
-Rialto,Escort,rialto,Pharah,DPS,51.36,5.51
-Rialto,Escort,rialto,Reaper,DPS,47.89,8.58
-Rialto,Escort,rialto,Shion,DPS,53.66,16.16
-Rialto,Escort,rialto,Sierra,DPS,46.63,3.06
-Rialto,Escort,rialto,Sojourn,DPS,48.63,16.26
-Rialto,Escort,rialto,Soldier: 76,DPS,48.12,10.00
-Rialto,Escort,rialto,Symmetra,DPS,47.83,2.34
-Rialto,Escort,rialto,Torbjörn,DPS,53.27,5.00
-Rialto,Escort,rialto,Tracer,DPS,50.12,13.32
+Antarctic Peninsula,Control,antarctic-peninsula,Anran,DPS,51.49,2.20
+Antarctic Peninsula,Control,antarctic-peninsula,Ashe,DPS,52.63,4.66
+Antarctic Peninsula,Control,antarctic-peninsula,Bastion,DPS,47.18,2.06
+Antarctic Peninsula,Control,antarctic-peninsula,Cassidy,DPS,48.71,20.76
+Antarctic Peninsula,Control,antarctic-peninsula,Echo,DPS,52.64,5.58
+Antarctic Peninsula,Control,antarctic-peninsula,Emre,DPS,41.22,2.08
+Antarctic Peninsula,Control,antarctic-peninsula,Freja,DPS,49.31,4.85
+Antarctic Peninsula,Control,antarctic-peninsula,Genji,DPS,50.47,19.29
+Antarctic Peninsula,Control,antarctic-peninsula,Hanzo,DPS,52.76,2.39
+Antarctic Peninsula,Control,antarctic-peninsula,Hudson,DPS,47.89,32.83
+Antarctic Peninsula,Control,antarctic-peninsula,Junkrat,DPS,50.93,3.55
+Antarctic Peninsula,Control,antarctic-peninsula,Mei,DPS,55.17,3.07
+Antarctic Peninsula,Control,antarctic-peninsula,Pharah,DPS,48.51,3.18
+Antarctic Peninsula,Control,antarctic-peninsula,Reaper,DPS,50.41,10.59
+Antarctic Peninsula,Control,antarctic-peninsula,Shion,DPS,51.79,23.52
+Antarctic Peninsula,Control,antarctic-peninsula,Sierra,DPS,45.86,2.22
+Antarctic Peninsula,Control,antarctic-peninsula,Sojourn,DPS,45.87,12.73
+Antarctic Peninsula,Control,antarctic-peninsula,Soldier: 76,DPS,51.74,8.57
+Antarctic Peninsula,Control,antarctic-peninsula,Symmetra,DPS,59.61,2.24
+Antarctic Peninsula,Control,antarctic-peninsula,Torbjörn,DPS,56.41,3.19
+Antarctic Peninsula,Control,antarctic-peninsula,Tracer,DPS,50.33,24.12
+Antarctic Peninsula,Control,antarctic-peninsula,Vendetta,DPS,50.66,3.15
+Antarctic Peninsula,Control,antarctic-peninsula,Venture,DPS,48.89,1.49
+Antarctic Peninsula,Control,antarctic-peninsula,Widowmaker,DPS,34.64,1.67
+Antarctic Peninsula,Control,antarctic-peninsula,D.Mon,TANK,57.56,4.12
+Antarctic Peninsula,Control,antarctic-peninsula,D.Va,TANK,47.73,3.34
+Antarctic Peninsula,Control,antarctic-peninsula,Domina,TANK,57.00,2.06
+Antarctic Peninsula,Control,antarctic-peninsula,Doomfist,TANK,49.69,14.92
+Antarctic Peninsula,Control,antarctic-peninsula,Hazard,TANK,45.17,9.59
+Antarctic Peninsula,Control,antarctic-peninsula,Junker Queen,TANK,54.55,13.26
+Antarctic Peninsula,Control,antarctic-peninsula,Mauga,TANK,50.26,6.24
+Antarctic Peninsula,Control,antarctic-peninsula,Orisa,TANK,49.54,6.93
+Antarctic Peninsula,Control,antarctic-peninsula,Ramattra,TANK,45.95,2.00
+Antarctic Peninsula,Control,antarctic-peninsula,Reinhardt,TANK,51.54,7.78
+Antarctic Peninsula,Control,antarctic-peninsula,Roadhog,TANK,51.51,3.86
+Antarctic Peninsula,Control,antarctic-peninsula,Sigma,TANK,46.01,2.90
+Antarctic Peninsula,Control,antarctic-peninsula,Winston,TANK,50.73,9.95
+Antarctic Peninsula,Control,antarctic-peninsula,Wrecking Ball,TANK,39.71,5.18
+Antarctic Peninsula,Control,antarctic-peninsula,Zarya,TANK,50.79,7.87
+Antarctic Peninsula,Control,antarctic-peninsula,Ana,SUP,43.26,21.46
+Antarctic Peninsula,Control,antarctic-peninsula,Baptiste,SUP,55.39,2.72
+Antarctic Peninsula,Control,antarctic-peninsula,Brigitte,SUP,55.14,24.70
+Antarctic Peninsula,Control,antarctic-peninsula,Doctrine,SUP,47.60,14.75
+Antarctic Peninsula,Control,antarctic-peninsula,Illari,SUP,53.78,2.65
+Antarctic Peninsula,Control,antarctic-peninsula,Jetpack Cat,SUP,44.51,4.53
+Antarctic Peninsula,Control,antarctic-peninsula,Juno,SUP,51.81,19.89
+Antarctic Peninsula,Control,antarctic-peninsula,Kiriko,SUP,48.61,44.00
+Antarctic Peninsula,Control,antarctic-peninsula,Lifeweaver,SUP,50.63,5.10
+Antarctic Peninsula,Control,antarctic-peninsula,Lúcio,SUP,52.19,8.66
+Antarctic Peninsula,Control,antarctic-peninsula,Mercy,SUP,49.72,9.75
+Antarctic Peninsula,Control,antarctic-peninsula,Mizuki,SUP,53.11,7.55
+Antarctic Peninsula,Control,antarctic-peninsula,Moira,SUP,52.04,13.68
+Antarctic Peninsula,Control,antarctic-peninsula,Sombra,SUP,47.29,8.87
+Antarctic Peninsula,Control,antarctic-peninsula,Wuyang,SUP,53.21,3.82
+Antarctic Peninsula,Control,antarctic-peninsula,Zenyatta,SUP,52.74,7.88
+Busan,Control,busan,Anran,DPS,51.38,2.10
+Busan,Control,busan,Ashe,DPS,48.75,6.03
+Busan,Control,busan,Bastion,DPS,48.92,1.98
+Busan,Control,busan,Cassidy,DPS,50.80,18.07
+Busan,Control,busan,Echo,DPS,51.31,5.04
+Busan,Control,busan,Emre,DPS,49.45,2.43
+Busan,Control,busan,Freja,DPS,46.86,5.68
+Busan,Control,busan,Genji,DPS,50.38,19.62
+Busan,Control,busan,Hanzo,DPS,51.07,2.35
+Busan,Control,busan,Hudson,DPS,46.97,32.43
+Busan,Control,busan,Junkrat,DPS,48.33,2.95
+Busan,Control,busan,Mei,DPS,51.80,2.72
+Busan,Control,busan,Pharah,DPS,51.46,3.22
+Busan,Control,busan,Reaper,DPS,47.60,9.36
+Busan,Control,busan,Shion,DPS,53.54,22.86
+Busan,Control,busan,Sierra,DPS,48.40,2.51
+Busan,Control,busan,Sojourn,DPS,46.07,12.48
+Busan,Control,busan,Soldier: 76,DPS,52.92,10.15
+Busan,Control,busan,Symmetra,DPS,56.94,1.63
+Busan,Control,busan,Torbjörn,DPS,56.23,3.19
+Busan,Control,busan,Tracer,DPS,49.30,24.21
+Busan,Control,busan,Vendetta,DPS,50.47,3.40
+Busan,Control,busan,Venture,DPS,48.56,1.43
+Busan,Control,busan,Widowmaker,DPS,52.45,4.18
+Busan,Control,busan,D.Mon,TANK,54.88,4.44
+Busan,Control,busan,D.Va,TANK,49.21,4.49
+Busan,Control,busan,Domina,TANK,49.66,2.14
+Busan,Control,busan,Doomfist,TANK,45.19,13.96
+Busan,Control,busan,Hazard,TANK,45.26,8.28
+Busan,Control,busan,Junker Queen,TANK,55.99,11.92
+Busan,Control,busan,Mauga,TANK,46.73,6.41
+Busan,Control,busan,Orisa,TANK,46.40,6.72
+Busan,Control,busan,Ramattra,TANK,49.85,1.89
+Busan,Control,busan,Reinhardt,TANK,53.43,7.24
+Busan,Control,busan,Roadhog,TANK,52.20,4.02
+Busan,Control,busan,Sigma,TANK,46.22,2.98
+Busan,Control,busan,Winston,TANK,53.62,13.34
+Busan,Control,busan,Wrecking Ball,TANK,47.31,5.35
+Busan,Control,busan,Zarya,TANK,50.70,6.81
+Busan,Control,busan,Ana,SUP,43.99,23.86
+Busan,Control,busan,Baptiste,SUP,50.87,2.51
+Busan,Control,busan,Brigitte,SUP,54.86,24.47
+Busan,Control,busan,Doctrine,SUP,48.56,14.97
+Busan,Control,busan,Illari,SUP,47.78,2.50
+Busan,Control,busan,Jetpack Cat,SUP,48.54,5.06
+Busan,Control,busan,Juno,SUP,51.35,19.75
+Busan,Control,busan,Kiriko,SUP,49.79,42.52
+Busan,Control,busan,Lifeweaver,SUP,52.93,5.50
+Busan,Control,busan,Lúcio,SUP,47.81,7.61
+Busan,Control,busan,Mercy,SUP,48.84,9.41
+Busan,Control,busan,Mizuki,SUP,49.54,6.72
+Busan,Control,busan,Moira,SUP,52.68,13.49
+Busan,Control,busan,Sombra,SUP,49.39,9.09
+Busan,Control,busan,Wuyang,SUP,51.28,3.80
+Busan,Control,busan,Zenyatta,SUP,53.79,8.73
+Ilios,Control,ilios,Anran,DPS,51.81,2.31
+Ilios,Control,ilios,Ashe,DPS,46.41,4.52
+Ilios,Control,ilios,Bastion,DPS,46.21,1.83
+Ilios,Control,ilios,Cassidy,DPS,46.11,17.55
+Ilios,Control,ilios,Echo,DPS,52.09,8.32
+Ilios,Control,ilios,Emre,DPS,40.16,1.80
+Ilios,Control,ilios,Freja,DPS,50.91,6.70
+Ilios,Control,ilios,Genji,DPS,51.37,19.52
+Ilios,Control,ilios,Hanzo,DPS,48.18,2.36
+Ilios,Control,ilios,Hudson,DPS,47.81,32.86
+Ilios,Control,ilios,Junkrat,DPS,56.79,3.94
+Ilios,Control,ilios,Mei,DPS,46.19,2.70
+Ilios,Control,ilios,Pharah,DPS,59.07,6.86
+Ilios,Control,ilios,Reaper,DPS,53.13,10.49
+Ilios,Control,ilios,Shion,DPS,52.25,19.50
+Ilios,Control,ilios,Sierra,DPS,45.41,2.31
+Ilios,Control,ilios,Sojourn,DPS,46.13,9.89
+Ilios,Control,ilios,Soldier: 76,DPS,48.26,7.66
+Ilios,Control,ilios,Symmetra,DPS,55.44,2.18
+Ilios,Control,ilios,Torbjörn,DPS,50.68,3.19
+Ilios,Control,ilios,Tracer,DPS,51.49,24.48
+Ilios,Control,ilios,Vendetta,DPS,52.63,3.45
+Ilios,Control,ilios,Venture,DPS,54.99,2.13
+Ilios,Control,ilios,Widowmaker,DPS,47.21,3.45
+Ilios,Control,ilios,D.Mon,TANK,55.94,3.00
+Ilios,Control,ilios,D.Va,TANK,45.24,4.32
+Ilios,Control,ilios,Domina,TANK,55.02,2.03
+Ilios,Control,ilios,Doomfist,TANK,49.13,15.20
+Ilios,Control,ilios,Hazard,TANK,47.23,9.85
+Ilios,Control,ilios,Junker Queen,TANK,57.43,10.82
+Ilios,Control,ilios,Mauga,TANK,46.21,5.25
+Ilios,Control,ilios,Orisa,TANK,48.11,7.34
+Ilios,Control,ilios,Ramattra,TANK,47.64,1.55
+Ilios,Control,ilios,Reinhardt,TANK,52.94,6.31
+Ilios,Control,ilios,Roadhog,TANK,51.75,6.21
+Ilios,Control,ilios,Sigma,TANK,43.68,2.45
+Ilios,Control,ilios,Winston,TANK,53.89,14.38
+Ilios,Control,ilios,Wrecking Ball,TANK,42.72,5.53
+Ilios,Control,ilios,Zarya,TANK,49.14,5.73
+Ilios,Control,ilios,Ana,SUP,43.60,18.12
+Ilios,Control,ilios,Baptiste,SUP,49.06,2.59
+Ilios,Control,ilios,Brigitte,SUP,55.14,24.98
+Ilios,Control,ilios,Doctrine,SUP,46.10,12.24
+Ilios,Control,ilios,Illari,SUP,48.46,2.49
+Ilios,Control,ilios,Jetpack Cat,SUP,50.27,7.50
+Ilios,Control,ilios,Juno,SUP,50.36,19.01
+Ilios,Control,ilios,Kiriko,SUP,48.89,40.54
+Ilios,Control,ilios,Lifeweaver,SUP,50.56,6.02
+Ilios,Control,ilios,Lúcio,SUP,57.50,16.72
+Ilios,Control,ilios,Mercy,SUP,51.04,10.86
+Ilios,Control,ilios,Mizuki,SUP,49.31,6.96
+Ilios,Control,ilios,Moira,SUP,52.13,12.94
+Ilios,Control,ilios,Sombra,SUP,50.84,8.97
+Ilios,Control,ilios,Wuyang,SUP,47.20,2.96
+Ilios,Control,ilios,Zenyatta,SUP,49.91,7.10
+Lijiang Tower,Control,lijiang-tower,Anran,DPS,50.92,2.14
+Lijiang Tower,Control,lijiang-tower,Ashe,DPS,45.05,4.00
+Lijiang Tower,Control,lijiang-tower,Bastion,DPS,44.47,2.00
+Lijiang Tower,Control,lijiang-tower,Cassidy,DPS,46.39,19.31
+Lijiang Tower,Control,lijiang-tower,Echo,DPS,51.31,6.16
+Lijiang Tower,Control,lijiang-tower,Emre,DPS,46.77,1.79
+Lijiang Tower,Control,lijiang-tower,Freja,DPS,49.08,5.14
+Lijiang Tower,Control,lijiang-tower,Genji,DPS,50.52,19.90
+Lijiang Tower,Control,lijiang-tower,Hanzo,DPS,49.23,2.69
+Lijiang Tower,Control,lijiang-tower,Hudson,DPS,48.72,31.42
+Lijiang Tower,Control,lijiang-tower,Junkrat,DPS,53.69,4.38
+Lijiang Tower,Control,lijiang-tower,Mei,DPS,50.46,2.96
+Lijiang Tower,Control,lijiang-tower,Pharah,DPS,59.15,6.89
+Lijiang Tower,Control,lijiang-tower,Reaper,DPS,50.00,11.07
+Lijiang Tower,Control,lijiang-tower,Shion,DPS,50.33,21.06
+Lijiang Tower,Control,lijiang-tower,Sierra,DPS,50.67,2.30
+Lijiang Tower,Control,lijiang-tower,Sojourn,DPS,47.96,12.80
+Lijiang Tower,Control,lijiang-tower,Soldier: 76,DPS,48.43,8.04
+Lijiang Tower,Control,lijiang-tower,Symmetra,DPS,60.26,3.03
+Lijiang Tower,Control,lijiang-tower,Torbjörn,DPS,54.58,2.76
+Lijiang Tower,Control,lijiang-tower,Tracer,DPS,49.05,22.77
+Lijiang Tower,Control,lijiang-tower,Vendetta,DPS,53.90,3.50
+Lijiang Tower,Control,lijiang-tower,Venture,DPS,50.70,1.93
+Lijiang Tower,Control,lijiang-tower,Widowmaker,DPS,43.75,1.95
+Lijiang Tower,Control,lijiang-tower,D.Mon,TANK,52.19,3.63
+Lijiang Tower,Control,lijiang-tower,D.Va,TANK,46.05,3.27
+Lijiang Tower,Control,lijiang-tower,Domina,TANK,55.58,1.90
+Lijiang Tower,Control,lijiang-tower,Doomfist,TANK,47.93,15.27
+Lijiang Tower,Control,lijiang-tower,Hazard,TANK,48.45,7.84
+Lijiang Tower,Control,lijiang-tower,Junker Queen,TANK,57.58,12.23
+Lijiang Tower,Control,lijiang-tower,Mauga,TANK,46.79,6.03
+Lijiang Tower,Control,lijiang-tower,Orisa,TANK,48.18,8.27
+Lijiang Tower,Control,lijiang-tower,Ramattra,TANK,48.80,1.95
+Lijiang Tower,Control,lijiang-tower,Reinhardt,TANK,56.23,8.18
+Lijiang Tower,Control,lijiang-tower,Roadhog,TANK,47.85,4.45
+Lijiang Tower,Control,lijiang-tower,Sigma,TANK,45.48,2.83
+Lijiang Tower,Control,lijiang-tower,Winston,TANK,53.00,9.87
+Lijiang Tower,Control,lijiang-tower,Wrecking Ball,TANK,42.92,6.09
+Lijiang Tower,Control,lijiang-tower,Zarya,TANK,45.43,8.19
+Lijiang Tower,Control,lijiang-tower,Ana,SUP,42.97,21.52
+Lijiang Tower,Control,lijiang-tower,Baptiste,SUP,47.00,2.57
+Lijiang Tower,Control,lijiang-tower,Brigitte,SUP,55.12,23.86
+Lijiang Tower,Control,lijiang-tower,Doctrine,SUP,45.15,12.95
+Lijiang Tower,Control,lijiang-tower,Illari,SUP,44.62,2.56
+Lijiang Tower,Control,lijiang-tower,Jetpack Cat,SUP,51.62,6.18
+Lijiang Tower,Control,lijiang-tower,Juno,SUP,50.72,19.67
+Lijiang Tower,Control,lijiang-tower,Kiriko,SUP,49.78,41.21
+Lijiang Tower,Control,lijiang-tower,Lifeweaver,SUP,49.57,5.26
+Lijiang Tower,Control,lijiang-tower,Lúcio,SUP,55.48,14.53
+Lijiang Tower,Control,lijiang-tower,Mercy,SUP,48.65,9.48
+Lijiang Tower,Control,lijiang-tower,Mizuki,SUP,54.10,7.52
+Lijiang Tower,Control,lijiang-tower,Moira,SUP,51.56,13.10
+Lijiang Tower,Control,lijiang-tower,Sombra,SUP,52.42,8.00
+Lijiang Tower,Control,lijiang-tower,Wuyang,SUP,48.91,3.43
+Lijiang Tower,Control,lijiang-tower,Zenyatta,SUP,52.81,8.16
+Nepal,Control,nepal,Anran,DPS,47.23,2.28
+Nepal,Control,nepal,Ashe,DPS,46.65,4.20
+Nepal,Control,nepal,Bastion,DPS,42.63,1.95
+Nepal,Control,nepal,Cassidy,DPS,49.66,17.90
+Nepal,Control,nepal,Echo,DPS,48.51,6.36
+Nepal,Control,nepal,Emre,DPS,42.99,2.05
+Nepal,Control,nepal,Freja,DPS,51.70,4.77
+Nepal,Control,nepal,Genji,DPS,50.34,20.23
+Nepal,Control,nepal,Hanzo,DPS,52.58,2.48
+Nepal,Control,nepal,Hudson,DPS,47.66,33.09
+Nepal,Control,nepal,Junkrat,DPS,55.79,4.23
+Nepal,Control,nepal,Mei,DPS,51.27,3.14
+Nepal,Control,nepal,Pharah,DPS,52.65,4.44
+Nepal,Control,nepal,Reaper,DPS,51.57,10.90
+Nepal,Control,nepal,Shion,DPS,52.45,22.34
+Nepal,Control,nepal,Sierra,DPS,47.42,2.43
+Nepal,Control,nepal,Sojourn,DPS,45.08,13.44
+Nepal,Control,nepal,Soldier: 76,DPS,50.89,8.56
+Nepal,Control,nepal,Symmetra,DPS,57.95,2.91
+Nepal,Control,nepal,Torbjörn,DPS,54.93,3.27
+Nepal,Control,nepal,Tracer,DPS,51.93,22.02
+Nepal,Control,nepal,Vendetta,DPS,52.88,3.77
+Nepal,Control,nepal,Venture,DPS,52.43,1.81
+Nepal,Control,nepal,Widowmaker,DPS,44.44,1.45
+Nepal,Control,nepal,D.Mon,TANK,55.64,3.78
+Nepal,Control,nepal,D.Va,TANK,47.38,3.54
+Nepal,Control,nepal,Domina,TANK,51.18,2.09
+Nepal,Control,nepal,Doomfist,TANK,47.31,15.48
+Nepal,Control,nepal,Hazard,TANK,48.85,8.51
+Nepal,Control,nepal,Junker Queen,TANK,53.92,11.30
+Nepal,Control,nepal,Mauga,TANK,47.16,5.85
+Nepal,Control,nepal,Orisa,TANK,51.64,8.00
+Nepal,Control,nepal,Ramattra,TANK,48.06,1.92
+Nepal,Control,nepal,Reinhardt,TANK,55.03,8.34
+Nepal,Control,nepal,Roadhog,TANK,50.81,5.32
+Nepal,Control,nepal,Sigma,TANK,46.62,3.08
+Nepal,Control,nepal,Winston,TANK,50.67,10.56
+Nepal,Control,nepal,Wrecking Ball,TANK,41.55,4.52
+Nepal,Control,nepal,Zarya,TANK,44.71,7.69
+Nepal,Control,nepal,Ana,SUP,44.87,22.15
+Nepal,Control,nepal,Baptiste,SUP,48.07,2.47
+Nepal,Control,nepal,Brigitte,SUP,56.36,24.56
+Nepal,Control,nepal,Doctrine,SUP,45.97,13.18
+Nepal,Control,nepal,Illari,SUP,46.75,2.30
+Nepal,Control,nepal,Jetpack Cat,SUP,49.87,5.60
+Nepal,Control,nepal,Juno,SUP,51.56,17.79
+Nepal,Control,nepal,Kiriko,SUP,49.84,43.50
+Nepal,Control,nepal,Lifeweaver,SUP,48.01,5.28
+Nepal,Control,nepal,Lúcio,SUP,50.11,11.96
+Nepal,Control,nepal,Mercy,SUP,49.54,10.10
+Nepal,Control,nepal,Mizuki,SUP,51.95,7.25
+Nepal,Control,nepal,Moira,SUP,52.70,13.76
+Nepal,Control,nepal,Sombra,SUP,50.34,8.10
+Nepal,Control,nepal,Wuyang,SUP,52.86,3.55
+Nepal,Control,nepal,Zenyatta,SUP,51.75,8.45
+Oasis,Control,oasis,Anran,DPS,48.31,2.12
+Oasis,Control,oasis,Ashe,DPS,48.86,3.59
+Oasis,Control,oasis,Bastion,DPS,47.08,2.08
+Oasis,Control,oasis,Cassidy,DPS,48.06,20.05
+Oasis,Control,oasis,Echo,DPS,50.22,6.07
+Oasis,Control,oasis,Emre,DPS,49.06,1.83
+Oasis,Control,oasis,Freja,DPS,40.51,5.02
+Oasis,Control,oasis,Genji,DPS,52.87,19.15
+Oasis,Control,oasis,Hanzo,DPS,47.32,2.24
+Oasis,Control,oasis,Hudson,DPS,50.94,34.80
+Oasis,Control,oasis,Junkrat,DPS,53.69,3.63
+Oasis,Control,oasis,Mei,DPS,48.47,2.85
+Oasis,Control,oasis,Pharah,DPS,54.58,3.76
+Oasis,Control,oasis,Reaper,DPS,50.68,10.66
+Oasis,Control,oasis,Shion,DPS,53.32,24.17
+Oasis,Control,oasis,Sierra,DPS,47.73,2.34
+Oasis,Control,oasis,Sojourn,DPS,47.92,12.25
+Oasis,Control,oasis,Soldier: 76,DPS,47.87,8.26
+Oasis,Control,oasis,Symmetra,DPS,55.01,2.08
+Oasis,Control,oasis,Torbjörn,DPS,56.80,3.12
+Oasis,Control,oasis,Tracer,DPS,49.28,23.49
+Oasis,Control,oasis,Vendetta,DPS,51.47,3.09
+Oasis,Control,oasis,Venture,DPS,52.19,1.77
+Oasis,Control,oasis,Widowmaker,DPS,40.65,1.56
+Oasis,Control,oasis,D.Mon,TANK,50.15,3.90
+Oasis,Control,oasis,D.Va,TANK,46.02,3.90
+Oasis,Control,oasis,Domina,TANK,56.25,1.94
+Oasis,Control,oasis,Doomfist,TANK,46.82,14.04
+Oasis,Control,oasis,Hazard,TANK,43.37,9.08
+Oasis,Control,oasis,Junker Queen,TANK,59.47,12.25
+Oasis,Control,oasis,Mauga,TANK,50.41,6.49
+Oasis,Control,oasis,Orisa,TANK,48.51,7.48
+Oasis,Control,oasis,Ramattra,TANK,50.40,1.93
+Oasis,Control,oasis,Reinhardt,TANK,52.17,7.29
+Oasis,Control,oasis,Roadhog,TANK,50.96,4.09
+Oasis,Control,oasis,Sigma,TANK,48.01,2.91
+Oasis,Control,oasis,Winston,TANK,53.48,11.76
+Oasis,Control,oasis,Wrecking Ball,TANK,38.24,5.23
+Oasis,Control,oasis,Zarya,TANK,48.17,7.71
+Oasis,Control,oasis,Ana,SUP,43.65,19.31
+Oasis,Control,oasis,Baptiste,SUP,48.41,2.85
+Oasis,Control,oasis,Brigitte,SUP,55.69,25.96
+Oasis,Control,oasis,Doctrine,SUP,47.75,13.41
+Oasis,Control,oasis,Illari,SUP,47.12,2.65
+Oasis,Control,oasis,Jetpack Cat,SUP,51.07,4.81
+Oasis,Control,oasis,Juno,SUP,51.18,19.51
+Oasis,Control,oasis,Kiriko,SUP,48.40,45.36
+Oasis,Control,oasis,Lifeweaver,SUP,47.16,4.97
+Oasis,Control,oasis,Lúcio,SUP,49.97,9.55
+Oasis,Control,oasis,Mercy,SUP,50.99,10.00
+Oasis,Control,oasis,Mizuki,SUP,53.06,7.16
+Oasis,Control,oasis,Moira,SUP,53.61,13.83
+Oasis,Control,oasis,Sombra,SUP,52.31,8.96
+Oasis,Control,oasis,Wuyang,SUP,45.54,3.62
+Oasis,Control,oasis,Zenyatta,SUP,53.74,8.06
+Samoa,Control,samoa,Anran,DPS,52.31,2.42
+Samoa,Control,samoa,Ashe,DPS,46.73,4.47
+Samoa,Control,samoa,Bastion,DPS,47.31,2.21
+Samoa,Control,samoa,Cassidy,DPS,49.16,20.61
+Samoa,Control,samoa,Echo,DPS,50.25,5.70
+Samoa,Control,samoa,Emre,DPS,48.58,2.30
+Samoa,Control,samoa,Freja,DPS,48.47,4.72
+Samoa,Control,samoa,Genji,DPS,52.73,19.25
+Samoa,Control,samoa,Hanzo,DPS,48.09,2.46
+Samoa,Control,samoa,Hudson,DPS,49.14,32.21
+Samoa,Control,samoa,Junkrat,DPS,52.15,3.45
+Samoa,Control,samoa,Mei,DPS,48.99,2.82
+Samoa,Control,samoa,Pharah,DPS,52.67,3.72
+Samoa,Control,samoa,Reaper,DPS,50.28,10.27
+Samoa,Control,samoa,Shion,DPS,51.59,23.70
+Samoa,Control,samoa,Sierra,DPS,46.71,2.34
+Samoa,Control,samoa,Sojourn,DPS,49.56,13.25
+Samoa,Control,samoa,Soldier: 76,DPS,48.27,8.34
+Samoa,Control,samoa,Symmetra,DPS,59.92,2.20
+Samoa,Control,samoa,Torbjörn,DPS,57.11,3.20
+Samoa,Control,samoa,Tracer,DPS,51.23,24.22
+Samoa,Control,samoa,Vendetta,DPS,46.96,2.93
+Samoa,Control,samoa,Venture,DPS,54.16,1.49
+Samoa,Control,samoa,Widowmaker,DPS,40.21,1.71
+Samoa,Control,samoa,D.Mon,TANK,48.82,3.56
+Samoa,Control,samoa,D.Va,TANK,44.40,3.39
+Samoa,Control,samoa,Domina,TANK,49.97,1.99
+Samoa,Control,samoa,Doomfist,TANK,48.97,14.63
+Samoa,Control,samoa,Hazard,TANK,42.64,8.41
+Samoa,Control,samoa,Junker Queen,TANK,58.29,13.71
+Samoa,Control,samoa,Mauga,TANK,51.78,6.96
+Samoa,Control,samoa,Orisa,TANK,45.38,7.29
+Samoa,Control,samoa,Ramattra,TANK,48.73,1.97
+Samoa,Control,samoa,Reinhardt,TANK,54.24,7.71
+Samoa,Control,samoa,Roadhog,TANK,52.45,3.82
+Samoa,Control,samoa,Sigma,TANK,47.58,3.01
+Samoa,Control,samoa,Winston,TANK,53.35,10.82
+Samoa,Control,samoa,Wrecking Ball,TANK,43.08,5.28
+Samoa,Control,samoa,Zarya,TANK,50.03,7.45
+Samoa,Control,samoa,Ana,SUP,46.78,22.43
+Samoa,Control,samoa,Baptiste,SUP,48.86,2.54
+Samoa,Control,samoa,Brigitte,SUP,53.49,25.02
+Samoa,Control,samoa,Doctrine,SUP,44.81,14.10
+Samoa,Control,samoa,Illari,SUP,52.70,2.46
+Samoa,Control,samoa,Jetpack Cat,SUP,47.02,4.57
+Samoa,Control,samoa,Juno,SUP,52.38,19.35
+Samoa,Control,samoa,Kiriko,SUP,49.09,44.12
+Samoa,Control,samoa,Lifeweaver,SUP,49.81,4.92
+Samoa,Control,samoa,Lúcio,SUP,52.67,8.87
+Samoa,Control,samoa,Mercy,SUP,48.68,9.60
+Samoa,Control,samoa,Mizuki,SUP,51.09,7.26
+Samoa,Control,samoa,Moira,SUP,52.91,13.47
+Samoa,Control,samoa,Sombra,SUP,50.36,8.87
+Samoa,Control,samoa,Wuyang,SUP,46.17,3.90
+Samoa,Control,samoa,Zenyatta,SUP,52.92,8.52
+Circuit Royal,Escort,circuit-royal,Anran,DPS,52.33,1.88
+Circuit Royal,Escort,circuit-royal,Ashe,DPS,58.17,12.65
+Circuit Royal,Escort,circuit-royal,Bastion,DPS,45.69,3.83
+Circuit Royal,Escort,circuit-royal,Cassidy,DPS,46.54,13.64
+Circuit Royal,Escort,circuit-royal,Echo,DPS,50.74,7.17
+Circuit Royal,Escort,circuit-royal,Emre,DPS,47.95,3.74
+Circuit Royal,Escort,circuit-royal,Freja,DPS,48.34,8.55
+Circuit Royal,Escort,circuit-royal,Genji,DPS,51.83,17.49
+Circuit Royal,Escort,circuit-royal,Hanzo,DPS,53.02,4.53
+Circuit Royal,Escort,circuit-royal,Hudson,DPS,50.26,26.81
+Circuit Royal,Escort,circuit-royal,Junkrat,DPS,48.74,4.78
+Circuit Royal,Escort,circuit-royal,Mei,DPS,49.78,3.57
+Circuit Royal,Escort,circuit-royal,Pharah,DPS,47.74,4.27
+Circuit Royal,Escort,circuit-royal,Reaper,DPS,46.44,7.46
+Circuit Royal,Escort,circuit-royal,Shion,DPS,49.99,16.41
+Circuit Royal,Escort,circuit-royal,Sierra,DPS,48.88,3.43
+Circuit Royal,Escort,circuit-royal,Sojourn,DPS,47.25,18.98
+Circuit Royal,Escort,circuit-royal,Soldier: 76,DPS,47.10,10.97
+Circuit Royal,Escort,circuit-royal,Symmetra,DPS,56.79,1.95
+Circuit Royal,Escort,circuit-royal,Torbjörn,DPS,55.48,5.27
+Circuit Royal,Escort,circuit-royal,Tracer,DPS,47.61,11.06
+Circuit Royal,Escort,circuit-royal,Vendetta,DPS,49.02,2.66
+Circuit Royal,Escort,circuit-royal,Venture,DPS,56.16,1.39
+Circuit Royal,Escort,circuit-royal,Widowmaker,DPS,54.57,7.51
+Circuit Royal,Escort,circuit-royal,D.Mon,TANK,45.79,2.96
+Circuit Royal,Escort,circuit-royal,D.Va,TANK,42.85,3.84
+Circuit Royal,Escort,circuit-royal,Domina,TANK,57.87,4.09
+Circuit Royal,Escort,circuit-royal,Doomfist,TANK,50.72,11.92
+Circuit Royal,Escort,circuit-royal,Hazard,TANK,41.53,5.46
+Circuit Royal,Escort,circuit-royal,Junker Queen,TANK,51.97,8.18
+Circuit Royal,Escort,circuit-royal,Mauga,TANK,48.69,6.37
+Circuit Royal,Escort,circuit-royal,Orisa,TANK,48.95,9.37
+Circuit Royal,Escort,circuit-royal,Ramattra,TANK,50.71,3.13
+Circuit Royal,Escort,circuit-royal,Reinhardt,TANK,53.86,8.47
+Circuit Royal,Escort,circuit-royal,Roadhog,TANK,40.70,4.02
+Circuit Royal,Escort,circuit-royal,Sigma,TANK,53.72,8.67
+Circuit Royal,Escort,circuit-royal,Winston,TANK,50.99,11.31
+Circuit Royal,Escort,circuit-royal,Wrecking Ball,TANK,41.68,4.59
+Circuit Royal,Escort,circuit-royal,Zarya,TANK,48.52,7.61
+Circuit Royal,Escort,circuit-royal,Ana,SUP,48.30,32.70
+Circuit Royal,Escort,circuit-royal,Baptiste,SUP,47.26,3.67
+Circuit Royal,Escort,circuit-royal,Brigitte,SUP,47.31,11.30
+Circuit Royal,Escort,circuit-royal,Doctrine,SUP,47.72,17.23
+Circuit Royal,Escort,circuit-royal,Illari,SUP,46.71,4.39
+Circuit Royal,Escort,circuit-royal,Jetpack Cat,SUP,43.76,4.00
+Circuit Royal,Escort,circuit-royal,Juno,SUP,55.61,20.69
+Circuit Royal,Escort,circuit-royal,Kiriko,SUP,49.78,39.58
+Circuit Royal,Escort,circuit-royal,Lifeweaver,SUP,52.06,6.94
+Circuit Royal,Escort,circuit-royal,Lúcio,SUP,45.29,5.46
+Circuit Royal,Escort,circuit-royal,Mercy,SUP,50.18,12.62
+Circuit Royal,Escort,circuit-royal,Mizuki,SUP,47.07,6.19
+Circuit Royal,Escort,circuit-royal,Moira,SUP,50.74,12.76
+Circuit Royal,Escort,circuit-royal,Sombra,SUP,49.07,6.36
+Circuit Royal,Escort,circuit-royal,Wuyang,SUP,50.60,4.25
+Circuit Royal,Escort,circuit-royal,Zenyatta,SUP,56.11,11.86
+Dorado,Escort,dorado,Anran,DPS,51.53,2.14
+Dorado,Escort,dorado,Ashe,DPS,55.37,7.83
+Dorado,Escort,dorado,Bastion,DPS,44.31,2.96
+Dorado,Escort,dorado,Cassidy,DPS,48.87,16.84
+Dorado,Escort,dorado,Echo,DPS,51.49,7.52
+Dorado,Escort,dorado,Emre,DPS,49.20,3.06
+Dorado,Escort,dorado,Freja,DPS,55.97,6.51
+Dorado,Escort,dorado,Genji,DPS,56.06,17.92
+Dorado,Escort,dorado,Hanzo,DPS,53.80,3.21
+Dorado,Escort,dorado,Hudson,DPS,51.56,33.15
+Dorado,Escort,dorado,Junkrat,DPS,49.12,4.77
+Dorado,Escort,dorado,Mei,DPS,46.03,3.58
+Dorado,Escort,dorado,Pharah,DPS,51.56,5.05
+Dorado,Escort,dorado,Reaper,DPS,49.68,11.71
+Dorado,Escort,dorado,Shion,DPS,49.84,16.76
+Dorado,Escort,dorado,Sierra,DPS,47.88,2.86
+Dorado,Escort,dorado,Sojourn,DPS,44.53,13.86
+Dorado,Escort,dorado,Soldier: 76,DPS,47.46,10.33
+Dorado,Escort,dorado,Symmetra,DPS,46.71,2.83
+Dorado,Escort,dorado,Torbjörn,DPS,52.24,4.65
+Dorado,Escort,dorado,Tracer,DPS,49.47,14.10
+Dorado,Escort,dorado,Vendetta,DPS,47.92,3.23
+Dorado,Escort,dorado,Venture,DPS,50.11,1.56
+Dorado,Escort,dorado,Widowmaker,DPS,51.60,3.58
+Dorado,Escort,dorado,D.Mon,TANK,56.88,2.92
+Dorado,Escort,dorado,D.Va,TANK,49.29,5.35
+Dorado,Escort,dorado,Domina,TANK,50.80,2.83
+Dorado,Escort,dorado,Doomfist,TANK,53.67,11.97
+Dorado,Escort,dorado,Hazard,TANK,50.26,8.92
+Dorado,Escort,dorado,Junker Queen,TANK,51.93,8.71
+Dorado,Escort,dorado,Mauga,TANK,44.91,5.97
+Dorado,Escort,dorado,Orisa,TANK,46.99,8.34
+Dorado,Escort,dorado,Ramattra,TANK,50.73,2.35
+Dorado,Escort,dorado,Reinhardt,TANK,50.03,7.32
+Dorado,Escort,dorado,Roadhog,TANK,48.69,4.05
+Dorado,Escort,dorado,Sigma,TANK,48.43,4.97
+Dorado,Escort,dorado,Winston,TANK,56.07,15.66
+Dorado,Escort,dorado,Wrecking Ball,TANK,47.90,4.39
+Dorado,Escort,dorado,Zarya,TANK,51.06,6.26
+Dorado,Escort,dorado,Ana,SUP,46.01,23.86
+Dorado,Escort,dorado,Baptiste,SUP,44.83,3.58
+Dorado,Escort,dorado,Brigitte,SUP,49.44,18.02
+Dorado,Escort,dorado,Doctrine,SUP,52.56,15.79
+Dorado,Escort,dorado,Illari,SUP,48.19,4.16
+Dorado,Escort,dorado,Jetpack Cat,SUP,45.92,5.12
+Dorado,Escort,dorado,Juno,SUP,52.67,18.91
+Dorado,Escort,dorado,Kiriko,SUP,47.62,42.06
+Dorado,Escort,dorado,Lifeweaver,SUP,52.75,6.60
+Dorado,Escort,dorado,Lúcio,SUP,45.76,6.46
+Dorado,Escort,dorado,Mercy,SUP,54.01,12.25
+Dorado,Escort,dorado,Mizuki,SUP,50.62,7.07
+Dorado,Escort,dorado,Moira,SUP,49.46,14.52
+Dorado,Escort,dorado,Sombra,SUP,54.27,8.02
+Dorado,Escort,dorado,Wuyang,SUP,49.75,3.89
+Dorado,Escort,dorado,Zenyatta,SUP,54.74,9.69
+Havana,Escort,havana,Anran,DPS,52.07,1.94
+Havana,Escort,havana,Ashe,DPS,51.31,11.86
+Havana,Escort,havana,Bastion,DPS,46.65,3.48
+Havana,Escort,havana,Cassidy,DPS,45.82,14.83
+Havana,Escort,havana,Echo,DPS,45.43,5.35
+Havana,Escort,havana,Emre,DPS,50.83,3.78
+Havana,Escort,havana,Freja,DPS,49.66,7.56
+Havana,Escort,havana,Genji,DPS,50.29,17.72
+Havana,Escort,havana,Hanzo,DPS,53.00,4.60
+Havana,Escort,havana,Hudson,DPS,54.08,28.45
+Havana,Escort,havana,Junkrat,DPS,49.63,3.88
+Havana,Escort,havana,Mei,DPS,50.60,3.72
+Havana,Escort,havana,Pharah,DPS,48.82,3.10
+Havana,Escort,havana,Reaper,DPS,44.18,7.81
+Havana,Escort,havana,Shion,DPS,49.58,16.71
+Havana,Escort,havana,Sierra,DPS,48.14,3.44
+Havana,Escort,havana,Sojourn,DPS,47.22,17.22
+Havana,Escort,havana,Soldier: 76,DPS,51.29,10.54
+Havana,Escort,havana,Symmetra,DPS,53.00,1.91
+Havana,Escort,havana,Torbjörn,DPS,53.78,4.91
+Havana,Escort,havana,Tracer,DPS,49.77,13.86
+Havana,Escort,havana,Vendetta,DPS,49.86,2.65
+Havana,Escort,havana,Venture,DPS,54.68,1.38
+Havana,Escort,havana,Widowmaker,DPS,50.98,9.31
+Havana,Escort,havana,D.Mon,TANK,55.74,2.75
+Havana,Escort,havana,D.Va,TANK,41.54,4.12
+Havana,Escort,havana,Domina,TANK,56.99,4.01
+Havana,Escort,havana,Doomfist,TANK,51.86,11.70
+Havana,Escort,havana,Hazard,TANK,41.78,5.48
+Havana,Escort,havana,Junker Queen,TANK,49.31,8.31
+Havana,Escort,havana,Mauga,TANK,50.13,6.84
+Havana,Escort,havana,Orisa,TANK,48.60,9.69
+Havana,Escort,havana,Ramattra,TANK,49.08,3.18
+Havana,Escort,havana,Reinhardt,TANK,54.38,8.76
+Havana,Escort,havana,Roadhog,TANK,45.41,4.10
+Havana,Escort,havana,Sigma,TANK,51.65,7.47
+Havana,Escort,havana,Winston,TANK,51.34,10.86
+Havana,Escort,havana,Wrecking Ball,TANK,39.23,4.38
+Havana,Escort,havana,Zarya,TANK,51.01,8.33
+Havana,Escort,havana,Ana,SUP,47.40,32.26
+Havana,Escort,havana,Baptiste,SUP,47.47,3.73
+Havana,Escort,havana,Brigitte,SUP,43.40,11.97
+Havana,Escort,havana,Doctrine,SUP,52.76,16.98
+Havana,Escort,havana,Illari,SUP,49.52,4.45
+Havana,Escort,havana,Jetpack Cat,SUP,44.54,3.76
+Havana,Escort,havana,Juno,SUP,49.48,19.00
+Havana,Escort,havana,Kiriko,SUP,49.54,42.09
+Havana,Escort,havana,Lifeweaver,SUP,55.05,6.87
+Havana,Escort,havana,Lúcio,SUP,45.44,5.32
+Havana,Escort,havana,Mercy,SUP,49.62,12.43
+Havana,Escort,havana,Mizuki,SUP,49.91,6.03
+Havana,Escort,havana,Moira,SUP,50.57,12.41
+Havana,Escort,havana,Sombra,SUP,49.89,6.43
+Havana,Escort,havana,Wuyang,SUP,49.44,3.83
+Havana,Escort,havana,Zenyatta,SUP,56.65,12.45
+Junkertown,Escort,junkertown,Anran,DPS,51.91,2.03
+Junkertown,Escort,junkertown,Ashe,DPS,55.55,11.38
+Junkertown,Escort,junkertown,Bastion,DPS,38.93,3.14
+Junkertown,Escort,junkertown,Cassidy,DPS,50.57,16.83
+Junkertown,Escort,junkertown,Echo,DPS,52.56,6.01
+Junkertown,Escort,junkertown,Emre,DPS,47.29,3.52
+Junkertown,Escort,junkertown,Freja,DPS,49.92,7.68
+Junkertown,Escort,junkertown,Genji,DPS,52.53,16.57
+Junkertown,Escort,junkertown,Hanzo,DPS,46.08,3.66
+Junkertown,Escort,junkertown,Hudson,DPS,55.23,29.24
+Junkertown,Escort,junkertown,Junkrat,DPS,50.52,3.79
+Junkertown,Escort,junkertown,Mei,DPS,48.32,3.46
+Junkertown,Escort,junkertown,Pharah,DPS,48.01,3.36
+Junkertown,Escort,junkertown,Reaper,DPS,43.29,9.17
+Junkertown,Escort,junkertown,Shion,DPS,50.09,16.93
+Junkertown,Escort,junkertown,Sierra,DPS,49.98,3.29
+Junkertown,Escort,junkertown,Sojourn,DPS,43.04,14.60
+Junkertown,Escort,junkertown,Soldier: 76,DPS,51.57,11.49
+Junkertown,Escort,junkertown,Symmetra,DPS,47.52,1.86
+Junkertown,Escort,junkertown,Torbjörn,DPS,53.01,4.61
+Junkertown,Escort,junkertown,Tracer,DPS,52.56,14.98
+Junkertown,Escort,junkertown,Vendetta,DPS,49.51,2.99
+Junkertown,Escort,junkertown,Venture,DPS,52.43,1.73
+Junkertown,Escort,junkertown,Widowmaker,DPS,52.57,7.67
+Junkertown,Escort,junkertown,D.Mon,TANK,53.03,2.63
+Junkertown,Escort,junkertown,D.Va,TANK,47.53,4.73
+Junkertown,Escort,junkertown,Domina,TANK,54.62,3.26
+Junkertown,Escort,junkertown,Doomfist,TANK,48.41,10.54
+Junkertown,Escort,junkertown,Hazard,TANK,42.44,7.21
+Junkertown,Escort,junkertown,Junker Queen,TANK,51.87,9.59
+Junkertown,Escort,junkertown,Mauga,TANK,46.55,6.21
+Junkertown,Escort,junkertown,Orisa,TANK,47.90,9.14
+Junkertown,Escort,junkertown,Ramattra,TANK,46.09,2.75
+Junkertown,Escort,junkertown,Reinhardt,TANK,59.60,7.62
+Junkertown,Escort,junkertown,Roadhog,TANK,49.76,4.40
+Junkertown,Escort,junkertown,Sigma,TANK,47.72,6.34
+Junkertown,Escort,junkertown,Winston,TANK,52.63,13.18
+Junkertown,Escort,junkertown,Wrecking Ball,TANK,49.03,5.05
+Junkertown,Escort,junkertown,Zarya,TANK,49.05,7.34
+Junkertown,Escort,junkertown,Ana,SUP,46.03,29.52
+Junkertown,Escort,junkertown,Baptiste,SUP,46.78,3.35
+Junkertown,Escort,junkertown,Brigitte,SUP,53.61,13.54
+Junkertown,Escort,junkertown,Doctrine,SUP,51.47,15.41
+Junkertown,Escort,junkertown,Illari,SUP,55.09,3.74
+Junkertown,Escort,junkertown,Jetpack Cat,SUP,50.60,4.21
+Junkertown,Escort,junkertown,Juno,SUP,50.87,19.55
+Junkertown,Escort,junkertown,Kiriko,SUP,49.00,43.30
+Junkertown,Escort,junkertown,Lifeweaver,SUP,49.71,6.76
+Junkertown,Escort,junkertown,Lúcio,SUP,49.15,5.37
+Junkertown,Escort,junkertown,Mercy,SUP,51.11,12.04
+Junkertown,Escort,junkertown,Mizuki,SUP,47.70,6.18
+Junkertown,Escort,junkertown,Moira,SUP,51.21,13.70
+Junkertown,Escort,junkertown,Sombra,SUP,49.75,7.74
+Junkertown,Escort,junkertown,Wuyang,SUP,50.24,4.16
+Junkertown,Escort,junkertown,Zenyatta,SUP,55.22,11.43
+Rialto,Escort,rialto,Anran,DPS,54.35,1.94
+Rialto,Escort,rialto,Ashe,DPS,53.29,10.43
+Rialto,Escort,rialto,Bastion,DPS,46.51,3.38
+Rialto,Escort,rialto,Cassidy,DPS,48.40,14.64
+Rialto,Escort,rialto,Echo,DPS,51.76,7.20
+Rialto,Escort,rialto,Emre,DPS,47.58,3.51
+Rialto,Escort,rialto,Freja,DPS,41.70,6.50
+Rialto,Escort,rialto,Genji,DPS,52.87,17.22
+Rialto,Escort,rialto,Hanzo,DPS,52.48,4.07
+Rialto,Escort,rialto,Hudson,DPS,49.95,30.74
+Rialto,Escort,rialto,Junkrat,DPS,49.71,4.65
+Rialto,Escort,rialto,Mei,DPS,49.83,3.72
+Rialto,Escort,rialto,Pharah,DPS,51.27,5.49
+Rialto,Escort,rialto,Reaper,DPS,47.76,8.64
+Rialto,Escort,rialto,Shion,DPS,53.83,16.33
+Rialto,Escort,rialto,Sierra,DPS,46.21,3.05
+Rialto,Escort,rialto,Sojourn,DPS,48.89,16.10
+Rialto,Escort,rialto,Soldier: 76,DPS,48.09,10.06
+Rialto,Escort,rialto,Symmetra,DPS,47.78,2.34
+Rialto,Escort,rialto,Torbjörn,DPS,53.37,4.96
+Rialto,Escort,rialto,Tracer,DPS,50.06,13.43
 Rialto,Escort,rialto,Vendetta,DPS,53.12,2.87
-Rialto,Escort,rialto,Venture,DPS,57.85,1.58
-Rialto,Escort,rialto,Widowmaker,DPS,50.61,7.24
-Rialto,Escort,rialto,D.Mon,TANK,46.56,2.96
-Rialto,Escort,rialto,D.Va,TANK,45.93,4.56
-Rialto,Escort,rialto,Domina,TANK,59.52,3.48
-Rialto,Escort,rialto,Doomfist,TANK,52.11,11.76
-Rialto,Escort,rialto,Hazard,TANK,47.32,7.00
-Rialto,Escort,rialto,Junker Queen,TANK,55.13,9.02
-Rialto,Escort,rialto,Mauga,TANK,43.41,5.96
-Rialto,Escort,rialto,Orisa,TANK,46.46,9.05
-Rialto,Escort,rialto,Ramattra,TANK,48.92,2.63
-Rialto,Escort,rialto,Reinhardt,TANK,50.96,7.99
-Rialto,Escort,rialto,Roadhog,TANK,54.13,5.51
-Rialto,Escort,rialto,Sigma,TANK,49.06,6.08
-Rialto,Escort,rialto,Winston,TANK,49.95,11.90
-Rialto,Escort,rialto,Wrecking Ball,TANK,45.77,4.04
-Rialto,Escort,rialto,Zarya,TANK,50.05,8.05
-Rialto,Escort,rialto,Ana,SUP,48.93,31.33
-Rialto,Escort,rialto,Baptiste,SUP,47.62,3.34
-Rialto,Escort,rialto,Brigitte,SUP,51.73,14.47
-Rialto,Escort,rialto,Doctrine,SUP,46.00,14.47
-Rialto,Escort,rialto,Illari,SUP,49.10,4.40
-Rialto,Escort,rialto,Jetpack Cat,SUP,48.01,5.16
-Rialto,Escort,rialto,Juno,SUP,48.76,17.76
-Rialto,Escort,rialto,Kiriko,SUP,50.88,42.54
-Rialto,Escort,rialto,Lifeweaver,SUP,49.53,6.23
-Rialto,Escort,rialto,Lúcio,SUP,54.38,7.12
-Rialto,Escort,rialto,Mercy,SUP,52.79,11.66
-Rialto,Escort,rialto,Mizuki,SUP,49.66,5.85
-Rialto,Escort,rialto,Moira,SUP,50.97,12.85
-Rialto,Escort,rialto,Sombra,SUP,50.37,6.67
-Rialto,Escort,rialto,Wuyang,SUP,51.01,3.90
-Rialto,Escort,rialto,Zenyatta,SUP,51.30,12.26
-Route 66,Escort,route-66,Anran,DPS,54.62,2.13
-Route 66,Escort,route-66,Ashe,DPS,51.76,9.66
-Route 66,Escort,route-66,Bastion,DPS,42.40,3.31
-Route 66,Escort,route-66,Cassidy,DPS,46.39,16.17
-Route 66,Escort,route-66,Echo,DPS,46.51,5.99
-Route 66,Escort,route-66,Emre,DPS,46.80,3.26
-Route 66,Escort,route-66,Freja,DPS,50.49,7.97
-Route 66,Escort,route-66,Genji,DPS,57.72,17.80
-Route 66,Escort,route-66,Hanzo,DPS,49.21,3.76
-Route 66,Escort,route-66,Hudson,DPS,52.20,29.84
-Route 66,Escort,route-66,Junkrat,DPS,49.57,4.25
-Route 66,Escort,route-66,Mei,DPS,46.85,3.55
-Route 66,Escort,route-66,Pharah,DPS,47.60,4.01
-Route 66,Escort,route-66,Reaper,DPS,45.96,9.02
-Route 66,Escort,route-66,Shion,DPS,54.96,18.39
-Route 66,Escort,route-66,Sierra,DPS,48.72,3.21
-Route 66,Escort,route-66,Sojourn,DPS,45.96,14.25
-Route 66,Escort,route-66,Soldier: 76,DPS,50.09,10.24
-Route 66,Escort,route-66,Symmetra,DPS,55.83,2.24
-Route 66,Escort,route-66,Torbjörn,DPS,51.09,4.88
-Route 66,Escort,route-66,Tracer,DPS,54.00,15.63
-Route 66,Escort,route-66,Vendetta,DPS,55.44,2.94
-Route 66,Escort,route-66,Venture,DPS,49.00,1.64
-Route 66,Escort,route-66,Widowmaker,DPS,51.02,5.87
-Route 66,Escort,route-66,D.Mon,TANK,54.36,2.92
-Route 66,Escort,route-66,D.Va,TANK,49.81,5.38
-Route 66,Escort,route-66,Domina,TANK,54.84,3.22
-Route 66,Escort,route-66,Doomfist,TANK,50.16,11.86
-Route 66,Escort,route-66,Hazard,TANK,48.61,7.41
-Route 66,Escort,route-66,Junker Queen,TANK,54.44,9.19
-Route 66,Escort,route-66,Mauga,TANK,46.44,6.02
-Route 66,Escort,route-66,Orisa,TANK,46.17,8.84
-Route 66,Escort,route-66,Ramattra,TANK,47.36,2.60
-Route 66,Escort,route-66,Reinhardt,TANK,52.24,7.81
-Route 66,Escort,route-66,Roadhog,TANK,51.09,4.06
-Route 66,Escort,route-66,Sigma,TANK,49.17,5.67
-Route 66,Escort,route-66,Winston,TANK,49.16,12.97
-Route 66,Escort,route-66,Wrecking Ball,TANK,52.96,4.92
-Route 66,Escort,route-66,Zarya,TANK,52.74,7.12
-Route 66,Escort,route-66,Ana,SUP,47.83,28.80
-Route 66,Escort,route-66,Baptiste,SUP,49.82,3.78
-Route 66,Escort,route-66,Brigitte,SUP,52.83,16.53
-Route 66,Escort,route-66,Doctrine,SUP,48.42,15.45
-Route 66,Escort,route-66,Illari,SUP,54.39,3.94
-Route 66,Escort,route-66,Jetpack Cat,SUP,47.45,4.67
-Route 66,Escort,route-66,Juno,SUP,52.77,20.38
-Route 66,Escort,route-66,Kiriko,SUP,48.71,40.01
-Route 66,Escort,route-66,Lifeweaver,SUP,48.21,6.45
-Route 66,Escort,route-66,Lúcio,SUP,50.57,6.26
-Route 66,Escort,route-66,Mercy,SUP,51.41,12.33
-Route 66,Escort,route-66,Mizuki,SUP,50.28,6.82
-Route 66,Escort,route-66,Moira,SUP,48.50,13.17
-Route 66,Escort,route-66,Sombra,SUP,52.51,7.26
-Route 66,Escort,route-66,Wuyang,SUP,52.63,3.81
-Route 66,Escort,route-66,Zenyatta,SUP,53.93,10.33
-Shambali Monastery,Escort,shambali-monastery,Anran,DPS,52.15,2.08
-Shambali Monastery,Escort,shambali-monastery,Ashe,DPS,50.69,8.79
-Shambali Monastery,Escort,shambali-monastery,Bastion,DPS,45.99,3.38
-Shambali Monastery,Escort,shambali-monastery,Cassidy,DPS,46.86,16.33
-Shambali Monastery,Escort,shambali-monastery,Echo,DPS,51.67,5.99
-Shambali Monastery,Escort,shambali-monastery,Emre,DPS,43.42,3.39
-Shambali Monastery,Escort,shambali-monastery,Freja,DPS,52.74,7.12
-Shambali Monastery,Escort,shambali-monastery,Genji,DPS,54.85,18.22
-Shambali Monastery,Escort,shambali-monastery,Hanzo,DPS,50.82,3.79
-Shambali Monastery,Escort,shambali-monastery,Hudson,DPS,52.60,31.53
-Shambali Monastery,Escort,shambali-monastery,Junkrat,DPS,53.03,4.62
-Shambali Monastery,Escort,shambali-monastery,Mei,DPS,48.48,3.87
-Shambali Monastery,Escort,shambali-monastery,Pharah,DPS,50.61,4.49
-Shambali Monastery,Escort,shambali-monastery,Reaper,DPS,43.72,8.66
-Shambali Monastery,Escort,shambali-monastery,Shion,DPS,53.55,18.44
-Shambali Monastery,Escort,shambali-monastery,Sierra,DPS,48.30,3.01
-Shambali Monastery,Escort,shambali-monastery,Sojourn,DPS,48.14,15.03
-Shambali Monastery,Escort,shambali-monastery,Soldier: 76,DPS,48.44,10.25
-Shambali Monastery,Escort,shambali-monastery,Symmetra,DPS,53.22,2.39
-Shambali Monastery,Escort,shambali-monastery,Torbjörn,DPS,52.17,4.79
-Shambali Monastery,Escort,shambali-monastery,Tracer,DPS,48.55,14.41
-Shambali Monastery,Escort,shambali-monastery,Vendetta,DPS,52.50,2.97
-Shambali Monastery,Escort,shambali-monastery,Venture,DPS,46.01,1.58
-Shambali Monastery,Escort,shambali-monastery,Widowmaker,DPS,48.81,4.87
-Shambali Monastery,Escort,shambali-monastery,D.Mon,TANK,57.23,3.18
-Shambali Monastery,Escort,shambali-monastery,D.Va,TANK,43.57,3.98
-Shambali Monastery,Escort,shambali-monastery,Domina,TANK,54.81,3.66
-Shambali Monastery,Escort,shambali-monastery,Doomfist,TANK,53.99,11.84
-Shambali Monastery,Escort,shambali-monastery,Hazard,TANK,43.87,6.91
-Shambali Monastery,Escort,shambali-monastery,Junker Queen,TANK,52.07,9.43
-Shambali Monastery,Escort,shambali-monastery,Mauga,TANK,46.45,6.03
-Shambali Monastery,Escort,shambali-monastery,Orisa,TANK,46.94,9.66
-Shambali Monastery,Escort,shambali-monastery,Ramattra,TANK,49.58,3.17
-Shambali Monastery,Escort,shambali-monastery,Reinhardt,TANK,58.03,9.31
-Shambali Monastery,Escort,shambali-monastery,Roadhog,TANK,46.01,4.38
-Shambali Monastery,Escort,shambali-monastery,Sigma,TANK,50.64,5.94
-Shambali Monastery,Escort,shambali-monastery,Winston,TANK,48.07,9.23
-Shambali Monastery,Escort,shambali-monastery,Wrecking Ball,TANK,44.16,4.64
-Shambali Monastery,Escort,shambali-monastery,Zarya,TANK,43.80,8.64
-Shambali Monastery,Escort,shambali-monastery,Ana,SUP,46.93,28.44
-Shambali Monastery,Escort,shambali-monastery,Baptiste,SUP,46.69,3.61
-Shambali Monastery,Escort,shambali-monastery,Brigitte,SUP,52.72,15.16
-Shambali Monastery,Escort,shambali-monastery,Doctrine,SUP,50.75,16.33
-Shambali Monastery,Escort,shambali-monastery,Illari,SUP,49.09,3.92
-Shambali Monastery,Escort,shambali-monastery,Jetpack Cat,SUP,42.89,4.21
-Shambali Monastery,Escort,shambali-monastery,Juno,SUP,52.73,19.60
-Shambali Monastery,Escort,shambali-monastery,Kiriko,SUP,49.16,40.94
-Shambali Monastery,Escort,shambali-monastery,Lifeweaver,SUP,49.08,6.34
-Shambali Monastery,Escort,shambali-monastery,Lúcio,SUP,47.50,5.73
-Shambali Monastery,Escort,shambali-monastery,Mercy,SUP,51.78,11.72
-Shambali Monastery,Escort,shambali-monastery,Mizuki,SUP,51.29,6.47
-Shambali Monastery,Escort,shambali-monastery,Moira,SUP,48.91,13.53
-Shambali Monastery,Escort,shambali-monastery,Sombra,SUP,50.34,7.58
-Shambali Monastery,Escort,shambali-monastery,Wuyang,SUP,56.43,4.22
-Shambali Monastery,Escort,shambali-monastery,Zenyatta,SUP,54.03,12.21
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Anran,DPS,50.50,2.08
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Ashe,DPS,52.07,10.04
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Bastion,DPS,45.27,3.24
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Cassidy,DPS,45.92,15.15
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Echo,DPS,47.05,6.99
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Emre,DPS,45.60,3.24
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Freja,DPS,48.68,8.12
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Genji,DPS,52.26,17.86
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Hanzo,DPS,50.70,3.31
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Hudson,DPS,51.08,31.47
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Junkrat,DPS,50.44,4.04
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mei,DPS,52.17,3.50
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Pharah,DPS,51.96,4.48
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Reaper,DPS,51.85,10.25
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Shion,DPS,51.37,16.54
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sierra,DPS,48.22,3.20
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sojourn,DPS,45.26,13.43
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Soldier: 76,DPS,51.12,11.40
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Symmetra,DPS,57.26,2.22
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Torbjörn,DPS,49.05,4.43
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Tracer,DPS,47.99,14.09
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Vendetta,DPS,50.50,3.02
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Venture,DPS,48.00,1.50
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Widowmaker,DPS,55.03,6.43
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,D.Mon,TANK,51.92,2.75
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,D.Va,TANK,47.82,6.60
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Domina,TANK,46.90,2.64
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Doomfist,TANK,54.10,10.95
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Hazard,TANK,45.38,8.80
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Junker Queen,TANK,55.13,7.64
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mauga,TANK,48.48,5.49
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Orisa,TANK,50.31,7.58
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Ramattra,TANK,49.38,2.33
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Reinhardt,TANK,53.75,6.13
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Roadhog,TANK,48.92,4.10
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sigma,TANK,47.63,5.01
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Winston,TANK,54.78,19.12
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Wrecking Ball,TANK,47.41,4.62
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Zarya,TANK,46.65,6.23
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Ana,SUP,47.63,26.34
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Baptiste,SUP,48.59,3.43
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Brigitte,SUP,49.79,16.84
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Doctrine,SUP,48.55,16.34
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Illari,SUP,46.68,4.08
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Jetpack Cat,SUP,44.14,5.15
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Juno,SUP,53.61,19.40
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Kiriko,SUP,49.37,42.64
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Lifeweaver,SUP,49.21,6.84
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Lúcio,SUP,47.47,6.08
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mercy,SUP,52.22,11.99
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mizuki,SUP,52.47,6.82
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Moira,SUP,49.19,12.93
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sombra,SUP,54.41,7.96
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Wuyang,SUP,48.61,3.34
-Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Zenyatta,SUP,53.84,9.82
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Anran,DPS,46.10,2.29
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Ashe,DPS,54.50,8.42
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Bastion,DPS,42.08,3.82
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Cassidy,DPS,48.50,17.07
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Echo,DPS,44.30,6.16
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Emre,DPS,48.17,3.47
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Freja,DPS,46.32,7.02
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Genji,DPS,52.75,17.57
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Hanzo,DPS,52.92,4.22
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Hudson,DPS,54.24,28.65
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Junkrat,DPS,53.54,5.18
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mei,DPS,44.62,3.90
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Pharah,DPS,50.33,4.39
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Reaper,DPS,48.87,8.56
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Shion,DPS,56.06,18.76
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sierra,DPS,51.10,3.26
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sojourn,DPS,46.90,17.78
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Soldier: 76,DPS,46.40,9.67
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Symmetra,DPS,41.57,2.24
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Torbjörn,DPS,52.91,5.06
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Tracer,DPS,51.41,13.32
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Vendetta,DPS,55.94,3.02
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Venture,DPS,51.51,1.59
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Widowmaker,DPS,48.21,4.59
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,D.Mon,TANK,48.50,3.34
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,D.Va,TANK,42.62,3.55
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Domina,TANK,49.74,3.64
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Doomfist,TANK,53.29,12.31
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Hazard,TANK,53.07,5.20
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Junker Queen,TANK,57.02,11.15
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mauga,TANK,45.89,6.19
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Orisa,TANK,45.78,9.87
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Ramattra,TANK,47.57,2.95
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Reinhardt,TANK,56.88,9.97
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Roadhog,TANK,49.66,4.27
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sigma,TANK,49.72,6.73
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Winston,TANK,45.90,8.07
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Wrecking Ball,TANK,54.68,3.73
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Zarya,TANK,48.51,9.02
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Ana,SUP,45.20,29.45
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Baptiste,SUP,46.81,3.66
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Brigitte,SUP,56.48,14.74
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Doctrine,SUP,44.85,17.05
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Illari,SUP,48.88,3.60
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Jetpack Cat,SUP,47.30,3.77
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Juno,SUP,54.14,19.13
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Kiriko,SUP,47.80,41.74
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Lifeweaver,SUP,53.89,6.50
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Lúcio,SUP,54.58,5.48
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mercy,SUP,53.38,12.20
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mizuki,SUP,51.96,6.37
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Moira,SUP,48.71,13.74
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sombra,SUP,46.84,6.57
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Wuyang,SUP,48.90,3.95
-Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Zenyatta,SUP,54.11,12.05
-Blizzard World,Hybrid,blizzard-world,Anran,DPS,51.05,2.04
-Blizzard World,Hybrid,blizzard-world,Ashe,DPS,49.52,8.04
-Blizzard World,Hybrid,blizzard-world,Bastion,DPS,43.03,3.26
-Blizzard World,Hybrid,blizzard-world,Cassidy,DPS,45.28,16.58
-Blizzard World,Hybrid,blizzard-world,Echo,DPS,47.59,6.58
-Blizzard World,Hybrid,blizzard-world,Emre,DPS,47.64,3.39
-Blizzard World,Hybrid,blizzard-world,Freja,DPS,51.39,6.89
-Blizzard World,Hybrid,blizzard-world,Genji,DPS,50.83,17.73
-Blizzard World,Hybrid,blizzard-world,Hanzo,DPS,49.35,3.78
-Blizzard World,Hybrid,blizzard-world,Hudson,DPS,50.54,28.38
-Blizzard World,Hybrid,blizzard-world,Junkrat,DPS,48.33,4.43
-Blizzard World,Hybrid,blizzard-world,Mei,DPS,48.16,3.63
-Blizzard World,Hybrid,blizzard-world,Pharah,DPS,52.41,4.41
-Blizzard World,Hybrid,blizzard-world,Reaper,DPS,48.08,8.75
-Blizzard World,Hybrid,blizzard-world,Shion,DPS,52.68,19.15
-Blizzard World,Hybrid,blizzard-world,Sierra,DPS,45.09,2.95
-Blizzard World,Hybrid,blizzard-world,Sojourn,DPS,45.19,16.67
-Blizzard World,Hybrid,blizzard-world,Soldier: 76,DPS,46.90,9.65
-Blizzard World,Hybrid,blizzard-world,Symmetra,DPS,50.54,2.63
-Blizzard World,Hybrid,blizzard-world,Torbjörn,DPS,50.69,4.90
-Blizzard World,Hybrid,blizzard-world,Tracer,DPS,51.16,16.94
-Blizzard World,Hybrid,blizzard-world,Vendetta,DPS,50.23,2.96
-Blizzard World,Hybrid,blizzard-world,Venture,DPS,51.70,1.50
-Blizzard World,Hybrid,blizzard-world,Widowmaker,DPS,48.78,4.74
-Blizzard World,Hybrid,blizzard-world,D.Mon,TANK,47.46,2.94
-Blizzard World,Hybrid,blizzard-world,D.Va,TANK,45.31,4.14
-Blizzard World,Hybrid,blizzard-world,Domina,TANK,53.08,3.35
-Blizzard World,Hybrid,blizzard-world,Doomfist,TANK,47.87,12.91
-Blizzard World,Hybrid,blizzard-world,Hazard,TANK,43.31,6.35
-Blizzard World,Hybrid,blizzard-world,Junker Queen,TANK,55.04,9.33
-Blizzard World,Hybrid,blizzard-world,Mauga,TANK,44.27,5.51
-Blizzard World,Hybrid,blizzard-world,Orisa,TANK,47.28,9.05
-Blizzard World,Hybrid,blizzard-world,Ramattra,TANK,48.33,2.80
-Blizzard World,Hybrid,blizzard-world,Reinhardt,TANK,51.01,8.76
-Blizzard World,Hybrid,blizzard-world,Roadhog,TANK,48.16,4.14
-Blizzard World,Hybrid,blizzard-world,Sigma,TANK,45.64,6.09
-Blizzard World,Hybrid,blizzard-world,Winston,TANK,53.90,12.51
-Blizzard World,Hybrid,blizzard-world,Wrecking Ball,TANK,47.44,4.85
-Blizzard World,Hybrid,blizzard-world,Zarya,TANK,46.92,7.30
-Blizzard World,Hybrid,blizzard-world,Ana,SUP,44.20,26.61
-Blizzard World,Hybrid,blizzard-world,Baptiste,SUP,47.64,3.41
-Blizzard World,Hybrid,blizzard-world,Brigitte,SUP,49.91,15.08
-Blizzard World,Hybrid,blizzard-world,Doctrine,SUP,48.76,15.71
-Blizzard World,Hybrid,blizzard-world,Illari,SUP,44.86,4.64
-Blizzard World,Hybrid,blizzard-world,Jetpack Cat,SUP,49.05,5.05
-Blizzard World,Hybrid,blizzard-world,Juno,SUP,53.02,19.91
-Blizzard World,Hybrid,blizzard-world,Kiriko,SUP,46.91,43.96
-Blizzard World,Hybrid,blizzard-world,Lifeweaver,SUP,48.74,6.29
-Blizzard World,Hybrid,blizzard-world,Lúcio,SUP,50.55,6.03
-Blizzard World,Hybrid,blizzard-world,Mercy,SUP,50.22,11.68
-Blizzard World,Hybrid,blizzard-world,Mizuki,SUP,49.49,6.50
-Blizzard World,Hybrid,blizzard-world,Moira,SUP,49.64,13.06
-Blizzard World,Hybrid,blizzard-world,Sombra,SUP,50.17,7.62
-Blizzard World,Hybrid,blizzard-world,Wuyang,SUP,52.31,3.88
-Blizzard World,Hybrid,blizzard-world,Zenyatta,SUP,48.55,10.60
-Eichenwalde,Hybrid,eichenwalde,Anran,DPS,46.95,2.00
-Eichenwalde,Hybrid,eichenwalde,Ashe,DPS,49.44,7.08
-Eichenwalde,Hybrid,eichenwalde,Bastion,DPS,46.21,3.42
-Eichenwalde,Hybrid,eichenwalde,Cassidy,DPS,42.34,16.71
-Eichenwalde,Hybrid,eichenwalde,Echo,DPS,54.53,8.73
-Eichenwalde,Hybrid,eichenwalde,Emre,DPS,41.04,2.92
-Eichenwalde,Hybrid,eichenwalde,Freja,DPS,43.38,7.00
-Eichenwalde,Hybrid,eichenwalde,Genji,DPS,49.83,18.54
-Eichenwalde,Hybrid,eichenwalde,Hanzo,DPS,49.10,3.86
-Eichenwalde,Hybrid,eichenwalde,Hudson,DPS,49.73,30.86
-Eichenwalde,Hybrid,eichenwalde,Junkrat,DPS,54.51,5.81
-Eichenwalde,Hybrid,eichenwalde,Mei,DPS,48.14,4.04
-Eichenwalde,Hybrid,eichenwalde,Pharah,DPS,51.74,5.98
-Eichenwalde,Hybrid,eichenwalde,Reaper,DPS,47.17,8.51
-Eichenwalde,Hybrid,eichenwalde,Shion,DPS,51.22,15.63
-Eichenwalde,Hybrid,eichenwalde,Sierra,DPS,46.38,2.97
-Eichenwalde,Hybrid,eichenwalde,Sojourn,DPS,44.72,15.09
-Eichenwalde,Hybrid,eichenwalde,Soldier: 76,DPS,45.98,8.82
-Eichenwalde,Hybrid,eichenwalde,Symmetra,DPS,49.26,3.43
-Eichenwalde,Hybrid,eichenwalde,Torbjörn,DPS,51.11,5.73
-Eichenwalde,Hybrid,eichenwalde,Tracer,DPS,49.07,15.10
-Eichenwalde,Hybrid,eichenwalde,Vendetta,DPS,49.88,2.99
-Eichenwalde,Hybrid,eichenwalde,Venture,DPS,51.36,1.50
-Eichenwalde,Hybrid,eichenwalde,Widowmaker,DPS,47.56,3.30
-Eichenwalde,Hybrid,eichenwalde,D.Mon,TANK,43.57,3.11
-Eichenwalde,Hybrid,eichenwalde,D.Va,TANK,43.69,4.25
-Eichenwalde,Hybrid,eichenwalde,Domina,TANK,51.35,3.53
-Eichenwalde,Hybrid,eichenwalde,Doomfist,TANK,50.97,12.64
-Eichenwalde,Hybrid,eichenwalde,Hazard,TANK,46.35,6.79
-Eichenwalde,Hybrid,eichenwalde,Junker Queen,TANK,54.81,10.16
-Eichenwalde,Hybrid,eichenwalde,Mauga,TANK,44.96,5.55
-Eichenwalde,Hybrid,eichenwalde,Orisa,TANK,47.13,8.87
-Eichenwalde,Hybrid,eichenwalde,Ramattra,TANK,48.04,3.10
-Eichenwalde,Hybrid,eichenwalde,Reinhardt,TANK,52.50,10.05
-Eichenwalde,Hybrid,eichenwalde,Roadhog,TANK,49.90,4.22
-Eichenwalde,Hybrid,eichenwalde,Sigma,TANK,43.63,5.49
-Eichenwalde,Hybrid,eichenwalde,Winston,TANK,47.25,9.45
-Eichenwalde,Hybrid,eichenwalde,Wrecking Ball,TANK,47.23,4.64
-Eichenwalde,Hybrid,eichenwalde,Zarya,TANK,47.42,8.16
-Eichenwalde,Hybrid,eichenwalde,Ana,SUP,47.62,26.29
-Eichenwalde,Hybrid,eichenwalde,Baptiste,SUP,43.97,3.68
-Eichenwalde,Hybrid,eichenwalde,Brigitte,SUP,53.08,17.08
-Eichenwalde,Hybrid,eichenwalde,Doctrine,SUP,47.43,16.23
-Eichenwalde,Hybrid,eichenwalde,Illari,SUP,47.92,4.64
-Eichenwalde,Hybrid,eichenwalde,Jetpack Cat,SUP,51.55,6.06
-Eichenwalde,Hybrid,eichenwalde,Juno,SUP,49.31,18.05
-Eichenwalde,Hybrid,eichenwalde,Kiriko,SUP,47.06,42.33
-Eichenwalde,Hybrid,eichenwalde,Lifeweaver,SUP,46.06,5.75
-Eichenwalde,Hybrid,eichenwalde,Lúcio,SUP,49.90,6.07
-Eichenwalde,Hybrid,eichenwalde,Mercy,SUP,48.99,11.50
-Eichenwalde,Hybrid,eichenwalde,Mizuki,SUP,50.37,6.95
-Eichenwalde,Hybrid,eichenwalde,Moira,SUP,47.93,13.74
-Eichenwalde,Hybrid,eichenwalde,Sombra,SUP,48.44,6.96
-Eichenwalde,Hybrid,eichenwalde,Wuyang,SUP,51.84,3.96
-Eichenwalde,Hybrid,eichenwalde,Zenyatta,SUP,50.04,10.71
-Hollywood,Hybrid,hollywood,Anran,DPS,49.89,2.06
-Hollywood,Hybrid,hollywood,Ashe,DPS,52.86,8.75
-Hollywood,Hybrid,hollywood,Bastion,DPS,41.24,3.48
-Hollywood,Hybrid,hollywood,Cassidy,DPS,46.05,15.24
-Hollywood,Hybrid,hollywood,Echo,DPS,48.59,6.21
-Hollywood,Hybrid,hollywood,Emre,DPS,45.72,2.88
-Hollywood,Hybrid,hollywood,Freja,DPS,44.85,6.99
-Hollywood,Hybrid,hollywood,Genji,DPS,51.52,18.14
-Hollywood,Hybrid,hollywood,Hanzo,DPS,47.05,4.01
-Hollywood,Hybrid,hollywood,Hudson,DPS,47.91,31.43
-Hollywood,Hybrid,hollywood,Junkrat,DPS,50.45,4.97
-Hollywood,Hybrid,hollywood,Mei,DPS,48.07,3.68
-Hollywood,Hybrid,hollywood,Pharah,DPS,45.00,4.56
-Hollywood,Hybrid,hollywood,Reaper,DPS,47.64,9.63
-Hollywood,Hybrid,hollywood,Shion,DPS,48.45,17.10
-Hollywood,Hybrid,hollywood,Sierra,DPS,48.01,3.03
-Hollywood,Hybrid,hollywood,Sojourn,DPS,45.64,14.53
-Hollywood,Hybrid,hollywood,Soldier: 76,DPS,44.97,9.88
-Hollywood,Hybrid,hollywood,Symmetra,DPS,49.74,3.35
-Hollywood,Hybrid,hollywood,Torbjörn,DPS,48.55,5.23
-Hollywood,Hybrid,hollywood,Tracer,DPS,48.48,15.11
-Hollywood,Hybrid,hollywood,Vendetta,DPS,52.71,2.98
-Hollywood,Hybrid,hollywood,Venture,DPS,54.44,1.51
-Hollywood,Hybrid,hollywood,Widowmaker,DPS,48.27,5.26
-Hollywood,Hybrid,hollywood,D.Mon,TANK,50.89,2.93
+Rialto,Escort,rialto,Venture,DPS,58.40,1.59
+Rialto,Escort,rialto,Widowmaker,DPS,50.68,7.13
+Rialto,Escort,rialto,D.Mon,TANK,46.24,2.97
+Rialto,Escort,rialto,D.Va,TANK,46.04,4.52
+Rialto,Escort,rialto,Domina,TANK,60.19,3.49
+Rialto,Escort,rialto,Doomfist,TANK,52.22,11.80
+Rialto,Escort,rialto,Hazard,TANK,47.45,7.00
+Rialto,Escort,rialto,Junker Queen,TANK,55.08,9.06
+Rialto,Escort,rialto,Mauga,TANK,43.17,5.97
+Rialto,Escort,rialto,Orisa,TANK,46.46,9.08
+Rialto,Escort,rialto,Ramattra,TANK,48.99,2.62
+Rialto,Escort,rialto,Reinhardt,TANK,50.66,8.04
+Rialto,Escort,rialto,Roadhog,TANK,54.76,5.52
+Rialto,Escort,rialto,Sigma,TANK,49.07,6.02
+Rialto,Escort,rialto,Winston,TANK,49.76,11.76
+Rialto,Escort,rialto,Wrecking Ball,TANK,45.63,4.05
+Rialto,Escort,rialto,Zarya,TANK,50.24,8.12
+Rialto,Escort,rialto,Ana,SUP,49.13,30.93
+Rialto,Escort,rialto,Baptiste,SUP,47.81,3.34
+Rialto,Escort,rialto,Brigitte,SUP,51.57,14.56
+Rialto,Escort,rialto,Doctrine,SUP,45.84,14.44
+Rialto,Escort,rialto,Illari,SUP,48.97,4.42
+Rialto,Escort,rialto,Jetpack Cat,SUP,47.97,5.17
+Rialto,Escort,rialto,Juno,SUP,48.53,18.06
+Rialto,Escort,rialto,Kiriko,SUP,51.00,42.56
+Rialto,Escort,rialto,Lifeweaver,SUP,49.58,6.25
+Rialto,Escort,rialto,Lúcio,SUP,54.73,7.11
+Rialto,Escort,rialto,Mercy,SUP,53.04,11.60
+Rialto,Escort,rialto,Mizuki,SUP,49.54,5.89
+Rialto,Escort,rialto,Moira,SUP,51.03,12.99
+Rialto,Escort,rialto,Sombra,SUP,50.27,6.71
+Rialto,Escort,rialto,Wuyang,SUP,51.01,3.89
+Rialto,Escort,rialto,Zenyatta,SUP,51.08,12.06
+Route 66,Escort,route-66,Anran,DPS,54.98,2.13
+Route 66,Escort,route-66,Ashe,DPS,51.95,9.65
+Route 66,Escort,route-66,Bastion,DPS,42.38,3.31
+Route 66,Escort,route-66,Cassidy,DPS,46.34,16.32
+Route 66,Escort,route-66,Echo,DPS,46.18,6.03
+Route 66,Escort,route-66,Emre,DPS,46.80,3.24
+Route 66,Escort,route-66,Freja,DPS,50.70,7.96
+Route 66,Escort,route-66,Genji,DPS,58.21,17.83
+Route 66,Escort,route-66,Hanzo,DPS,49.08,3.75
+Route 66,Escort,route-66,Hudson,DPS,52.31,29.75
+Route 66,Escort,route-66,Junkrat,DPS,49.44,4.21
+Route 66,Escort,route-66,Mei,DPS,46.46,3.55
+Route 66,Escort,route-66,Pharah,DPS,47.16,4.00
+Route 66,Escort,route-66,Reaper,DPS,45.72,9.01
+Route 66,Escort,route-66,Shion,DPS,55.20,18.34
+Route 66,Escort,route-66,Sierra,DPS,48.53,3.21
+Route 66,Escort,route-66,Sojourn,DPS,45.96,14.13
+Route 66,Escort,route-66,Soldier: 76,DPS,50.24,10.34
+Route 66,Escort,route-66,Symmetra,DPS,56.45,2.23
+Route 66,Escort,route-66,Torbjörn,DPS,50.97,4.83
+Route 66,Escort,route-66,Tracer,DPS,54.37,15.71
+Route 66,Escort,route-66,Vendetta,DPS,55.64,2.96
+Route 66,Escort,route-66,Venture,DPS,48.74,1.64
+Route 66,Escort,route-66,Widowmaker,DPS,51.06,5.88
+Route 66,Escort,route-66,D.Mon,TANK,54.84,2.93
+Route 66,Escort,route-66,D.Va,TANK,50.24,5.35
+Route 66,Escort,route-66,Domina,TANK,55.13,3.24
+Route 66,Escort,route-66,Doomfist,TANK,50.02,11.88
+Route 66,Escort,route-66,Hazard,TANK,48.91,7.42
+Route 66,Escort,route-66,Junker Queen,TANK,54.27,9.21
+Route 66,Escort,route-66,Mauga,TANK,46.48,6.09
+Route 66,Escort,route-66,Orisa,TANK,46.17,8.92
+Route 66,Escort,route-66,Ramattra,TANK,47.27,2.60
+Route 66,Escort,route-66,Reinhardt,TANK,52.05,7.84
+Route 66,Escort,route-66,Roadhog,TANK,51.43,4.06
+Route 66,Escort,route-66,Sigma,TANK,49.18,5.62
+Route 66,Escort,route-66,Winston,TANK,48.89,12.80
+Route 66,Escort,route-66,Wrecking Ball,TANK,53.38,4.92
+Route 66,Escort,route-66,Zarya,TANK,53.21,7.13
+Route 66,Escort,route-66,Ana,SUP,47.98,28.29
+Route 66,Escort,route-66,Baptiste,SUP,50.21,3.78
+Route 66,Escort,route-66,Brigitte,SUP,52.79,16.21
+Route 66,Escort,route-66,Doctrine,SUP,48.58,15.34
+Route 66,Escort,route-66,Illari,SUP,54.77,3.92
+Route 66,Escort,route-66,Jetpack Cat,SUP,47.34,4.67
+Route 66,Escort,route-66,Juno,SUP,52.88,20.43
+Route 66,Escort,route-66,Kiriko,SUP,48.78,40.62
+Route 66,Escort,route-66,Lifeweaver,SUP,48.19,6.45
+Route 66,Escort,route-66,Lúcio,SUP,50.55,6.30
+Route 66,Escort,route-66,Mercy,SUP,51.48,12.34
+Route 66,Escort,route-66,Mizuki,SUP,50.22,6.87
+Route 66,Escort,route-66,Moira,SUP,48.32,13.24
+Route 66,Escort,route-66,Sombra,SUP,52.63,7.32
+Route 66,Escort,route-66,Wuyang,SUP,52.73,3.82
+Route 66,Escort,route-66,Zenyatta,SUP,53.94,10.40
+Shambali Monastery,Escort,shambali-monastery,Anran,DPS,52.33,2.08
+Shambali Monastery,Escort,shambali-monastery,Ashe,DPS,50.79,8.72
+Shambali Monastery,Escort,shambali-monastery,Bastion,DPS,46.24,3.37
+Shambali Monastery,Escort,shambali-monastery,Cassidy,DPS,46.87,16.26
+Shambali Monastery,Escort,shambali-monastery,Echo,DPS,51.85,5.98
+Shambali Monastery,Escort,shambali-monastery,Emre,DPS,43.03,3.39
+Shambali Monastery,Escort,shambali-monastery,Freja,DPS,53.12,7.11
+Shambali Monastery,Escort,shambali-monastery,Genji,DPS,55.04,18.21
+Shambali Monastery,Escort,shambali-monastery,Hanzo,DPS,50.84,3.78
+Shambali Monastery,Escort,shambali-monastery,Hudson,DPS,52.81,31.51
+Shambali Monastery,Escort,shambali-monastery,Junkrat,DPS,53.23,4.59
+Shambali Monastery,Escort,shambali-monastery,Mei,DPS,48.23,3.87
+Shambali Monastery,Escort,shambali-monastery,Pharah,DPS,50.43,4.50
+Shambali Monastery,Escort,shambali-monastery,Reaper,DPS,43.24,8.72
+Shambali Monastery,Escort,shambali-monastery,Shion,DPS,53.67,18.45
+Shambali Monastery,Escort,shambali-monastery,Sierra,DPS,48.07,3.01
+Shambali Monastery,Escort,shambali-monastery,Sojourn,DPS,48.38,15.09
+Shambali Monastery,Escort,shambali-monastery,Soldier: 76,DPS,48.48,10.27
+Shambali Monastery,Escort,shambali-monastery,Symmetra,DPS,53.73,2.40
+Shambali Monastery,Escort,shambali-monastery,Torbjörn,DPS,52.17,4.80
+Shambali Monastery,Escort,shambali-monastery,Tracer,DPS,48.43,14.50
+Shambali Monastery,Escort,shambali-monastery,Vendetta,DPS,52.41,2.98
+Shambali Monastery,Escort,shambali-monastery,Venture,DPS,45.44,1.58
+Shambali Monastery,Escort,shambali-monastery,Widowmaker,DPS,48.70,4.84
+Shambali Monastery,Escort,shambali-monastery,D.Mon,TANK,57.95,3.18
+Shambali Monastery,Escort,shambali-monastery,D.Va,TANK,43.44,4.00
+Shambali Monastery,Escort,shambali-monastery,Domina,TANK,55.05,3.64
+Shambali Monastery,Escort,shambali-monastery,Doomfist,TANK,54.19,11.85
+Shambali Monastery,Escort,shambali-monastery,Hazard,TANK,43.69,6.90
+Shambali Monastery,Escort,shambali-monastery,Junker Queen,TANK,51.75,9.53
+Shambali Monastery,Escort,shambali-monastery,Mauga,TANK,46.47,6.10
+Shambali Monastery,Escort,shambali-monastery,Orisa,TANK,47.06,9.57
+Shambali Monastery,Escort,shambali-monastery,Ramattra,TANK,49.69,3.16
+Shambali Monastery,Escort,shambali-monastery,Reinhardt,TANK,58.34,9.21
+Shambali Monastery,Escort,shambali-monastery,Roadhog,TANK,45.89,4.38
+Shambali Monastery,Escort,shambali-monastery,Sigma,TANK,50.69,5.91
+Shambali Monastery,Escort,shambali-monastery,Winston,TANK,47.73,9.33
+Shambali Monastery,Escort,shambali-monastery,Wrecking Ball,TANK,43.81,4.66
+Shambali Monastery,Escort,shambali-monastery,Zarya,TANK,43.43,8.58
+Shambali Monastery,Escort,shambali-monastery,Ana,SUP,47.05,28.07
+Shambali Monastery,Escort,shambali-monastery,Baptiste,SUP,46.77,3.59
+Shambali Monastery,Escort,shambali-monastery,Brigitte,SUP,52.63,15.22
+Shambali Monastery,Escort,shambali-monastery,Doctrine,SUP,51.07,16.27
+Shambali Monastery,Escort,shambali-monastery,Illari,SUP,49.03,3.92
+Shambali Monastery,Escort,shambali-monastery,Jetpack Cat,SUP,42.30,4.20
+Shambali Monastery,Escort,shambali-monastery,Juno,SUP,52.77,19.68
+Shambali Monastery,Escort,shambali-monastery,Kiriko,SUP,49.14,41.46
+Shambali Monastery,Escort,shambali-monastery,Lifeweaver,SUP,49.15,6.33
+Shambali Monastery,Escort,shambali-monastery,Lúcio,SUP,47.18,5.76
+Shambali Monastery,Escort,shambali-monastery,Mercy,SUP,51.95,11.74
+Shambali Monastery,Escort,shambali-monastery,Mizuki,SUP,51.37,6.47
+Shambali Monastery,Escort,shambali-monastery,Moira,SUP,48.80,13.57
+Shambali Monastery,Escort,shambali-monastery,Sombra,SUP,50.29,7.54
+Shambali Monastery,Escort,shambali-monastery,Wuyang,SUP,56.87,4.23
+Shambali Monastery,Escort,shambali-monastery,Zenyatta,SUP,54.07,11.94
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Anran,DPS,50.55,2.08
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Ashe,DPS,52.27,9.80
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Bastion,DPS,45.43,3.25
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Cassidy,DPS,45.85,15.50
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Echo,DPS,46.86,7.01
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Emre,DPS,45.42,3.24
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Freja,DPS,48.80,7.93
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Genji,DPS,52.14,17.77
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Hanzo,DPS,50.69,3.31
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Hudson,DPS,51.30,31.55
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Junkrat,DPS,50.39,4.05
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mei,DPS,52.30,3.49
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Pharah,DPS,51.92,4.50
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Reaper,DPS,52.10,10.38
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Shion,DPS,51.30,16.64
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sierra,DPS,47.94,3.22
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sojourn,DPS,45.17,13.58
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Soldier: 76,DPS,51.35,11.30
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Symmetra,DPS,58.08,2.23
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Torbjörn,DPS,48.77,4.44
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Tracer,DPS,47.73,13.86
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Vendetta,DPS,50.26,3.04
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Venture,DPS,47.65,1.50
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Widowmaker,DPS,55.51,6.36
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,D.Mon,TANK,52.12,2.77
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,D.Va,TANK,48.15,6.46
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Domina,TANK,46.43,2.66
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Doomfist,TANK,54.34,11.04
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Hazard,TANK,45.39,8.75
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Junker Queen,TANK,55.11,7.78
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mauga,TANK,48.71,5.54
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Orisa,TANK,50.66,7.71
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Ramattra,TANK,49.47,2.33
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Reinhardt,TANK,53.70,6.16
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Roadhog,TANK,49.01,4.13
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sigma,TANK,47.46,5.06
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Winston,TANK,54.94,18.62
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Wrecking Ball,TANK,47.38,4.66
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Zarya,TANK,46.56,6.33
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Ana,SUP,47.76,26.01
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Baptiste,SUP,48.88,3.45
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Brigitte,SUP,49.46,16.56
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Doctrine,SUP,48.62,16.41
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Illari,SUP,46.36,4.08
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Jetpack Cat,SUP,43.77,5.18
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Juno,SUP,53.73,19.70
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Kiriko,SUP,49.41,42.73
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Lifeweaver,SUP,49.35,6.79
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Lúcio,SUP,47.18,6.17
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mercy,SUP,52.35,11.91
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Mizuki,SUP,52.61,6.84
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Moira,SUP,49.12,13.05
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Sombra,SUP,54.75,7.92
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Wuyang,SUP,48.35,3.35
+Watchpoint: Gibraltar,Escort,watchpoint-gibraltar,Zenyatta,SUP,53.84,9.84
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Anran,DPS,45.75,2.28
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Ashe,DPS,54.91,8.44
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Bastion,DPS,42.00,3.79
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Cassidy,DPS,48.63,17.09
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Echo,DPS,43.84,6.17
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Emre,DPS,48.23,3.45
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Freja,DPS,46.19,6.97
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Genji,DPS,52.85,17.45
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Hanzo,DPS,53.13,4.20
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Hudson,DPS,54.67,28.76
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Junkrat,DPS,53.76,5.19
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mei,DPS,44.02,3.86
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Pharah,DPS,50.17,4.35
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Reaper,DPS,48.82,8.58
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Shion,DPS,56.38,18.89
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sierra,DPS,51.09,3.24
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sojourn,DPS,46.92,17.70
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Soldier: 76,DPS,46.21,9.66
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Symmetra,DPS,40.93,2.25
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Torbjörn,DPS,52.96,5.06
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Tracer,DPS,51.52,13.44
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Vendetta,DPS,56.18,3.02
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Venture,DPS,51.46,1.60
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Widowmaker,DPS,48.05,4.57
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,D.Mon,TANK,48.40,3.34
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,D.Va,TANK,42.39,3.56
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Domina,TANK,49.60,3.61
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Doomfist,TANK,53.47,12.31
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Hazard,TANK,53.72,5.21
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Junker Queen,TANK,57.17,11.25
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mauga,TANK,45.90,6.19
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Orisa,TANK,45.70,9.86
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Ramattra,TANK,47.55,2.95
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Reinhardt,TANK,57.04,9.97
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Roadhog,TANK,49.88,4.27
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sigma,TANK,49.70,6.62
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Winston,TANK,45.36,8.14
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Wrecking Ball,TANK,55.32,3.75
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Zarya,TANK,48.62,8.98
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Ana,SUP,45.11,28.88
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Baptiste,SUP,46.94,3.63
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Brigitte,SUP,56.70,14.64
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Doctrine,SUP,44.61,16.90
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Illari,SUP,48.74,3.58
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Jetpack Cat,SUP,47.25,3.76
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Juno,SUP,54.34,19.45
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Kiriko,SUP,47.66,42.29
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Lifeweaver,SUP,54.36,6.47
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Lúcio,SUP,54.94,5.50
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mercy,SUP,53.68,12.21
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Mizuki,SUP,52.02,6.40
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Moira,SUP,48.54,13.71
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Sombra,SUP,46.45,6.60
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Wuyang,SUP,48.71,3.94
+Watchpoint: Grímsvötn,Escort,watchpoint-grimsvotn,Zenyatta,SUP,54.20,12.04
+Blizzard World,Hybrid,blizzard-world,Anran,DPS,51.05,2.05
+Blizzard World,Hybrid,blizzard-world,Ashe,DPS,49.46,7.99
+Blizzard World,Hybrid,blizzard-world,Bastion,DPS,42.97,3.26
+Blizzard World,Hybrid,blizzard-world,Cassidy,DPS,45.16,16.51
+Blizzard World,Hybrid,blizzard-world,Echo,DPS,47.45,6.60
+Blizzard World,Hybrid,blizzard-world,Emre,DPS,47.63,3.40
+Blizzard World,Hybrid,blizzard-world,Freja,DPS,51.75,6.87
+Blizzard World,Hybrid,blizzard-world,Genji,DPS,50.69,17.67
+Blizzard World,Hybrid,blizzard-world,Hanzo,DPS,49.17,3.76
+Blizzard World,Hybrid,blizzard-world,Hudson,DPS,50.51,28.56
+Blizzard World,Hybrid,blizzard-world,Junkrat,DPS,48.06,4.48
+Blizzard World,Hybrid,blizzard-world,Mei,DPS,47.80,3.64
+Blizzard World,Hybrid,blizzard-world,Pharah,DPS,52.42,4.42
+Blizzard World,Hybrid,blizzard-world,Reaper,DPS,47.92,8.81
+Blizzard World,Hybrid,blizzard-world,Shion,DPS,52.69,19.04
+Blizzard World,Hybrid,blizzard-world,Sierra,DPS,44.49,2.97
+Blizzard World,Hybrid,blizzard-world,Sojourn,DPS,45.15,16.53
+Blizzard World,Hybrid,blizzard-world,Soldier: 76,DPS,46.79,9.72
+Blizzard World,Hybrid,blizzard-world,Symmetra,DPS,50.81,2.64
+Blizzard World,Hybrid,blizzard-world,Torbjörn,DPS,50.50,4.91
+Blizzard World,Hybrid,blizzard-world,Tracer,DPS,51.20,17.01
+Blizzard World,Hybrid,blizzard-world,Vendetta,DPS,50.07,2.98
+Blizzard World,Hybrid,blizzard-world,Venture,DPS,51.75,1.50
+Blizzard World,Hybrid,blizzard-world,Widowmaker,DPS,48.67,4.68
+Blizzard World,Hybrid,blizzard-world,D.Mon,TANK,47.33,2.95
+Blizzard World,Hybrid,blizzard-world,D.Va,TANK,45.34,4.14
+Blizzard World,Hybrid,blizzard-world,Domina,TANK,53.21,3.32
+Blizzard World,Hybrid,blizzard-world,Doomfist,TANK,47.51,12.84
+Blizzard World,Hybrid,blizzard-world,Hazard,TANK,43.06,6.38
+Blizzard World,Hybrid,blizzard-world,Junker Queen,TANK,55.03,9.41
+Blizzard World,Hybrid,blizzard-world,Mauga,TANK,44.09,5.55
+Blizzard World,Hybrid,blizzard-world,Orisa,TANK,47.39,9.07
+Blizzard World,Hybrid,blizzard-world,Ramattra,TANK,48.29,2.81
+Blizzard World,Hybrid,blizzard-world,Reinhardt,TANK,50.71,8.70
+Blizzard World,Hybrid,blizzard-world,Roadhog,TANK,48.20,4.12
+Blizzard World,Hybrid,blizzard-world,Sigma,TANK,45.34,6.06
+Blizzard World,Hybrid,blizzard-world,Winston,TANK,54.09,12.45
+Blizzard World,Hybrid,blizzard-world,Wrecking Ball,TANK,47.42,4.85
+Blizzard World,Hybrid,blizzard-world,Zarya,TANK,46.86,7.35
+Blizzard World,Hybrid,blizzard-world,Ana,SUP,43.99,26.36
+Blizzard World,Hybrid,blizzard-world,Baptiste,SUP,47.86,3.43
+Blizzard World,Hybrid,blizzard-world,Brigitte,SUP,49.59,15.20
+Blizzard World,Hybrid,blizzard-world,Doctrine,SUP,48.85,15.75
+Blizzard World,Hybrid,blizzard-world,Illari,SUP,44.35,4.63
+Blizzard World,Hybrid,blizzard-world,Jetpack Cat,SUP,49.12,5.06
+Blizzard World,Hybrid,blizzard-world,Juno,SUP,53.16,19.91
+Blizzard World,Hybrid,blizzard-world,Kiriko,SUP,46.78,43.84
+Blizzard World,Hybrid,blizzard-world,Lifeweaver,SUP,48.72,6.30
+Blizzard World,Hybrid,blizzard-world,Lúcio,SUP,50.49,6.09
+Blizzard World,Hybrid,blizzard-world,Mercy,SUP,50.22,11.75
+Blizzard World,Hybrid,blizzard-world,Mizuki,SUP,49.37,6.52
+Blizzard World,Hybrid,blizzard-world,Moira,SUP,49.52,13.21
+Blizzard World,Hybrid,blizzard-world,Sombra,SUP,50.10,7.59
+Blizzard World,Hybrid,blizzard-world,Wuyang,SUP,52.42,3.90
+Blizzard World,Hybrid,blizzard-world,Zenyatta,SUP,48.09,10.45
+Eichenwalde,Hybrid,eichenwalde,Anran,DPS,46.68,2.01
+Eichenwalde,Hybrid,eichenwalde,Ashe,DPS,49.36,7.11
+Eichenwalde,Hybrid,eichenwalde,Bastion,DPS,46.47,3.40
+Eichenwalde,Hybrid,eichenwalde,Cassidy,DPS,42.08,16.15
+Eichenwalde,Hybrid,eichenwalde,Echo,DPS,54.95,8.73
+Eichenwalde,Hybrid,eichenwalde,Emre,DPS,40.48,2.92
+Eichenwalde,Hybrid,eichenwalde,Freja,DPS,42.94,6.97
+Eichenwalde,Hybrid,eichenwalde,Genji,DPS,49.72,18.18
+Eichenwalde,Hybrid,eichenwalde,Hanzo,DPS,48.91,3.88
+Eichenwalde,Hybrid,eichenwalde,Hudson,DPS,49.36,30.88
+Eichenwalde,Hybrid,eichenwalde,Junkrat,DPS,55.01,5.81
+Eichenwalde,Hybrid,eichenwalde,Mei,DPS,47.95,4.06
+Eichenwalde,Hybrid,eichenwalde,Pharah,DPS,51.63,5.97
+Eichenwalde,Hybrid,eichenwalde,Reaper,DPS,46.94,8.66
+Eichenwalde,Hybrid,eichenwalde,Shion,DPS,51.11,15.96
+Eichenwalde,Hybrid,eichenwalde,Sierra,DPS,45.97,2.97
+Eichenwalde,Hybrid,eichenwalde,Sojourn,DPS,44.60,15.30
+Eichenwalde,Hybrid,eichenwalde,Soldier: 76,DPS,45.80,9.01
+Eichenwalde,Hybrid,eichenwalde,Symmetra,DPS,49.43,3.44
+Eichenwalde,Hybrid,eichenwalde,Torbjörn,DPS,50.97,5.78
+Eichenwalde,Hybrid,eichenwalde,Tracer,DPS,48.93,15.06
+Eichenwalde,Hybrid,eichenwalde,Vendetta,DPS,49.61,2.95
+Eichenwalde,Hybrid,eichenwalde,Venture,DPS,51.31,1.51
+Eichenwalde,Hybrid,eichenwalde,Widowmaker,DPS,47.33,3.29
+Eichenwalde,Hybrid,eichenwalde,D.Mon,TANK,43.03,3.14
+Eichenwalde,Hybrid,eichenwalde,D.Va,TANK,43.68,4.25
+Eichenwalde,Hybrid,eichenwalde,Domina,TANK,51.29,3.50
+Eichenwalde,Hybrid,eichenwalde,Doomfist,TANK,51.00,12.49
+Eichenwalde,Hybrid,eichenwalde,Hazard,TANK,46.36,6.70
+Eichenwalde,Hybrid,eichenwalde,Junker Queen,TANK,54.67,10.18
+Eichenwalde,Hybrid,eichenwalde,Mauga,TANK,44.80,5.57
+Eichenwalde,Hybrid,eichenwalde,Orisa,TANK,47.04,8.88
+Eichenwalde,Hybrid,eichenwalde,Ramattra,TANK,47.82,3.05
+Eichenwalde,Hybrid,eichenwalde,Reinhardt,TANK,52.43,10.14
+Eichenwalde,Hybrid,eichenwalde,Roadhog,TANK,50.06,4.26
+Eichenwalde,Hybrid,eichenwalde,Sigma,TANK,43.18,5.41
+Eichenwalde,Hybrid,eichenwalde,Winston,TANK,46.84,9.56
+Eichenwalde,Hybrid,eichenwalde,Wrecking Ball,TANK,47.27,4.69
+Eichenwalde,Hybrid,eichenwalde,Zarya,TANK,47.46,8.19
+Eichenwalde,Hybrid,eichenwalde,Ana,SUP,47.92,26.72
+Eichenwalde,Hybrid,eichenwalde,Baptiste,SUP,43.71,3.63
+Eichenwalde,Hybrid,eichenwalde,Brigitte,SUP,53.07,16.68
+Eichenwalde,Hybrid,eichenwalde,Doctrine,SUP,47.41,16.22
+Eichenwalde,Hybrid,eichenwalde,Illari,SUP,47.70,4.63
+Eichenwalde,Hybrid,eichenwalde,Jetpack Cat,SUP,51.81,6.12
+Eichenwalde,Hybrid,eichenwalde,Juno,SUP,49.11,18.03
+Eichenwalde,Hybrid,eichenwalde,Kiriko,SUP,46.86,42.83
+Eichenwalde,Hybrid,eichenwalde,Lifeweaver,SUP,45.77,5.72
+Eichenwalde,Hybrid,eichenwalde,Lúcio,SUP,49.83,6.17
+Eichenwalde,Hybrid,eichenwalde,Mercy,SUP,48.77,11.19
+Eichenwalde,Hybrid,eichenwalde,Mizuki,SUP,50.24,6.96
+Eichenwalde,Hybrid,eichenwalde,Moira,SUP,47.71,13.70
+Eichenwalde,Hybrid,eichenwalde,Sombra,SUP,48.14,6.88
+Eichenwalde,Hybrid,eichenwalde,Wuyang,SUP,51.77,3.84
+Eichenwalde,Hybrid,eichenwalde,Zenyatta,SUP,49.85,10.66
+Hollywood,Hybrid,hollywood,Anran,DPS,49.84,2.06
+Hollywood,Hybrid,hollywood,Ashe,DPS,53.13,8.64
+Hollywood,Hybrid,hollywood,Bastion,DPS,41.04,3.45
+Hollywood,Hybrid,hollywood,Cassidy,DPS,45.99,15.30
+Hollywood,Hybrid,hollywood,Echo,DPS,48.48,6.23
+Hollywood,Hybrid,hollywood,Emre,DPS,45.59,2.87
+Hollywood,Hybrid,hollywood,Freja,DPS,44.56,6.92
+Hollywood,Hybrid,hollywood,Genji,DPS,51.47,18.17
+Hollywood,Hybrid,hollywood,Hanzo,DPS,46.71,3.99
+Hollywood,Hybrid,hollywood,Hudson,DPS,47.74,31.36
+Hollywood,Hybrid,hollywood,Junkrat,DPS,50.43,4.97
+Hollywood,Hybrid,hollywood,Mei,DPS,47.78,3.67
+Hollywood,Hybrid,hollywood,Pharah,DPS,44.34,4.55
+Hollywood,Hybrid,hollywood,Reaper,DPS,47.48,9.64
+Hollywood,Hybrid,hollywood,Shion,DPS,48.13,17.22
+Hollywood,Hybrid,hollywood,Sierra,DPS,47.71,3.02
+Hollywood,Hybrid,hollywood,Sojourn,DPS,45.64,14.67
+Hollywood,Hybrid,hollywood,Soldier: 76,DPS,44.65,9.87
+Hollywood,Hybrid,hollywood,Symmetra,DPS,49.91,3.35
+Hollywood,Hybrid,hollywood,Torbjörn,DPS,48.19,5.23
+Hollywood,Hybrid,hollywood,Tracer,DPS,48.26,15.09
+Hollywood,Hybrid,hollywood,Vendetta,DPS,52.65,2.99
+Hollywood,Hybrid,hollywood,Venture,DPS,54.70,1.51
+Hollywood,Hybrid,hollywood,Widowmaker,DPS,48.10,5.25
+Hollywood,Hybrid,hollywood,D.Mon,TANK,51.03,2.95
 Hollywood,Hybrid,hollywood,D.Va,TANK,44.41,4.58
-Hollywood,Hybrid,hollywood,Domina,TANK,52.65,3.43
-Hollywood,Hybrid,hollywood,Doomfist,TANK,52.05,11.72
-Hollywood,Hybrid,hollywood,Hazard,TANK,46.96,7.57
-Hollywood,Hybrid,hollywood,Junker Queen,TANK,50.49,8.95
-Hollywood,Hybrid,hollywood,Mauga,TANK,48.34,6.36
-Hollywood,Hybrid,hollywood,Orisa,TANK,45.58,8.60
-Hollywood,Hybrid,hollywood,Ramattra,TANK,46.85,2.68
-Hollywood,Hybrid,hollywood,Reinhardt,TANK,49.85,8.77
-Hollywood,Hybrid,hollywood,Roadhog,TANK,43.99,4.14
-Hollywood,Hybrid,hollywood,Sigma,TANK,47.27,5.88
-Hollywood,Hybrid,hollywood,Winston,TANK,49.30,12.07
-Hollywood,Hybrid,hollywood,Wrecking Ball,TANK,44.53,4.52
-Hollywood,Hybrid,hollywood,Zarya,TANK,48.34,7.79
-Hollywood,Hybrid,hollywood,Ana,SUP,44.59,28.36
-Hollywood,Hybrid,hollywood,Baptiste,SUP,44.19,3.65
-Hollywood,Hybrid,hollywood,Brigitte,SUP,51.94,15.63
-Hollywood,Hybrid,hollywood,Doctrine,SUP,47.00,15.63
-Hollywood,Hybrid,hollywood,Illari,SUP,49.14,4.47
-Hollywood,Hybrid,hollywood,Jetpack Cat,SUP,48.92,3.80
-Hollywood,Hybrid,hollywood,Juno,SUP,51.13,19.86
-Hollywood,Hybrid,hollywood,Kiriko,SUP,46.36,42.96
-Hollywood,Hybrid,hollywood,Lifeweaver,SUP,47.47,6.22
-Hollywood,Hybrid,hollywood,Lúcio,SUP,49.62,6.01
-Hollywood,Hybrid,hollywood,Mercy,SUP,47.78,11.73
-Hollywood,Hybrid,hollywood,Mizuki,SUP,47.74,6.60
-Hollywood,Hybrid,hollywood,Moira,SUP,49.16,13.74
-Hollywood,Hybrid,hollywood,Sombra,SUP,48.72,6.94
-Hollywood,Hybrid,hollywood,Wuyang,SUP,44.98,3.89
-Hollywood,Hybrid,hollywood,Zenyatta,SUP,52.79,10.50
-King's Row,Hybrid,kings-row,Anran,DPS,48.52,2.02
-King's Row,Hybrid,kings-row,Ashe,DPS,48.53,8.25
-King's Row,Hybrid,kings-row,Bastion,DPS,44.08,3.82
-King's Row,Hybrid,kings-row,Cassidy,DPS,43.17,15.59
-King's Row,Hybrid,kings-row,Echo,DPS,50.98,6.23
-King's Row,Hybrid,kings-row,Emre,DPS,43.31,3.07
-King's Row,Hybrid,kings-row,Freja,DPS,46.74,6.70
-King's Row,Hybrid,kings-row,Genji,DPS,50.47,18.25
-King's Row,Hybrid,kings-row,Hanzo,DPS,51.39,4.36
-King's Row,Hybrid,kings-row,Hudson,DPS,50.86,29.74
-King's Row,Hybrid,kings-row,Junkrat,DPS,53.41,5.27
-King's Row,Hybrid,kings-row,Mei,DPS,50.28,4.48
-King's Row,Hybrid,kings-row,Pharah,DPS,53.06,4.53
-King's Row,Hybrid,kings-row,Reaper,DPS,45.97,9.40
-King's Row,Hybrid,kings-row,Shion,DPS,50.97,17.29
-King's Row,Hybrid,kings-row,Sierra,DPS,46.98,2.92
-King's Row,Hybrid,kings-row,Sojourn,DPS,45.96,15.74
-King's Row,Hybrid,kings-row,Soldier: 76,DPS,44.83,8.88
-King's Row,Hybrid,kings-row,Symmetra,DPS,51.91,3.19
-King's Row,Hybrid,kings-row,Torbjörn,DPS,48.99,5.27
-King's Row,Hybrid,kings-row,Tracer,DPS,49.81,12.94
-King's Row,Hybrid,kings-row,Vendetta,DPS,53.46,2.82
-King's Row,Hybrid,kings-row,Venture,DPS,50.84,1.55
-King's Row,Hybrid,kings-row,Widowmaker,DPS,52.76,7.69
-King's Row,Hybrid,kings-row,D.Mon,TANK,47.44,2.76
-King's Row,Hybrid,kings-row,D.Va,TANK,46.10,3.77
-King's Row,Hybrid,kings-row,Domina,TANK,53.60,3.45
-King's Row,Hybrid,kings-row,Doomfist,TANK,53.55,12.79
-King's Row,Hybrid,kings-row,Hazard,TANK,40.21,5.60
-King's Row,Hybrid,kings-row,Junker Queen,TANK,56.13,10.55
-King's Row,Hybrid,kings-row,Mauga,TANK,44.36,5.85
-King's Row,Hybrid,kings-row,Orisa,TANK,43.34,9.18
-King's Row,Hybrid,kings-row,Ramattra,TANK,44.23,2.84
-King's Row,Hybrid,kings-row,Reinhardt,TANK,54.61,10.59
-King's Row,Hybrid,kings-row,Roadhog,TANK,47.00,4.22
-King's Row,Hybrid,kings-row,Sigma,TANK,47.46,5.29
-King's Row,Hybrid,kings-row,Winston,TANK,50.17,9.79
-King's Row,Hybrid,kings-row,Wrecking Ball,TANK,46.42,3.95
-King's Row,Hybrid,kings-row,Zarya,TANK,49.95,9.36
-King's Row,Hybrid,kings-row,Ana,SUP,47.29,30.91
-King's Row,Hybrid,kings-row,Baptiste,SUP,45.30,3.87
-King's Row,Hybrid,kings-row,Brigitte,SUP,52.17,16.03
-King's Row,Hybrid,kings-row,Doctrine,SUP,46.64,15.58
-King's Row,Hybrid,kings-row,Illari,SUP,52.21,4.48
-King's Row,Hybrid,kings-row,Jetpack Cat,SUP,48.51,3.85
-King's Row,Hybrid,kings-row,Juno,SUP,51.84,20.16
-King's Row,Hybrid,kings-row,Kiriko,SUP,48.13,40.70
-King's Row,Hybrid,kings-row,Lifeweaver,SUP,47.42,5.80
-King's Row,Hybrid,kings-row,Lúcio,SUP,45.99,5.62
-King's Row,Hybrid,kings-row,Mercy,SUP,48.83,10.48
-King's Row,Hybrid,kings-row,Mizuki,SUP,50.27,6.62
-King's Row,Hybrid,kings-row,Moira,SUP,48.16,13.74
-King's Row,Hybrid,kings-row,Sombra,SUP,48.31,6.31
-King's Row,Hybrid,kings-row,Wuyang,SUP,49.94,3.75
-King's Row,Hybrid,kings-row,Zenyatta,SUP,53.43,12.10
-Midtown,Hybrid,midtown,Anran,DPS,49.65,2.01
-Midtown,Hybrid,midtown,Ashe,DPS,52.16,9.68
-Midtown,Hybrid,midtown,Bastion,DPS,42.37,3.43
-Midtown,Hybrid,midtown,Cassidy,DPS,48.21,16.10
-Midtown,Hybrid,midtown,Echo,DPS,50.98,6.23
-Midtown,Hybrid,midtown,Emre,DPS,45.59,3.18
-Midtown,Hybrid,midtown,Freja,DPS,48.76,6.27
-Midtown,Hybrid,midtown,Genji,DPS,51.20,15.45
-Midtown,Hybrid,midtown,Hanzo,DPS,47.08,4.09
-Midtown,Hybrid,midtown,Hudson,DPS,50.08,31.61
-Midtown,Hybrid,midtown,Junkrat,DPS,49.11,4.82
-Midtown,Hybrid,midtown,Mei,DPS,46.80,3.94
-Midtown,Hybrid,midtown,Pharah,DPS,49.47,4.14
-Midtown,Hybrid,midtown,Reaper,DPS,52.37,8.69
-Midtown,Hybrid,midtown,Shion,DPS,51.70,18.76
-Midtown,Hybrid,midtown,Sierra,DPS,45.78,3.20
-Midtown,Hybrid,midtown,Sojourn,DPS,47.19,17.37
-Midtown,Hybrid,midtown,Soldier: 76,DPS,47.36,10.33
-Midtown,Hybrid,midtown,Symmetra,DPS,51.29,3.14
-Midtown,Hybrid,midtown,Torbjörn,DPS,51.76,5.00
-Midtown,Hybrid,midtown,Tracer,DPS,46.16,13.66
-Midtown,Hybrid,midtown,Vendetta,DPS,49.83,2.83
-Midtown,Hybrid,midtown,Venture,DPS,44.01,1.58
-Midtown,Hybrid,midtown,Widowmaker,DPS,47.17,4.51
-Midtown,Hybrid,midtown,D.Mon,TANK,49.70,3.51
-Midtown,Hybrid,midtown,D.Va,TANK,48.73,4.10
-Midtown,Hybrid,midtown,Domina,TANK,50.33,3.79
-Midtown,Hybrid,midtown,Doomfist,TANK,50.61,11.49
-Midtown,Hybrid,midtown,Hazard,TANK,43.36,5.98
-Midtown,Hybrid,midtown,Junker Queen,TANK,54.18,10.73
-Midtown,Hybrid,midtown,Mauga,TANK,43.38,6.42
-Midtown,Hybrid,midtown,Orisa,TANK,45.72,9.67
-Midtown,Hybrid,midtown,Ramattra,TANK,48.14,3.27
-Midtown,Hybrid,midtown,Reinhardt,TANK,52.01,9.16
-Midtown,Hybrid,midtown,Roadhog,TANK,43.03,4.02
-Midtown,Hybrid,midtown,Sigma,TANK,49.29,6.83
-Midtown,Hybrid,midtown,Winston,TANK,50.63,8.97
-Midtown,Hybrid,midtown,Wrecking Ball,TANK,50.16,3.37
-Midtown,Hybrid,midtown,Zarya,TANK,48.20,8.68
-Midtown,Hybrid,midtown,Ana,SUP,46.85,30.08
-Midtown,Hybrid,midtown,Baptiste,SUP,43.79,3.54
-Midtown,Hybrid,midtown,Brigitte,SUP,52.87,14.77
-Midtown,Hybrid,midtown,Doctrine,SUP,48.56,17.37
-Midtown,Hybrid,midtown,Illari,SUP,49.77,4.75
-Midtown,Hybrid,midtown,Jetpack Cat,SUP,43.41,3.83
-Midtown,Hybrid,midtown,Juno,SUP,51.38,18.76
-Midtown,Hybrid,midtown,Kiriko,SUP,46.83,40.82
-Midtown,Hybrid,midtown,Lifeweaver,SUP,49.78,5.91
-Midtown,Hybrid,midtown,Lúcio,SUP,49.10,5.84
-Midtown,Hybrid,midtown,Mercy,SUP,46.23,11.37
-Midtown,Hybrid,midtown,Mizuki,SUP,50.50,6.72
-Midtown,Hybrid,midtown,Moira,SUP,47.75,13.60
-Midtown,Hybrid,midtown,Sombra,SUP,52.10,6.76
-Midtown,Hybrid,midtown,Wuyang,SUP,48.98,4.20
-Midtown,Hybrid,midtown,Zenyatta,SUP,54.20,11.68
-Numbani,Hybrid,numbani,Anran,DPS,45.75,1.97
-Numbani,Hybrid,numbani,Ashe,DPS,47.99,8.87
-Numbani,Hybrid,numbani,Bastion,DPS,42.19,3.33
-Numbani,Hybrid,numbani,Cassidy,DPS,44.80,15.60
-Numbani,Hybrid,numbani,Echo,DPS,50.20,7.75
-Numbani,Hybrid,numbani,Emre,DPS,41.15,3.00
-Numbani,Hybrid,numbani,Freja,DPS,50.38,7.84
-Numbani,Hybrid,numbani,Genji,DPS,50.49,17.78
-Numbani,Hybrid,numbani,Hanzo,DPS,51.70,3.51
-Numbani,Hybrid,numbani,Hudson,DPS,49.82,30.59
-Numbani,Hybrid,numbani,Junkrat,DPS,50.20,4.72
-Numbani,Hybrid,numbani,Mei,DPS,48.59,3.51
-Numbani,Hybrid,numbani,Pharah,DPS,49.46,4.84
-Numbani,Hybrid,numbani,Reaper,DPS,44.73,9.68
-Numbani,Hybrid,numbani,Shion,DPS,54.09,18.56
-Numbani,Hybrid,numbani,Sierra,DPS,49.21,3.27
-Numbani,Hybrid,numbani,Sojourn,DPS,47.02,14.02
-Numbani,Hybrid,numbani,Soldier: 76,DPS,48.44,10.90
-Numbani,Hybrid,numbani,Symmetra,DPS,48.43,2.49
-Numbani,Hybrid,numbani,Torbjörn,DPS,49.21,5.03
-Numbani,Hybrid,numbani,Tracer,DPS,48.59,14.29
-Numbani,Hybrid,numbani,Vendetta,DPS,49.09,3.14
-Numbani,Hybrid,numbani,Venture,DPS,44.33,1.57
-Numbani,Hybrid,numbani,Widowmaker,DPS,47.92,3.75
-Numbani,Hybrid,numbani,D.Mon,TANK,51.25,2.61
-Numbani,Hybrid,numbani,D.Va,TANK,46.56,5.92
-Numbani,Hybrid,numbani,Domina,TANK,54.70,2.84
-Numbani,Hybrid,numbani,Doomfist,TANK,52.13,12.15
-Numbani,Hybrid,numbani,Hazard,TANK,43.94,9.04
-Numbani,Hybrid,numbani,Junker Queen,TANK,55.58,8.41
-Numbani,Hybrid,numbani,Mauga,TANK,44.45,5.52
-Numbani,Hybrid,numbani,Orisa,TANK,47.10,8.14
-Numbani,Hybrid,numbani,Ramattra,TANK,43.24,2.47
-Numbani,Hybrid,numbani,Reinhardt,TANK,48.66,6.84
-Numbani,Hybrid,numbani,Roadhog,TANK,45.81,3.72
-Numbani,Hybrid,numbani,Sigma,TANK,47.67,5.31
-Numbani,Hybrid,numbani,Winston,TANK,49.90,15.44
-Numbani,Hybrid,numbani,Wrecking Ball,TANK,54.52,4.37
-Numbani,Hybrid,numbani,Zarya,TANK,50.14,7.22
-Numbani,Hybrid,numbani,Ana,SUP,45.08,24.11
-Numbani,Hybrid,numbani,Baptiste,SUP,50.53,3.91
-Numbani,Hybrid,numbani,Brigitte,SUP,51.33,15.35
-Numbani,Hybrid,numbani,Doctrine,SUP,48.08,16.20
-Numbani,Hybrid,numbani,Illari,SUP,47.99,4.21
-Numbani,Hybrid,numbani,Jetpack Cat,SUP,35.67,4.84
-Numbani,Hybrid,numbani,Juno,SUP,52.59,21.45
-Numbani,Hybrid,numbani,Kiriko,SUP,48.01,42.05
-Numbani,Hybrid,numbani,Lifeweaver,SUP,46.94,6.85
-Numbani,Hybrid,numbani,Lúcio,SUP,49.10,6.31
-Numbani,Hybrid,numbani,Mercy,SUP,48.77,12.30
-Numbani,Hybrid,numbani,Mizuki,SUP,45.03,6.78
-Numbani,Hybrid,numbani,Moira,SUP,47.66,14.60
-Numbani,Hybrid,numbani,Sombra,SUP,49.52,7.39
-Numbani,Hybrid,numbani,Wuyang,SUP,51.13,3.70
-Numbani,Hybrid,numbani,Zenyatta,SUP,53.95,9.94
-Paraíso,Hybrid,paraiso,Anran,DPS,49.84,1.93
-Paraíso,Hybrid,paraiso,Ashe,DPS,51.10,8.33
-Paraíso,Hybrid,paraiso,Bastion,DPS,40.82,3.12
-Paraíso,Hybrid,paraiso,Cassidy,DPS,44.62,16.44
-Paraíso,Hybrid,paraiso,Echo,DPS,51.38,6.46
-Paraíso,Hybrid,paraiso,Emre,DPS,49.09,3.01
-Paraíso,Hybrid,paraiso,Freja,DPS,48.89,7.40
-Paraíso,Hybrid,paraiso,Genji,DPS,50.43,18.40
-Paraíso,Hybrid,paraiso,Hanzo,DPS,48.73,3.62
-Paraíso,Hybrid,paraiso,Hudson,DPS,49.98,31.41
-Paraíso,Hybrid,paraiso,Junkrat,DPS,47.92,4.29
-Paraíso,Hybrid,paraiso,Mei,DPS,45.79,3.54
-Paraíso,Hybrid,paraiso,Pharah,DPS,52.26,3.83
-Paraíso,Hybrid,paraiso,Reaper,DPS,43.90,9.54
-Paraíso,Hybrid,paraiso,Shion,DPS,51.31,18.02
-Paraíso,Hybrid,paraiso,Sierra,DPS,47.54,3.16
-Paraíso,Hybrid,paraiso,Sojourn,DPS,43.35,15.21
-Paraíso,Hybrid,paraiso,Soldier: 76,DPS,51.50,10.23
-Paraíso,Hybrid,paraiso,Symmetra,DPS,48.87,2.73
-Paraíso,Hybrid,paraiso,Torbjörn,DPS,45.81,5.13
-Paraíso,Hybrid,paraiso,Tracer,DPS,49.66,14.98
-Paraíso,Hybrid,paraiso,Vendetta,DPS,49.96,3.09
-Paraíso,Hybrid,paraiso,Venture,DPS,44.05,1.48
-Paraíso,Hybrid,paraiso,Widowmaker,DPS,48.85,4.67
-Paraíso,Hybrid,paraiso,D.Mon,TANK,47.51,2.68
-Paraíso,Hybrid,paraiso,D.Va,TANK,45.64,4.88
-Paraíso,Hybrid,paraiso,Domina,TANK,51.41,3.53
-Paraíso,Hybrid,paraiso,Doomfist,TANK,51.71,11.43
-Paraíso,Hybrid,paraiso,Hazard,TANK,50.05,7.67
-Paraíso,Hybrid,paraiso,Junker Queen,TANK,50.42,9.57
-Paraíso,Hybrid,paraiso,Mauga,TANK,43.71,5.84
-Paraíso,Hybrid,paraiso,Orisa,TANK,46.95,8.55
-Paraíso,Hybrid,paraiso,Ramattra,TANK,46.55,2.69
-Paraíso,Hybrid,paraiso,Reinhardt,TANK,50.34,7.59
-Paraíso,Hybrid,paraiso,Roadhog,TANK,48.52,4.61
-Paraíso,Hybrid,paraiso,Sigma,TANK,46.84,5.37
-Paraíso,Hybrid,paraiso,Winston,TANK,50.87,14.38
-Paraíso,Hybrid,paraiso,Wrecking Ball,TANK,43.11,4.19
-Paraíso,Hybrid,paraiso,Zarya,TANK,48.89,7.01
-Paraíso,Hybrid,paraiso,Ana,SUP,43.69,27.76
-Paraíso,Hybrid,paraiso,Baptiste,SUP,50.79,3.46
-Paraíso,Hybrid,paraiso,Brigitte,SUP,50.18,15.26
-Paraíso,Hybrid,paraiso,Doctrine,SUP,48.31,15.86
-Paraíso,Hybrid,paraiso,Illari,SUP,47.53,4.37
-Paraíso,Hybrid,paraiso,Jetpack Cat,SUP,48.54,4.38
-Paraíso,Hybrid,paraiso,Juno,SUP,47.78,17.97
-Paraíso,Hybrid,paraiso,Kiriko,SUP,49.14,42.01
-Paraíso,Hybrid,paraiso,Lifeweaver,SUP,50.00,6.78
-Paraíso,Hybrid,paraiso,Lúcio,SUP,52.56,6.12
-Paraíso,Hybrid,paraiso,Mercy,SUP,50.53,12.97
-Paraíso,Hybrid,paraiso,Mizuki,SUP,46.22,6.95
-Paraíso,Hybrid,paraiso,Moira,SUP,48.17,14.19
-Paraíso,Hybrid,paraiso,Sombra,SUP,50.20,7.54
-Paraíso,Hybrid,paraiso,Wuyang,SUP,50.51,4.15
-Paraíso,Hybrid,paraiso,Zenyatta,SUP,48.42,10.25
-Colosseo,Push,colosseo,Anran,DPS,49.65,1.97
-Colosseo,Push,colosseo,Ashe,DPS,51.40,6.66
-Colosseo,Push,colosseo,Bastion,DPS,39.54,2.04
-Colosseo,Push,colosseo,Cassidy,DPS,45.00,16.18
-Colosseo,Push,colosseo,Echo,DPS,48.38,5.92
-Colosseo,Push,colosseo,Emre,DPS,52.62,2.48
-Colosseo,Push,colosseo,Freja,DPS,48.02,5.29
-Colosseo,Push,colosseo,Genji,DPS,53.69,19.22
-Colosseo,Push,colosseo,Hanzo,DPS,50.44,2.85
-Colosseo,Push,colosseo,Hudson,DPS,53.94,35.13
-Colosseo,Push,colosseo,Junkrat,DPS,48.53,2.99
-Colosseo,Push,colosseo,Mei,DPS,47.59,2.27
-Colosseo,Push,colosseo,Pharah,DPS,53.37,3.51
-Colosseo,Push,colosseo,Reaper,DPS,47.92,7.38
-Colosseo,Push,colosseo,Shion,DPS,53.64,22.50
-Colosseo,Push,colosseo,Sierra,DPS,45.69,2.50
-Colosseo,Push,colosseo,Sojourn,DPS,46.93,13.69
-Colosseo,Push,colosseo,Soldier: 76,DPS,48.96,9.57
-Colosseo,Push,colosseo,Symmetra,DPS,56.58,1.01
-Colosseo,Push,colosseo,Torbjörn,DPS,52.17,2.73
-Colosseo,Push,colosseo,Tracer,DPS,54.86,24.82
-Colosseo,Push,colosseo,Vendetta,DPS,51.13,3.39
-Colosseo,Push,colosseo,Venture,DPS,55.90,1.48
-Colosseo,Push,colosseo,Widowmaker,DPS,47.39,4.42
-Colosseo,Push,colosseo,D.Mon,TANK,56.69,3.51
-Colosseo,Push,colosseo,D.Va,TANK,45.34,3.72
-Colosseo,Push,colosseo,Domina,TANK,48.07,2.09
-Colosseo,Push,colosseo,Doomfist,TANK,54.38,15.29
-Colosseo,Push,colosseo,Hazard,TANK,41.13,9.27
-Colosseo,Push,colosseo,Junker Queen,TANK,58.91,13.20
-Colosseo,Push,colosseo,Mauga,TANK,46.25,5.70
-Colosseo,Push,colosseo,Orisa,TANK,45.04,6.48
-Colosseo,Push,colosseo,Ramattra,TANK,44.72,1.79
-Colosseo,Push,colosseo,Reinhardt,TANK,55.23,7.68
-Colosseo,Push,colosseo,Roadhog,TANK,45.56,3.56
-Colosseo,Push,colosseo,Sigma,TANK,43.12,3.20
-Colosseo,Push,colosseo,Winston,TANK,55.66,12.12
-Colosseo,Push,colosseo,Wrecking Ball,TANK,54.28,5.72
-Colosseo,Push,colosseo,Zarya,TANK,46.71,6.67
-Colosseo,Push,colosseo,Ana,SUP,43.96,26.25
-Colosseo,Push,colosseo,Baptiste,SUP,46.71,2.20
-Colosseo,Push,colosseo,Brigitte,SUP,58.59,19.73
-Colosseo,Push,colosseo,Doctrine,SUP,45.25,15.14
-Colosseo,Push,colosseo,Illari,SUP,52.33,2.56
-Colosseo,Push,colosseo,Jetpack Cat,SUP,49.23,4.81
-Colosseo,Push,colosseo,Juno,SUP,51.12,20.48
-Colosseo,Push,colosseo,Kiriko,SUP,49.39,42.02
-Colosseo,Push,colosseo,Lifeweaver,SUP,49.54,5.59
-Colosseo,Push,colosseo,Lúcio,SUP,55.68,8.89
-Colosseo,Push,colosseo,Mercy,SUP,49.75,10.63
-Colosseo,Push,colosseo,Mizuki,SUP,48.99,6.15
-Colosseo,Push,colosseo,Moira,SUP,51.84,12.79
-Colosseo,Push,colosseo,Sombra,SUP,53.78,9.08
-Colosseo,Push,colosseo,Wuyang,SUP,51.71,4.33
-Colosseo,Push,colosseo,Zenyatta,SUP,53.31,9.36
-Esperança,Push,esperanca,Anran,DPS,52.45,1.94
-Esperança,Push,esperanca,Ashe,DPS,54.82,5.35
-Esperança,Push,esperanca,Bastion,DPS,41.95,1.75
-Esperança,Push,esperanca,Cassidy,DPS,46.52,17.65
-Esperança,Push,esperanca,Echo,DPS,54.79,6.36
-Esperança,Push,esperanca,Emre,DPS,53.68,2.44
-Esperança,Push,esperanca,Freja,DPS,50.27,5.76
-Esperança,Push,esperanca,Genji,DPS,51.88,18.69
-Esperança,Push,esperanca,Hanzo,DPS,45.70,2.37
-Esperança,Push,esperanca,Hudson,DPS,48.82,34.39
-Esperança,Push,esperanca,Junkrat,DPS,49.96,2.86
-Esperança,Push,esperanca,Mei,DPS,51.91,2.13
-Esperança,Push,esperanca,Pharah,DPS,47.37,3.35
-Esperança,Push,esperanca,Reaper,DPS,51.55,8.11
-Esperança,Push,esperanca,Shion,DPS,53.25,23.85
-Esperança,Push,esperanca,Sierra,DPS,47.10,2.47
-Esperança,Push,esperanca,Sojourn,DPS,43.87,13.79
-Esperança,Push,esperanca,Soldier: 76,DPS,50.84,10.12
-Esperança,Push,esperanca,Symmetra,DPS,57.43,1.16
-Esperança,Push,esperanca,Torbjörn,DPS,55.76,2.73
-Esperança,Push,esperanca,Tracer,DPS,52.65,26.02
-Esperança,Push,esperanca,Vendetta,DPS,50.15,3.03
-Esperança,Push,esperanca,Venture,DPS,60.14,1.33
-Esperança,Push,esperanca,Widowmaker,DPS,43.39,2.36
-Esperança,Push,esperanca,D.Mon,TANK,50.20,3.26
+Hollywood,Hybrid,hollywood,Domina,TANK,52.71,3.42
+Hollywood,Hybrid,hollywood,Doomfist,TANK,52.10,11.68
+Hollywood,Hybrid,hollywood,Hazard,TANK,47.07,7.56
+Hollywood,Hybrid,hollywood,Junker Queen,TANK,50.07,8.99
+Hollywood,Hybrid,hollywood,Mauga,TANK,48.61,6.38
+Hollywood,Hybrid,hollywood,Orisa,TANK,45.48,8.60
+Hollywood,Hybrid,hollywood,Ramattra,TANK,46.71,2.69
+Hollywood,Hybrid,hollywood,Reinhardt,TANK,49.43,8.77
+Hollywood,Hybrid,hollywood,Roadhog,TANK,43.64,4.13
+Hollywood,Hybrid,hollywood,Sigma,TANK,47.09,5.86
+Hollywood,Hybrid,hollywood,Winston,TANK,49.08,12.03
+Hollywood,Hybrid,hollywood,Wrecking Ball,TANK,44.26,4.54
+Hollywood,Hybrid,hollywood,Zarya,TANK,48.35,7.81
+Hollywood,Hybrid,hollywood,Ana,SUP,44.51,28.11
+Hollywood,Hybrid,hollywood,Baptiste,SUP,44.09,3.64
+Hollywood,Hybrid,hollywood,Brigitte,SUP,51.76,15.68
+Hollywood,Hybrid,hollywood,Doctrine,SUP,46.89,15.59
+Hollywood,Hybrid,hollywood,Illari,SUP,49.06,4.47
+Hollywood,Hybrid,hollywood,Jetpack Cat,SUP,49.00,3.81
+Hollywood,Hybrid,hollywood,Juno,SUP,51.06,19.96
+Hollywood,Hybrid,hollywood,Kiriko,SUP,46.21,43.03
+Hollywood,Hybrid,hollywood,Lifeweaver,SUP,47.36,6.20
+Hollywood,Hybrid,hollywood,Lúcio,SUP,49.54,6.05
+Hollywood,Hybrid,hollywood,Mercy,SUP,47.55,11.74
+Hollywood,Hybrid,hollywood,Mizuki,SUP,47.42,6.64
+Hollywood,Hybrid,hollywood,Moira,SUP,49.01,13.74
+Hollywood,Hybrid,hollywood,Sombra,SUP,48.52,6.98
+Hollywood,Hybrid,hollywood,Wuyang,SUP,44.41,3.89
+Hollywood,Hybrid,hollywood,Zenyatta,SUP,52.70,10.49
+King's Row,Hybrid,kings-row,Anran,DPS,48.32,2.03
+King's Row,Hybrid,kings-row,Ashe,DPS,48.51,8.07
+King's Row,Hybrid,kings-row,Bastion,DPS,44.14,3.82
+King's Row,Hybrid,kings-row,Cassidy,DPS,42.81,15.34
+King's Row,Hybrid,kings-row,Echo,DPS,51.01,6.24
+King's Row,Hybrid,kings-row,Emre,DPS,42.97,3.06
+King's Row,Hybrid,kings-row,Freja,DPS,46.55,6.57
+King's Row,Hybrid,kings-row,Genji,DPS,50.36,17.94
+King's Row,Hybrid,kings-row,Hanzo,DPS,51.51,4.27
+King's Row,Hybrid,kings-row,Hudson,DPS,50.91,29.99
+King's Row,Hybrid,kings-row,Junkrat,DPS,53.60,5.24
+King's Row,Hybrid,kings-row,Mei,DPS,50.25,4.46
+King's Row,Hybrid,kings-row,Pharah,DPS,53.14,4.56
+King's Row,Hybrid,kings-row,Reaper,DPS,45.71,9.38
+King's Row,Hybrid,kings-row,Shion,DPS,50.89,17.60
+King's Row,Hybrid,kings-row,Sierra,DPS,46.65,2.93
+King's Row,Hybrid,kings-row,Sojourn,DPS,45.90,15.71
+King's Row,Hybrid,kings-row,Soldier: 76,DPS,44.52,8.94
+King's Row,Hybrid,kings-row,Symmetra,DPS,52.22,3.20
+King's Row,Hybrid,kings-row,Torbjörn,DPS,48.73,5.29
+King's Row,Hybrid,kings-row,Tracer,DPS,49.73,13.27
+King's Row,Hybrid,kings-row,Vendetta,DPS,53.47,2.81
+King's Row,Hybrid,kings-row,Venture,DPS,50.70,1.54
+King's Row,Hybrid,kings-row,Widowmaker,DPS,52.96,7.73
+King's Row,Hybrid,kings-row,D.Mon,TANK,47.24,2.79
+King's Row,Hybrid,kings-row,D.Va,TANK,46.24,3.82
+King's Row,Hybrid,kings-row,Domina,TANK,53.67,3.44
+King's Row,Hybrid,kings-row,Doomfist,TANK,53.61,12.64
+King's Row,Hybrid,kings-row,Hazard,TANK,39.67,5.64
+King's Row,Hybrid,kings-row,Junker Queen,TANK,56.25,10.51
+King's Row,Hybrid,kings-row,Mauga,TANK,44.22,5.88
+King's Row,Hybrid,kings-row,Orisa,TANK,43.15,9.12
+King's Row,Hybrid,kings-row,Ramattra,TANK,43.87,2.84
+King's Row,Hybrid,kings-row,Reinhardt,TANK,54.53,10.64
+King's Row,Hybrid,kings-row,Roadhog,TANK,46.96,4.22
+King's Row,Hybrid,kings-row,Sigma,TANK,47.28,5.29
+King's Row,Hybrid,kings-row,Winston,TANK,50.10,9.93
+King's Row,Hybrid,kings-row,Wrecking Ball,TANK,46.25,3.94
+King's Row,Hybrid,kings-row,Zarya,TANK,50.20,9.31
+King's Row,Hybrid,kings-row,Ana,SUP,47.40,30.32
+King's Row,Hybrid,kings-row,Baptiste,SUP,45.24,3.87
+King's Row,Hybrid,kings-row,Brigitte,SUP,52.07,16.17
+King's Row,Hybrid,kings-row,Doctrine,SUP,46.51,15.59
+King's Row,Hybrid,kings-row,Illari,SUP,52.43,4.51
+King's Row,Hybrid,kings-row,Jetpack Cat,SUP,48.52,3.89
+King's Row,Hybrid,kings-row,Juno,SUP,51.71,19.89
+King's Row,Hybrid,kings-row,Kiriko,SUP,48.15,41.28
+King's Row,Hybrid,kings-row,Lifeweaver,SUP,47.29,5.78
+King's Row,Hybrid,kings-row,Lúcio,SUP,45.55,5.70
+King's Row,Hybrid,kings-row,Mercy,SUP,48.72,10.63
+King's Row,Hybrid,kings-row,Mizuki,SUP,50.25,6.71
+King's Row,Hybrid,kings-row,Moira,SUP,47.93,13.65
+King's Row,Hybrid,kings-row,Sombra,SUP,48.06,6.38
+King's Row,Hybrid,kings-row,Wuyang,SUP,49.85,3.76
+King's Row,Hybrid,kings-row,Zenyatta,SUP,53.40,11.86
+Midtown,Hybrid,midtown,Anran,DPS,49.56,2.01
+Midtown,Hybrid,midtown,Ashe,DPS,52.39,9.09
+Midtown,Hybrid,midtown,Bastion,DPS,42.29,3.38
+Midtown,Hybrid,midtown,Cassidy,DPS,48.28,16.38
+Midtown,Hybrid,midtown,Echo,DPS,51.14,6.08
+Midtown,Hybrid,midtown,Emre,DPS,45.34,3.17
+Midtown,Hybrid,midtown,Freja,DPS,48.88,6.39
+Midtown,Hybrid,midtown,Genji,DPS,51.17,16.06
+Midtown,Hybrid,midtown,Hanzo,DPS,46.65,3.99
+Midtown,Hybrid,midtown,Hudson,DPS,49.95,31.57
+Midtown,Hybrid,midtown,Junkrat,DPS,48.98,4.77
+Midtown,Hybrid,midtown,Mei,DPS,46.52,3.88
+Midtown,Hybrid,midtown,Pharah,DPS,49.17,4.18
+Midtown,Hybrid,midtown,Reaper,DPS,52.57,8.81
+Midtown,Hybrid,midtown,Shion,DPS,51.51,18.88
+Midtown,Hybrid,midtown,Sierra,DPS,45.36,3.21
+Midtown,Hybrid,midtown,Sojourn,DPS,47.53,17.02
+Midtown,Hybrid,midtown,Soldier: 76,DPS,47.11,10.23
+Midtown,Hybrid,midtown,Symmetra,DPS,51.50,3.16
+Midtown,Hybrid,midtown,Torbjörn,DPS,51.68,5.00
+Midtown,Hybrid,midtown,Tracer,DPS,45.81,13.94
+Midtown,Hybrid,midtown,Vendetta,DPS,49.58,2.84
+Midtown,Hybrid,midtown,Venture,DPS,43.30,1.58
+Midtown,Hybrid,midtown,Widowmaker,DPS,46.99,4.38
+Midtown,Hybrid,midtown,D.Mon,TANK,49.85,3.48
+Midtown,Hybrid,midtown,D.Va,TANK,48.97,4.07
+Midtown,Hybrid,midtown,Domina,TANK,50.21,3.75
+Midtown,Hybrid,midtown,Doomfist,TANK,50.55,11.72
+Midtown,Hybrid,midtown,Hazard,TANK,43.16,6.05
+Midtown,Hybrid,midtown,Junker Queen,TANK,54.14,10.66
+Midtown,Hybrid,midtown,Mauga,TANK,43.08,6.39
+Midtown,Hybrid,midtown,Orisa,TANK,45.52,9.85
+Midtown,Hybrid,midtown,Ramattra,TANK,48.13,3.21
+Midtown,Hybrid,midtown,Reinhardt,TANK,51.87,9.16
+Midtown,Hybrid,midtown,Roadhog,TANK,42.56,4.07
+Midtown,Hybrid,midtown,Sigma,TANK,49.37,6.57
+Midtown,Hybrid,midtown,Winston,TANK,50.58,9.01
+Midtown,Hybrid,midtown,Wrecking Ball,TANK,50.32,3.39
+Midtown,Hybrid,midtown,Zarya,TANK,48.19,8.62
+Midtown,Hybrid,midtown,Ana,SUP,46.89,29.04
+Midtown,Hybrid,midtown,Baptiste,SUP,43.58,3.51
+Midtown,Hybrid,midtown,Brigitte,SUP,52.87,15.15
+Midtown,Hybrid,midtown,Doctrine,SUP,48.41,16.69
+Midtown,Hybrid,midtown,Illari,SUP,49.80,4.75
+Midtown,Hybrid,midtown,Jetpack Cat,SUP,42.94,3.84
+Midtown,Hybrid,midtown,Juno,SUP,51.29,19.12
+Midtown,Hybrid,midtown,Kiriko,SUP,46.70,41.77
+Midtown,Hybrid,midtown,Lifeweaver,SUP,49.91,5.94
+Midtown,Hybrid,midtown,Lúcio,SUP,48.94,5.93
+Midtown,Hybrid,midtown,Mercy,SUP,45.88,11.41
+Midtown,Hybrid,midtown,Mizuki,SUP,50.43,6.79
+Midtown,Hybrid,midtown,Moira,SUP,47.52,13.63
+Midtown,Hybrid,midtown,Sombra,SUP,52.14,6.81
+Midtown,Hybrid,midtown,Wuyang,SUP,48.75,4.16
+Midtown,Hybrid,midtown,Zenyatta,SUP,54.32,11.46
+Numbani,Hybrid,numbani,Anran,DPS,45.33,1.97
+Numbani,Hybrid,numbani,Ashe,DPS,47.84,8.84
+Numbani,Hybrid,numbani,Bastion,DPS,42.11,3.33
+Numbani,Hybrid,numbani,Cassidy,DPS,44.61,15.69
+Numbani,Hybrid,numbani,Echo,DPS,50.19,7.72
+Numbani,Hybrid,numbani,Emre,DPS,40.59,3.00
+Numbani,Hybrid,numbani,Freja,DPS,50.59,7.82
+Numbani,Hybrid,numbani,Genji,DPS,50.32,17.79
+Numbani,Hybrid,numbani,Hanzo,DPS,51.74,3.50
+Numbani,Hybrid,numbani,Hudson,DPS,49.79,30.48
+Numbani,Hybrid,numbani,Junkrat,DPS,50.13,4.72
+Numbani,Hybrid,numbani,Mei,DPS,48.38,3.51
+Numbani,Hybrid,numbani,Pharah,DPS,49.20,4.84
+Numbani,Hybrid,numbani,Reaper,DPS,44.37,9.69
+Numbani,Hybrid,numbani,Shion,DPS,54.23,18.60
+Numbani,Hybrid,numbani,Sierra,DPS,49.03,3.27
+Numbani,Hybrid,numbani,Sojourn,DPS,47.14,14.08
+Numbani,Hybrid,numbani,Soldier: 76,DPS,48.44,10.93
+Numbani,Hybrid,numbani,Symmetra,DPS,48.41,2.49
+Numbani,Hybrid,numbani,Torbjörn,DPS,48.95,5.01
+Numbani,Hybrid,numbani,Tracer,DPS,48.40,14.27
+Numbani,Hybrid,numbani,Vendetta,DPS,48.74,3.14
+Numbani,Hybrid,numbani,Venture,DPS,43.64,1.57
+Numbani,Hybrid,numbani,Widowmaker,DPS,47.77,3.74
+Numbani,Hybrid,numbani,D.Mon,TANK,51.43,2.61
+Numbani,Hybrid,numbani,D.Va,TANK,46.79,5.88
+Numbani,Hybrid,numbani,Domina,TANK,54.98,2.84
+Numbani,Hybrid,numbani,Doomfist,TANK,52.22,12.14
+Numbani,Hybrid,numbani,Hazard,TANK,43.71,9.05
+Numbani,Hybrid,numbani,Junker Queen,TANK,55.61,8.42
+Numbani,Hybrid,numbani,Mauga,TANK,44.30,5.52
+Numbani,Hybrid,numbani,Orisa,TANK,47.18,8.19
+Numbani,Hybrid,numbani,Ramattra,TANK,42.76,2.48
+Numbani,Hybrid,numbani,Reinhardt,TANK,48.11,6.87
+Numbani,Hybrid,numbani,Roadhog,TANK,45.65,3.73
+Numbani,Hybrid,numbani,Sigma,TANK,47.46,5.32
+Numbani,Hybrid,numbani,Winston,TANK,49.72,15.33
+Numbani,Hybrid,numbani,Wrecking Ball,TANK,55.19,4.38
+Numbani,Hybrid,numbani,Zarya,TANK,50.30,7.25
+Numbani,Hybrid,numbani,Ana,SUP,44.95,24.04
+Numbani,Hybrid,numbani,Baptiste,SUP,50.98,3.91
+Numbani,Hybrid,numbani,Brigitte,SUP,51.14,15.36
+Numbani,Hybrid,numbani,Doctrine,SUP,48.16,16.19
+Numbani,Hybrid,numbani,Illari,SUP,47.78,4.21
+Numbani,Hybrid,numbani,Jetpack Cat,SUP,34.46,4.84
+Numbani,Hybrid,numbani,Juno,SUP,52.63,21.55
+Numbani,Hybrid,numbani,Kiriko,SUP,47.90,42.00
+Numbani,Hybrid,numbani,Lifeweaver,SUP,46.81,6.85
+Numbani,Hybrid,numbani,Lúcio,SUP,48.97,6.32
+Numbani,Hybrid,numbani,Mercy,SUP,48.57,12.30
+Numbani,Hybrid,numbani,Mizuki,SUP,44.51,6.80
+Numbani,Hybrid,numbani,Moira,SUP,47.45,14.53
+Numbani,Hybrid,numbani,Sombra,SUP,49.39,7.40
+Numbani,Hybrid,numbani,Wuyang,SUP,51.14,3.70
+Numbani,Hybrid,numbani,Zenyatta,SUP,53.99,9.98
+Paraíso,Hybrid,paraiso,Anran,DPS,49.82,1.92
+Paraíso,Hybrid,paraiso,Ashe,DPS,51.11,8.28
+Paraíso,Hybrid,paraiso,Bastion,DPS,40.64,3.07
+Paraíso,Hybrid,paraiso,Cassidy,DPS,44.40,16.20
+Paraíso,Hybrid,paraiso,Echo,DPS,51.56,6.39
+Paraíso,Hybrid,paraiso,Emre,DPS,49.23,3.02
+Paraíso,Hybrid,paraiso,Freja,DPS,48.91,7.33
+Paraíso,Hybrid,paraiso,Genji,DPS,50.35,18.11
+Paraíso,Hybrid,paraiso,Hanzo,DPS,48.57,3.59
+Paraíso,Hybrid,paraiso,Hudson,DPS,50.02,31.82
+Paraíso,Hybrid,paraiso,Junkrat,DPS,47.74,4.26
+Paraíso,Hybrid,paraiso,Mei,DPS,45.29,3.51
+Paraíso,Hybrid,paraiso,Pharah,DPS,52.22,3.83
+Paraíso,Hybrid,paraiso,Reaper,DPS,43.44,9.52
+Paraíso,Hybrid,paraiso,Shion,DPS,51.13,18.60
+Paraíso,Hybrid,paraiso,Sierra,DPS,47.15,3.15
+Paraíso,Hybrid,paraiso,Sojourn,DPS,43.09,15.21
+Paraíso,Hybrid,paraiso,Soldier: 76,DPS,51.79,10.16
+Paraíso,Hybrid,paraiso,Symmetra,DPS,48.92,2.74
+Paraíso,Hybrid,paraiso,Torbjörn,DPS,45.14,5.10
+Paraíso,Hybrid,paraiso,Tracer,DPS,49.63,15.02
+Paraíso,Hybrid,paraiso,Vendetta,DPS,49.72,3.09
+Paraíso,Hybrid,paraiso,Venture,DPS,43.37,1.48
+Paraíso,Hybrid,paraiso,Widowmaker,DPS,48.75,4.60
+Paraíso,Hybrid,paraiso,D.Mon,TANK,47.31,2.70
+Paraíso,Hybrid,paraiso,D.Va,TANK,45.75,4.79
+Paraíso,Hybrid,paraiso,Domina,TANK,51.37,3.53
+Paraíso,Hybrid,paraiso,Doomfist,TANK,51.80,11.54
+Paraíso,Hybrid,paraiso,Hazard,TANK,50.46,7.70
+Paraíso,Hybrid,paraiso,Junker Queen,TANK,49.97,9.66
+Paraíso,Hybrid,paraiso,Mauga,TANK,43.52,5.87
+Paraíso,Hybrid,paraiso,Orisa,TANK,47.04,8.74
+Paraíso,Hybrid,paraiso,Ramattra,TANK,46.39,2.70
+Paraíso,Hybrid,paraiso,Reinhardt,TANK,50.07,7.67
+Paraíso,Hybrid,paraiso,Roadhog,TANK,48.48,4.58
+Paraíso,Hybrid,paraiso,Sigma,TANK,46.55,5.39
+Paraíso,Hybrid,paraiso,Winston,TANK,50.55,13.97
+Paraíso,Hybrid,paraiso,Wrecking Ball,TANK,42.75,4.19
+Paraíso,Hybrid,paraiso,Zarya,TANK,48.97,6.98
+Paraíso,Hybrid,paraiso,Ana,SUP,43.57,27.18
+Paraíso,Hybrid,paraiso,Baptiste,SUP,51.24,3.46
+Paraíso,Hybrid,paraiso,Brigitte,SUP,49.81,15.43
+Paraíso,Hybrid,paraiso,Doctrine,SUP,48.36,15.82
+Paraíso,Hybrid,paraiso,Illari,SUP,47.30,4.29
+Paraíso,Hybrid,paraiso,Jetpack Cat,SUP,48.61,4.36
+Paraíso,Hybrid,paraiso,Juno,SUP,47.42,18.42
+Paraíso,Hybrid,paraiso,Kiriko,SUP,48.97,42.43
+Paraíso,Hybrid,paraiso,Lifeweaver,SUP,50.21,6.65
+Paraíso,Hybrid,paraiso,Lúcio,SUP,52.68,6.24
+Paraíso,Hybrid,paraiso,Mercy,SUP,50.38,12.72
+Paraíso,Hybrid,paraiso,Mizuki,SUP,45.72,6.94
+Paraíso,Hybrid,paraiso,Moira,SUP,48.04,14.12
+Paraíso,Hybrid,paraiso,Sombra,SUP,50.19,7.56
+Paraíso,Hybrid,paraiso,Wuyang,SUP,50.40,4.16
+Paraíso,Hybrid,paraiso,Zenyatta,SUP,48.03,10.23
+Colosseo,Push,colosseo,Anran,DPS,49.60,1.97
+Colosseo,Push,colosseo,Ashe,DPS,51.55,6.65
+Colosseo,Push,colosseo,Bastion,DPS,39.20,2.02
+Colosseo,Push,colosseo,Cassidy,DPS,44.87,16.37
+Colosseo,Push,colosseo,Echo,DPS,48.26,5.90
+Colosseo,Push,colosseo,Emre,DPS,53.12,2.47
+Colosseo,Push,colosseo,Freja,DPS,48.07,5.31
+Colosseo,Push,colosseo,Genji,DPS,53.82,19.38
+Colosseo,Push,colosseo,Hanzo,DPS,50.41,2.83
+Colosseo,Push,colosseo,Hudson,DPS,54.21,34.92
+Colosseo,Push,colosseo,Junkrat,DPS,48.32,2.97
+Colosseo,Push,colosseo,Mei,DPS,47.24,2.26
+Colosseo,Push,colosseo,Pharah,DPS,53.46,3.49
+Colosseo,Push,colosseo,Reaper,DPS,47.83,7.36
+Colosseo,Push,colosseo,Shion,DPS,53.77,22.52
+Colosseo,Push,colosseo,Sierra,DPS,45.19,2.47
+Colosseo,Push,colosseo,Sojourn,DPS,47.02,13.53
+Colosseo,Push,colosseo,Soldier: 76,DPS,48.99,9.50
+Colosseo,Push,colosseo,Symmetra,DPS,57.37,1.00
+Colosseo,Push,colosseo,Torbjörn,DPS,52.14,2.72
+Colosseo,Push,colosseo,Tracer,DPS,55.31,25.13
+Colosseo,Push,colosseo,Vendetta,DPS,50.94,3.37
+Colosseo,Push,colosseo,Venture,DPS,56.32,1.48
+Colosseo,Push,colosseo,Widowmaker,DPS,47.14,4.38
+Colosseo,Push,colosseo,D.Mon,TANK,57.35,3.51
+Colosseo,Push,colosseo,D.Va,TANK,45.43,3.70
+Colosseo,Push,colosseo,Domina,TANK,47.70,2.07
+Colosseo,Push,colosseo,Doomfist,TANK,54.64,15.28
+Colosseo,Push,colosseo,Hazard,TANK,40.72,9.28
+Colosseo,Push,colosseo,Junker Queen,TANK,59.23,13.20
+Colosseo,Push,colosseo,Mauga,TANK,46.29,5.73
+Colosseo,Push,colosseo,Orisa,TANK,44.93,6.48
+Colosseo,Push,colosseo,Ramattra,TANK,44.37,1.79
+Colosseo,Push,colosseo,Reinhardt,TANK,55.28,7.64
+Colosseo,Push,colosseo,Roadhog,TANK,45.38,3.56
+Colosseo,Push,colosseo,Sigma,TANK,42.60,3.19
+Colosseo,Push,colosseo,Winston,TANK,56.07,12.16
+Colosseo,Push,colosseo,Wrecking Ball,TANK,54.83,5.71
+Colosseo,Push,colosseo,Zarya,TANK,46.59,6.69
+Colosseo,Push,colosseo,Ana,SUP,43.80,26.04
+Colosseo,Push,colosseo,Baptiste,SUP,46.82,2.20
+Colosseo,Push,colosseo,Brigitte,SUP,59.02,20.08
+Colosseo,Push,colosseo,Doctrine,SUP,45.02,15.12
+Colosseo,Push,colosseo,Illari,SUP,52.50,2.53
+Colosseo,Push,colosseo,Jetpack Cat,SUP,49.31,4.77
+Colosseo,Push,colosseo,Juno,SUP,51.11,20.53
+Colosseo,Push,colosseo,Kiriko,SUP,49.39,42.14
+Colosseo,Push,colosseo,Lifeweaver,SUP,49.62,5.57
+Colosseo,Push,colosseo,Lúcio,SUP,56.10,8.94
+Colosseo,Push,colosseo,Mercy,SUP,49.70,10.71
+Colosseo,Push,colosseo,Mizuki,SUP,48.81,6.13
+Colosseo,Push,colosseo,Moira,SUP,51.96,12.64
+Colosseo,Push,colosseo,Sombra,SUP,54.07,9.00
+Colosseo,Push,colosseo,Wuyang,SUP,51.73,4.32
+Colosseo,Push,colosseo,Zenyatta,SUP,53.32,9.26
+Esperança,Push,esperanca,Anran,DPS,52.71,1.94
+Esperança,Push,esperanca,Ashe,DPS,55.31,5.35
+Esperança,Push,esperanca,Bastion,DPS,41.85,1.75
+Esperança,Push,esperanca,Cassidy,DPS,46.45,17.73
+Esperança,Push,esperanca,Echo,DPS,55.23,6.33
+Esperança,Push,esperanca,Emre,DPS,54.36,2.43
+Esperança,Push,esperanca,Freja,DPS,50.44,5.76
+Esperança,Push,esperanca,Genji,DPS,51.90,18.82
+Esperança,Push,esperanca,Hanzo,DPS,45.27,2.36
+Esperança,Push,esperanca,Hudson,DPS,48.66,34.30
+Esperança,Push,esperanca,Junkrat,DPS,49.82,2.84
+Esperança,Push,esperanca,Mei,DPS,52.00,2.12
+Esperança,Push,esperanca,Pharah,DPS,46.95,3.34
+Esperança,Push,esperanca,Reaper,DPS,51.79,8.02
+Esperança,Push,esperanca,Shion,DPS,53.33,23.69
+Esperança,Push,esperanca,Sierra,DPS,46.69,2.46
+Esperança,Push,esperanca,Sojourn,DPS,43.67,13.79
+Esperança,Push,esperanca,Soldier: 76,DPS,51.10,10.03
+Esperança,Push,esperanca,Symmetra,DPS,58.19,1.16
+Esperança,Push,esperanca,Torbjörn,DPS,56.06,2.71
+Esperança,Push,esperanca,Tracer,DPS,52.89,26.36
+Esperança,Push,esperanca,Vendetta,DPS,49.81,3.03
+Esperança,Push,esperanca,Venture,DPS,60.88,1.33
+Esperança,Push,esperanca,Widowmaker,DPS,42.74,2.36
+Esperança,Push,esperanca,D.Mon,TANK,50.24,3.27
 Esperança,Push,esperanca,D.Va,TANK,45.09,4.20
-Esperança,Push,esperanca,Domina,TANK,48.97,2.05
-Esperança,Push,esperanca,Doomfist,TANK,51.79,14.06
-Esperança,Push,esperanca,Hazard,TANK,50.05,8.46
-Esperança,Push,esperanca,Junker Queen,TANK,56.12,13.28
-Esperança,Push,esperanca,Mauga,TANK,50.46,5.86
-Esperança,Push,esperanca,Orisa,TANK,47.00,6.49
-Esperança,Push,esperanca,Ramattra,TANK,48.99,1.76
-Esperança,Push,esperanca,Reinhardt,TANK,54.56,7.04
-Esperança,Push,esperanca,Roadhog,TANK,46.14,3.58
-Esperança,Push,esperanca,Sigma,TANK,43.85,2.97
-Esperança,Push,esperanca,Winston,TANK,55.34,14.89
-Esperança,Push,esperanca,Wrecking Ball,TANK,45.50,5.54
-Esperança,Push,esperanca,Zarya,TANK,47.79,6.55
-Esperança,Push,esperanca,Ana,SUP,44.20,20.72
-Esperança,Push,esperanca,Baptiste,SUP,52.68,2.41
-Esperança,Push,esperanca,Brigitte,SUP,50.57,20.53
-Esperança,Push,esperanca,Doctrine,SUP,48.08,16.00
-Esperança,Push,esperanca,Illari,SUP,54.27,2.40
-Esperança,Push,esperanca,Jetpack Cat,SUP,43.38,5.22
-Esperança,Push,esperanca,Juno,SUP,51.69,21.31
-Esperança,Push,esperanca,Kiriko,SUP,50.42,44.52
-Esperança,Push,esperanca,Lifeweaver,SUP,49.60,5.28
-Esperança,Push,esperanca,Lúcio,SUP,49.76,8.93
-Esperança,Push,esperanca,Mercy,SUP,52.84,11.14
-Esperança,Push,esperanca,Mizuki,SUP,48.20,6.61
-Esperança,Push,esperanca,Moira,SUP,51.88,12.79
-Esperança,Push,esperanca,Sombra,SUP,55.21,10.04
-Esperança,Push,esperanca,Wuyang,SUP,53.58,3.79
-Esperança,Push,esperanca,Zenyatta,SUP,49.14,8.32
-New Queen Street,Push,new-queen-street,Anran,DPS,47.87,1.95
-New Queen Street,Push,new-queen-street,Ashe,DPS,51.86,5.64
-New Queen Street,Push,new-queen-street,Bastion,DPS,43.11,1.80
-New Queen Street,Push,new-queen-street,Cassidy,DPS,49.63,17.25
-New Queen Street,Push,new-queen-street,Echo,DPS,55.81,5.69
-New Queen Street,Push,new-queen-street,Emre,DPS,48.17,2.37
-New Queen Street,Push,new-queen-street,Freja,DPS,44.86,5.09
-New Queen Street,Push,new-queen-street,Genji,DPS,53.59,19.99
-New Queen Street,Push,new-queen-street,Hanzo,DPS,47.60,2.56
-New Queen Street,Push,new-queen-street,Hudson,DPS,49.13,34.58
-New Queen Street,Push,new-queen-street,Junkrat,DPS,52.75,2.80
-New Queen Street,Push,new-queen-street,Mei,DPS,48.32,2.21
-New Queen Street,Push,new-queen-street,Pharah,DPS,50.71,3.07
-New Queen Street,Push,new-queen-street,Reaper,DPS,52.91,7.18
-New Queen Street,Push,new-queen-street,Shion,DPS,52.48,23.99
-New Queen Street,Push,new-queen-street,Sierra,DPS,45.90,2.39
-New Queen Street,Push,new-queen-street,Sojourn,DPS,43.76,13.43
-New Queen Street,Push,new-queen-street,Soldier: 76,DPS,53.61,11.27
-New Queen Street,Push,new-queen-street,Symmetra,DPS,52.06,1.08
-New Queen Street,Push,new-queen-street,Torbjörn,DPS,51.98,2.55
-New Queen Street,Push,new-queen-street,Tracer,DPS,52.97,25.75
-New Queen Street,Push,new-queen-street,Vendetta,DPS,53.12,3.11
-New Queen Street,Push,new-queen-street,Venture,DPS,45.81,1.47
-New Queen Street,Push,new-queen-street,Widowmaker,DPS,45.61,2.81
-New Queen Street,Push,new-queen-street,D.Mon,TANK,49.64,3.50
-New Queen Street,Push,new-queen-street,D.Va,TANK,44.33,4.11
-New Queen Street,Push,new-queen-street,Domina,TANK,47.78,1.94
-New Queen Street,Push,new-queen-street,Doomfist,TANK,49.00,14.80
-New Queen Street,Push,new-queen-street,Hazard,TANK,48.34,8.33
-New Queen Street,Push,new-queen-street,Junker Queen,TANK,57.49,12.75
-New Queen Street,Push,new-queen-street,Mauga,TANK,52.40,6.35
-New Queen Street,Push,new-queen-street,Orisa,TANK,46.35,6.97
-New Queen Street,Push,new-queen-street,Ramattra,TANK,51.71,1.81
-New Queen Street,Push,new-queen-street,Reinhardt,TANK,55.49,7.42
-New Queen Street,Push,new-queen-street,Roadhog,TANK,49.99,4.12
-New Queen Street,Push,new-queen-street,Sigma,TANK,45.26,2.96
-New Queen Street,Push,new-queen-street,Winston,TANK,53.18,13.07
-New Queen Street,Push,new-queen-street,Wrecking Ball,TANK,45.61,6.08
-New Queen Street,Push,new-queen-street,Zarya,TANK,44.21,5.81
-New Queen Street,Push,new-queen-street,Ana,SUP,43.93,22.47
-New Queen Street,Push,new-queen-street,Baptiste,SUP,46.21,2.35
-New Queen Street,Push,new-queen-street,Brigitte,SUP,53.82,22.13
-New Queen Street,Push,new-queen-street,Doctrine,SUP,49.26,15.67
-New Queen Street,Push,new-queen-street,Illari,SUP,46.61,2.32
-New Queen Street,Push,new-queen-street,Jetpack Cat,SUP,47.61,5.32
-New Queen Street,Push,new-queen-street,Juno,SUP,50.93,20.66
-New Queen Street,Push,new-queen-street,Kiriko,SUP,49.67,41.75
-New Queen Street,Push,new-queen-street,Lifeweaver,SUP,49.29,5.38
-New Queen Street,Push,new-queen-street,Lúcio,SUP,56.15,8.54
-New Queen Street,Push,new-queen-street,Mercy,SUP,51.27,11.23
-New Queen Street,Push,new-queen-street,Mizuki,SUP,51.00,6.43
-New Queen Street,Push,new-queen-street,Moira,SUP,50.04,13.13
-New Queen Street,Push,new-queen-street,Sombra,SUP,51.91,10.19
-New Queen Street,Push,new-queen-street,Wuyang,SUP,50.89,4.27
-New Queen Street,Push,new-queen-street,Zenyatta,SUP,55.88,8.15
-Runasapi,Push,runasapi,Anran,DPS,49.66,1.89
-Runasapi,Push,runasapi,Ashe,DPS,51.96,5.17
-Runasapi,Push,runasapi,Bastion,DPS,44.19,1.92
-Runasapi,Push,runasapi,Cassidy,DPS,49.55,17.60
-Runasapi,Push,runasapi,Echo,DPS,52.01,5.81
-Runasapi,Push,runasapi,Emre,DPS,49.08,2.40
-Runasapi,Push,runasapi,Freja,DPS,43.02,5.67
-Runasapi,Push,runasapi,Genji,DPS,50.14,18.54
-Runasapi,Push,runasapi,Hanzo,DPS,47.00,2.50
-Runasapi,Push,runasapi,Hudson,DPS,50.03,31.87
-Runasapi,Push,runasapi,Junkrat,DPS,53.86,2.79
-Runasapi,Push,runasapi,Mei,DPS,50.64,2.24
-Runasapi,Push,runasapi,Pharah,DPS,51.36,3.34
-Runasapi,Push,runasapi,Reaper,DPS,50.27,8.34
-Runasapi,Push,runasapi,Shion,DPS,52.95,25.52
-Runasapi,Push,runasapi,Sierra,DPS,46.69,2.38
-Runasapi,Push,runasapi,Sojourn,DPS,48.18,14.41
-Runasapi,Push,runasapi,Soldier: 76,DPS,53.03,11.10
-Runasapi,Push,runasapi,Symmetra,DPS,49.93,1.16
-Runasapi,Push,runasapi,Torbjörn,DPS,49.19,2.86
-Runasapi,Push,runasapi,Tracer,DPS,52.64,25.41
-Runasapi,Push,runasapi,Vendetta,DPS,52.75,3.15
-Runasapi,Push,runasapi,Venture,DPS,47.87,1.62
-Runasapi,Push,runasapi,Widowmaker,DPS,43.86,2.32
-Runasapi,Push,runasapi,D.Mon,TANK,52.03,3.77
-Runasapi,Push,runasapi,D.Va,TANK,48.09,3.81
-Runasapi,Push,runasapi,Domina,TANK,53.20,1.99
-Runasapi,Push,runasapi,Doomfist,TANK,50.81,13.93
-Runasapi,Push,runasapi,Hazard,TANK,47.50,9.06
-Runasapi,Push,runasapi,Junker Queen,TANK,58.62,13.14
-Runasapi,Push,runasapi,Mauga,TANK,46.12,6.75
-Runasapi,Push,runasapi,Orisa,TANK,44.88,6.85
-Runasapi,Push,runasapi,Ramattra,TANK,43.23,1.81
-Runasapi,Push,runasapi,Reinhardt,TANK,56.02,7.48
-Runasapi,Push,runasapi,Roadhog,TANK,49.36,3.90
-Runasapi,Push,runasapi,Sigma,TANK,46.26,2.74
-Runasapi,Push,runasapi,Winston,TANK,55.27,12.26
-Runasapi,Push,runasapi,Wrecking Ball,TANK,44.48,5.47
-Runasapi,Push,runasapi,Zarya,TANK,45.56,7.03
-Runasapi,Push,runasapi,Ana,SUP,43.77,20.87
-Runasapi,Push,runasapi,Baptiste,SUP,50.93,2.25
-Runasapi,Push,runasapi,Brigitte,SUP,53.59,23.51
-Runasapi,Push,runasapi,Doctrine,SUP,45.20,14.51
-Runasapi,Push,runasapi,Illari,SUP,50.96,2.62
-Runasapi,Push,runasapi,Jetpack Cat,SUP,49.34,4.95
-Runasapi,Push,runasapi,Juno,SUP,52.61,22.98
-Runasapi,Push,runasapi,Kiriko,SUP,48.96,44.29
-Runasapi,Push,runasapi,Lifeweaver,SUP,51.97,5.24
-Runasapi,Push,runasapi,Lúcio,SUP,52.14,9.27
-Runasapi,Push,runasapi,Mercy,SUP,49.43,9.87
-Runasapi,Push,runasapi,Mizuki,SUP,48.19,5.88
-Runasapi,Push,runasapi,Moira,SUP,51.15,12.17
-Runasapi,Push,runasapi,Sombra,SUP,53.64,9.23
-Runasapi,Push,runasapi,Wuyang,SUP,55.86,3.90
-Runasapi,Push,runasapi,Zenyatta,SUP,52.52,8.48
-New Junk City,Flashpoint,new-junk-city,Anran,DPS,53.30,2.33
-New Junk City,Flashpoint,new-junk-city,Ashe,DPS,52.53,3.42
-New Junk City,Flashpoint,new-junk-city,Bastion,DPS,48.73,1.64
-New Junk City,Flashpoint,new-junk-city,Cassidy,DPS,47.31,19.51
-New Junk City,Flashpoint,new-junk-city,Echo,DPS,46.09,5.05
-New Junk City,Flashpoint,new-junk-city,Emre,DPS,56.43,1.71
-New Junk City,Flashpoint,new-junk-city,Freja,DPS,48.98,3.58
-New Junk City,Flashpoint,new-junk-city,Genji,DPS,50.81,20.37
-New Junk City,Flashpoint,new-junk-city,Hanzo,DPS,48.90,2.18
-New Junk City,Flashpoint,new-junk-city,Hudson,DPS,46.73,33.47
-New Junk City,Flashpoint,new-junk-city,Junkrat,DPS,49.04,3.23
-New Junk City,Flashpoint,new-junk-city,Mei,DPS,48.14,2.78
-New Junk City,Flashpoint,new-junk-city,Pharah,DPS,54.04,2.58
-New Junk City,Flashpoint,new-junk-city,Reaper,DPS,51.20,10.80
-New Junk City,Flashpoint,new-junk-city,Shion,DPS,55.80,26.00
-New Junk City,Flashpoint,new-junk-city,Sierra,DPS,44.17,2.24
-New Junk City,Flashpoint,new-junk-city,Sojourn,DPS,50.70,12.97
-New Junk City,Flashpoint,new-junk-city,Soldier: 76,DPS,48.73,8.62
-New Junk City,Flashpoint,new-junk-city,Symmetra,DPS,45.71,1.42
-New Junk City,Flashpoint,new-junk-city,Torbjörn,DPS,52.38,2.98
-New Junk City,Flashpoint,new-junk-city,Tracer,DPS,54.29,26.42
-New Junk City,Flashpoint,new-junk-city,Vendetta,DPS,49.90,3.75
-New Junk City,Flashpoint,new-junk-city,Venture,DPS,52.79,1.85
-New Junk City,Flashpoint,new-junk-city,Widowmaker,DPS,46.33,1.07
-New Junk City,Flashpoint,new-junk-city,D.Mon,TANK,59.38,4.37
-New Junk City,Flashpoint,new-junk-city,D.Va,TANK,47.71,3.36
-New Junk City,Flashpoint,new-junk-city,Domina,TANK,48.28,1.79
-New Junk City,Flashpoint,new-junk-city,Doomfist,TANK,46.06,15.20
-New Junk City,Flashpoint,new-junk-city,Hazard,TANK,44.78,9.28
-New Junk City,Flashpoint,new-junk-city,Junker Queen,TANK,60.02,16.20
-New Junk City,Flashpoint,new-junk-city,Mauga,TANK,50.54,6.55
-New Junk City,Flashpoint,new-junk-city,Orisa,TANK,43.89,6.71
-New Junk City,Flashpoint,new-junk-city,Ramattra,TANK,51.44,1.80
-New Junk City,Flashpoint,new-junk-city,Reinhardt,TANK,53.21,7.30
-New Junk City,Flashpoint,new-junk-city,Roadhog,TANK,47.21,3.59
-New Junk City,Flashpoint,new-junk-city,Sigma,TANK,39.91,2.34
-New Junk City,Flashpoint,new-junk-city,Winston,TANK,54.63,8.80
-New Junk City,Flashpoint,new-junk-city,Wrecking Ball,TANK,56.76,4.53
-New Junk City,Flashpoint,new-junk-city,Zarya,TANK,44.04,8.19
-New Junk City,Flashpoint,new-junk-city,Ana,SUP,44.56,16.55
-New Junk City,Flashpoint,new-junk-city,Baptiste,SUP,46.54,2.48
-New Junk City,Flashpoint,new-junk-city,Brigitte,SUP,56.17,28.44
-New Junk City,Flashpoint,new-junk-city,Doctrine,SUP,46.08,12.81
-New Junk City,Flashpoint,new-junk-city,Illari,SUP,38.83,1.90
-New Junk City,Flashpoint,new-junk-city,Jetpack Cat,SUP,46.90,4.67
-New Junk City,Flashpoint,new-junk-city,Juno,SUP,49.71,19.12
-New Junk City,Flashpoint,new-junk-city,Kiriko,SUP,48.61,47.41
-New Junk City,Flashpoint,new-junk-city,Lifeweaver,SUP,54.77,4.32
-New Junk City,Flashpoint,new-junk-city,Lúcio,SUP,49.89,10.98
-New Junk City,Flashpoint,new-junk-city,Mercy,SUP,50.95,8.52
-New Junk City,Flashpoint,new-junk-city,Mizuki,SUP,52.05,7.55
-New Junk City,Flashpoint,new-junk-city,Moira,SUP,50.98,14.99
-New Junk City,Flashpoint,new-junk-city,Sombra,SUP,56.03,9.52
-New Junk City,Flashpoint,new-junk-city,Wuyang,SUP,51.40,3.58
-New Junk City,Flashpoint,new-junk-city,Zenyatta,SUP,49.85,7.15
-Suravasa,Flashpoint,suravasa,Anran,DPS,51.69,2.18
-Suravasa,Flashpoint,suravasa,Ashe,DPS,51.18,3.43
-Suravasa,Flashpoint,suravasa,Bastion,DPS,43.68,1.57
-Suravasa,Flashpoint,suravasa,Cassidy,DPS,47.63,20.30
-Suravasa,Flashpoint,suravasa,Echo,DPS,53.91,4.99
-Suravasa,Flashpoint,suravasa,Emre,DPS,48.27,1.81
-Suravasa,Flashpoint,suravasa,Freja,DPS,49.73,4.33
-Suravasa,Flashpoint,suravasa,Genji,DPS,51.32,20.76
-Suravasa,Flashpoint,suravasa,Hanzo,DPS,47.45,2.16
-Suravasa,Flashpoint,suravasa,Hudson,DPS,48.24,33.31
-Suravasa,Flashpoint,suravasa,Junkrat,DPS,55.99,3.23
-Suravasa,Flashpoint,suravasa,Mei,DPS,49.32,2.54
-Suravasa,Flashpoint,suravasa,Pharah,DPS,53.96,3.05
-Suravasa,Flashpoint,suravasa,Reaper,DPS,49.41,10.18
-Suravasa,Flashpoint,suravasa,Shion,DPS,53.54,25.57
-Suravasa,Flashpoint,suravasa,Sierra,DPS,45.00,2.10
-Suravasa,Flashpoint,suravasa,Sojourn,DPS,47.16,12.89
-Suravasa,Flashpoint,suravasa,Soldier: 76,DPS,49.07,8.53
-Suravasa,Flashpoint,suravasa,Symmetra,DPS,52.28,1.79
-Suravasa,Flashpoint,suravasa,Torbjörn,DPS,54.87,2.83
-Suravasa,Flashpoint,suravasa,Tracer,DPS,51.35,26.25
-Suravasa,Flashpoint,suravasa,Vendetta,DPS,56.02,3.40
-Suravasa,Flashpoint,suravasa,Venture,DPS,45.79,1.59
-Suravasa,Flashpoint,suravasa,Widowmaker,DPS,44.46,1.22
-Suravasa,Flashpoint,suravasa,D.Mon,TANK,49.95,3.80
-Suravasa,Flashpoint,suravasa,D.Va,TANK,48.17,3.65
-Suravasa,Flashpoint,suravasa,Domina,TANK,55.33,1.55
-Suravasa,Flashpoint,suravasa,Doomfist,TANK,54.86,14.95
-Suravasa,Flashpoint,suravasa,Hazard,TANK,51.05,8.94
-Suravasa,Flashpoint,suravasa,Junker Queen,TANK,55.80,13.92
-Suravasa,Flashpoint,suravasa,Mauga,TANK,52.56,6.11
-Suravasa,Flashpoint,suravasa,Orisa,TANK,41.58,6.98
-Suravasa,Flashpoint,suravasa,Ramattra,TANK,47.52,1.82
-Suravasa,Flashpoint,suravasa,Reinhardt,TANK,53.07,7.13
-Suravasa,Flashpoint,suravasa,Roadhog,TANK,44.42,3.71
-Suravasa,Flashpoint,suravasa,Sigma,TANK,43.47,2.35
-Suravasa,Flashpoint,suravasa,Winston,TANK,56.62,11.77
-Suravasa,Flashpoint,suravasa,Wrecking Ball,TANK,49.13,5.22
-Suravasa,Flashpoint,suravasa,Zarya,TANK,46.99,8.11
-Suravasa,Flashpoint,suravasa,Ana,SUP,41.69,18.62
-Suravasa,Flashpoint,suravasa,Baptiste,SUP,50.03,2.28
-Suravasa,Flashpoint,suravasa,Brigitte,SUP,55.53,25.39
-Suravasa,Flashpoint,suravasa,Doctrine,SUP,48.90,13.50
-Suravasa,Flashpoint,suravasa,Illari,SUP,52.34,2.21
-Suravasa,Flashpoint,suravasa,Jetpack Cat,SUP,46.33,4.81
-Suravasa,Flashpoint,suravasa,Juno,SUP,49.42,20.25
-Suravasa,Flashpoint,suravasa,Kiriko,SUP,48.95,45.50
-Suravasa,Flashpoint,suravasa,Lifeweaver,SUP,52.20,5.04
-Suravasa,Flashpoint,suravasa,Lúcio,SUP,53.66,10.71
-Suravasa,Flashpoint,suravasa,Mercy,SUP,49.97,9.61
-Suravasa,Flashpoint,suravasa,Mizuki,SUP,48.90,6.70
-Suravasa,Flashpoint,suravasa,Moira,SUP,51.43,13.99
-Suravasa,Flashpoint,suravasa,Sombra,SUP,55.05,9.86
-Suravasa,Flashpoint,suravasa,Wuyang,SUP,51.47,3.85
-Suravasa,Flashpoint,suravasa,Zenyatta,SUP,53.36,7.67
-Neon Junction,Hybrid,neon-junction,Anran,DPS,49.98,1.97
-Neon Junction,Hybrid,neon-junction,Ashe,DPS,53.10,8.87
-Neon Junction,Hybrid,neon-junction,Bastion,DPS,45.51,3.94
-Neon Junction,Hybrid,neon-junction,Cassidy,DPS,45.36,15.63
-Neon Junction,Hybrid,neon-junction,Echo,DPS,42.63,5.75
-Neon Junction,Hybrid,neon-junction,Emre,DPS,46.42,3.11
-Neon Junction,Hybrid,neon-junction,Freja,DPS,45.46,7.03
-Neon Junction,Hybrid,neon-junction,Genji,DPS,52.50,16.82
-Neon Junction,Hybrid,neon-junction,Hanzo,DPS,54.08,4.27
-Neon Junction,Hybrid,neon-junction,Hudson,DPS,51.09,28.63
-Neon Junction,Hybrid,neon-junction,Junkrat,DPS,49.57,4.96
-Neon Junction,Hybrid,neon-junction,Mei,DPS,50.84,4.18
-Neon Junction,Hybrid,neon-junction,Pharah,DPS,47.24,4.15
-Neon Junction,Hybrid,neon-junction,Reaper,DPS,47.20,9.13
-Neon Junction,Hybrid,neon-junction,Shion,DPS,53.65,19.80
-Neon Junction,Hybrid,neon-junction,Sierra,DPS,46.06,3.19
-Neon Junction,Hybrid,neon-junction,Sojourn,DPS,45.88,16.65
-Neon Junction,Hybrid,neon-junction,Soldier: 76,DPS,48.77,9.99
-Neon Junction,Hybrid,neon-junction,Symmetra,DPS,47.55,2.78
-Neon Junction,Hybrid,neon-junction,Torbjörn,DPS,52.29,5.14
-Neon Junction,Hybrid,neon-junction,Tracer,DPS,48.80,14.44
-Neon Junction,Hybrid,neon-junction,Vendetta,DPS,49.65,2.71
-Neon Junction,Hybrid,neon-junction,Venture,DPS,45.54,1.52
-Neon Junction,Hybrid,neon-junction,Widowmaker,DPS,49.82,5.33
-Neon Junction,Hybrid,neon-junction,D.Mon,TANK,45.74,3.39
-Neon Junction,Hybrid,neon-junction,D.Va,TANK,44.55,3.22
-Neon Junction,Hybrid,neon-junction,Domina,TANK,51.37,3.82
-Neon Junction,Hybrid,neon-junction,Doomfist,TANK,51.92,10.97
-Neon Junction,Hybrid,neon-junction,Hazard,TANK,48.47,5.82
-Neon Junction,Hybrid,neon-junction,Junker Queen,TANK,52.44,11.21
-Neon Junction,Hybrid,neon-junction,Mauga,TANK,43.31,6.05
-Neon Junction,Hybrid,neon-junction,Orisa,TANK,43.62,9.92
-Neon Junction,Hybrid,neon-junction,Ramattra,TANK,49.95,2.98
-Neon Junction,Hybrid,neon-junction,Reinhardt,TANK,53.34,9.85
-Neon Junction,Hybrid,neon-junction,Roadhog,TANK,48.55,4.01
-Neon Junction,Hybrid,neon-junction,Sigma,TANK,47.38,6.36
-Neon Junction,Hybrid,neon-junction,Winston,TANK,48.79,8.47
-Neon Junction,Hybrid,neon-junction,Wrecking Ball,TANK,48.01,4.02
-Neon Junction,Hybrid,neon-junction,Zarya,TANK,55.88,9.88
-Neon Junction,Hybrid,neon-junction,Ana,SUP,46.72,29.45
-Neon Junction,Hybrid,neon-junction,Baptiste,SUP,47.29,3.67
-Neon Junction,Hybrid,neon-junction,Brigitte,SUP,54.99,14.27
-Neon Junction,Hybrid,neon-junction,Doctrine,SUP,48.61,16.55
-Neon Junction,Hybrid,neon-junction,Illari,SUP,48.35,4.34
-Neon Junction,Hybrid,neon-junction,Jetpack Cat,SUP,43.47,3.34
-Neon Junction,Hybrid,neon-junction,Juno,SUP,51.18,19.61
-Neon Junction,Hybrid,neon-junction,Kiriko,SUP,47.43,41.53
-Neon Junction,Hybrid,neon-junction,Lifeweaver,SUP,48.04,6.11
-Neon Junction,Hybrid,neon-junction,Lúcio,SUP,50.58,5.80
-Neon Junction,Hybrid,neon-junction,Mercy,SUP,49.51,11.43
-Neon Junction,Hybrid,neon-junction,Mizuki,SUP,48.25,6.53
-Neon Junction,Hybrid,neon-junction,Moira,SUP,49.89,13.69
-Neon Junction,Hybrid,neon-junction,Sombra,SUP,49.38,6.61
-Neon Junction,Hybrid,neon-junction,Wuyang,SUP,51.36,4.63
-Neon Junction,Hybrid,neon-junction,Zenyatta,SUP,53.27,12.44
+Esperança,Push,esperanca,Domina,TANK,48.65,2.04
+Esperança,Push,esperanca,Doomfist,TANK,51.86,14.18
+Esperança,Push,esperanca,Hazard,TANK,50.38,8.53
+Esperança,Push,esperanca,Junker Queen,TANK,56.07,13.28
+Esperança,Push,esperanca,Mauga,TANK,50.87,5.81
+Esperança,Push,esperanca,Orisa,TANK,47.07,6.45
+Esperança,Push,esperanca,Ramattra,TANK,49.05,1.76
+Esperança,Push,esperanca,Reinhardt,TANK,54.64,7.11
+Esperança,Push,esperanca,Roadhog,TANK,46.01,3.57
+Esperança,Push,esperanca,Sigma,TANK,43.38,2.97
+Esperança,Push,esperanca,Winston,TANK,55.67,14.70
+Esperança,Push,esperanca,Wrecking Ball,TANK,45.33,5.59
+Esperança,Push,esperanca,Zarya,TANK,47.72,6.52
+Esperança,Push,esperanca,Ana,SUP,44.00,20.92
+Esperança,Push,esperanca,Baptiste,SUP,53.35,2.40
+Esperança,Push,esperanca,Brigitte,SUP,50.22,20.45
+Esperança,Push,esperanca,Doctrine,SUP,48.12,15.92
+Esperança,Push,esperanca,Illari,SUP,54.62,2.38
+Esperança,Push,esperanca,Jetpack Cat,SUP,42.93,5.18
+Esperança,Push,esperanca,Juno,SUP,51.63,21.38
+Esperança,Push,esperanca,Kiriko,SUP,50.50,44.61
+Esperança,Push,esperanca,Lifeweaver,SUP,49.68,5.26
+Esperança,Push,esperanca,Lúcio,SUP,49.71,8.93
+Esperança,Push,esperanca,Mercy,SUP,53.10,11.16
+Esperança,Push,esperanca,Mizuki,SUP,47.98,6.60
+Esperança,Push,esperanca,Moira,SUP,52.12,12.73
+Esperança,Push,esperanca,Sombra,SUP,55.59,10.01
+Esperança,Push,esperanca,Wuyang,SUP,53.75,3.80
+Esperança,Push,esperanca,Zenyatta,SUP,48.79,8.28
+New Queen Street,Push,new-queen-street,Anran,DPS,47.68,1.95
+New Queen Street,Push,new-queen-street,Ashe,DPS,52.04,5.62
+New Queen Street,Push,new-queen-street,Bastion,DPS,43.06,1.79
+New Queen Street,Push,new-queen-street,Cassidy,DPS,49.80,17.27
+New Queen Street,Push,new-queen-street,Echo,DPS,56.38,5.70
+New Queen Street,Push,new-queen-street,Emre,DPS,48.23,2.36
+New Queen Street,Push,new-queen-street,Freja,DPS,44.59,5.09
+New Queen Street,Push,new-queen-street,Genji,DPS,53.71,19.83
+New Queen Street,Push,new-queen-street,Hanzo,DPS,47.35,2.56
+New Queen Street,Push,new-queen-street,Hudson,DPS,49.05,34.73
+New Queen Street,Push,new-queen-street,Junkrat,DPS,52.92,2.79
+New Queen Street,Push,new-queen-street,Mei,DPS,48.12,2.20
+New Queen Street,Push,new-queen-street,Pharah,DPS,50.66,3.06
+New Queen Street,Push,new-queen-street,Reaper,DPS,53.18,7.16
+New Queen Street,Push,new-queen-street,Shion,DPS,52.54,24.03
+New Queen Street,Push,new-queen-street,Sierra,DPS,45.36,2.38
+New Queen Street,Push,new-queen-street,Sojourn,DPS,43.50,13.39
+New Queen Street,Push,new-queen-street,Soldier: 76,DPS,54.07,11.09
+New Queen Street,Push,new-queen-street,Symmetra,DPS,52.34,1.07
+New Queen Street,Push,new-queen-street,Torbjörn,DPS,51.93,2.54
+New Queen Street,Push,new-queen-street,Tracer,DPS,53.19,26.02
+New Queen Street,Push,new-queen-street,Vendetta,DPS,53.16,3.10
+New Queen Street,Push,new-queen-street,Venture,DPS,45.31,1.46
+New Queen Street,Push,new-queen-street,Widowmaker,DPS,45.18,2.80
+New Queen Street,Push,new-queen-street,D.Mon,TANK,49.64,3.51
+New Queen Street,Push,new-queen-street,D.Va,TANK,44.28,4.11
+New Queen Street,Push,new-queen-street,Domina,TANK,47.41,1.93
+New Queen Street,Push,new-queen-street,Doomfist,TANK,48.84,14.86
+New Queen Street,Push,new-queen-street,Hazard,TANK,48.53,8.33
+New Queen Street,Push,new-queen-street,Junker Queen,TANK,57.61,12.79
+New Queen Street,Push,new-queen-street,Mauga,TANK,53.00,6.32
+New Queen Street,Push,new-queen-street,Orisa,TANK,46.33,6.94
+New Queen Street,Push,new-queen-street,Ramattra,TANK,51.98,1.81
+New Queen Street,Push,new-queen-street,Reinhardt,TANK,55.56,7.40
+New Queen Street,Push,new-queen-street,Roadhog,TANK,50.22,4.12
+New Queen Street,Push,new-queen-street,Sigma,TANK,44.95,2.96
+New Queen Street,Push,new-queen-street,Winston,TANK,53.32,13.00
+New Queen Street,Push,new-queen-street,Wrecking Ball,TANK,45.45,6.08
+New Queen Street,Push,new-queen-street,Zarya,TANK,43.88,5.82
+New Queen Street,Push,new-queen-street,Ana,SUP,43.73,22.32
+New Queen Street,Push,new-queen-street,Baptiste,SUP,46.31,2.35
+New Queen Street,Push,new-queen-street,Brigitte,SUP,53.85,22.21
+New Queen Street,Push,new-queen-street,Doctrine,SUP,49.38,15.71
+New Queen Street,Push,new-queen-street,Illari,SUP,46.29,2.31
+New Queen Street,Push,new-queen-street,Jetpack Cat,SUP,47.52,5.30
+New Queen Street,Push,new-queen-street,Juno,SUP,50.92,20.73
+New Queen Street,Push,new-queen-street,Kiriko,SUP,49.66,41.89
+New Queen Street,Push,new-queen-street,Lifeweaver,SUP,49.35,5.38
+New Queen Street,Push,new-queen-street,Lúcio,SUP,56.57,8.55
+New Queen Street,Push,new-queen-street,Mercy,SUP,51.35,11.16
+New Queen Street,Push,new-queen-street,Mizuki,SUP,50.95,6.42
+New Queen Street,Push,new-queen-street,Moira,SUP,50.00,13.09
+New Queen Street,Push,new-queen-street,Sombra,SUP,52.01,10.20
+New Queen Street,Push,new-queen-street,Wuyang,SUP,50.88,4.26
+New Queen Street,Push,new-queen-street,Zenyatta,SUP,56.12,8.13
+Runasapi,Push,runasapi,Anran,DPS,49.62,1.85
+Runasapi,Push,runasapi,Ashe,DPS,52.13,5.13
+Runasapi,Push,runasapi,Bastion,DPS,44.24,1.91
+Runasapi,Push,runasapi,Cassidy,DPS,49.81,17.59
+Runasapi,Push,runasapi,Echo,DPS,52.20,5.83
+Runasapi,Push,runasapi,Emre,DPS,49.22,2.40
+Runasapi,Push,runasapi,Freja,DPS,42.58,5.65
+Runasapi,Push,runasapi,Genji,DPS,49.94,18.48
+Runasapi,Push,runasapi,Hanzo,DPS,46.63,2.50
+Runasapi,Push,runasapi,Hudson,DPS,50.01,32.23
+Runasapi,Push,runasapi,Junkrat,DPS,54.17,2.76
+Runasapi,Push,runasapi,Mei,DPS,50.62,2.22
+Runasapi,Push,runasapi,Pharah,DPS,51.27,3.31
+Runasapi,Push,runasapi,Reaper,DPS,50.35,8.26
+Runasapi,Push,runasapi,Shion,DPS,53.01,25.76
+Runasapi,Push,runasapi,Sierra,DPS,46.27,2.35
+Runasapi,Push,runasapi,Sojourn,DPS,48.33,14.13
+Runasapi,Push,runasapi,Soldier: 76,DPS,53.44,10.69
+Runasapi,Push,runasapi,Symmetra,DPS,50.09,1.15
+Runasapi,Push,runasapi,Torbjörn,DPS,48.91,2.83
+Runasapi,Push,runasapi,Tracer,DPS,52.79,25.96
+Runasapi,Push,runasapi,Vendetta,DPS,52.74,3.11
+Runasapi,Push,runasapi,Venture,DPS,47.54,1.60
+Runasapi,Push,runasapi,Widowmaker,DPS,43.28,2.30
+Runasapi,Push,runasapi,D.Mon,TANK,52.20,3.76
+Runasapi,Push,runasapi,D.Va,TANK,48.43,3.82
+Runasapi,Push,runasapi,Domina,TANK,53.29,1.97
+Runasapi,Push,runasapi,Doomfist,TANK,50.75,14.13
+Runasapi,Push,runasapi,Hazard,TANK,47.64,9.13
+Runasapi,Push,runasapi,Junker Queen,TANK,58.88,13.10
+Runasapi,Push,runasapi,Mauga,TANK,46.11,6.75
+Runasapi,Push,runasapi,Orisa,TANK,44.69,6.78
+Runasapi,Push,runasapi,Ramattra,TANK,42.74,1.82
+Runasapi,Push,runasapi,Reinhardt,TANK,56.18,7.40
+Runasapi,Push,runasapi,Roadhog,TANK,49.59,3.87
+Runasapi,Push,runasapi,Sigma,TANK,45.99,2.76
+Runasapi,Push,runasapi,Winston,TANK,55.58,12.31
+Runasapi,Push,runasapi,Wrecking Ball,TANK,44.19,5.43
+Runasapi,Push,runasapi,Zarya,TANK,45.37,6.98
+Runasapi,Push,runasapi,Ana,SUP,43.58,21.19
+Runasapi,Push,runasapi,Baptiste,SUP,51.39,2.24
+Runasapi,Push,runasapi,Brigitte,SUP,53.52,23.52
+Runasapi,Push,runasapi,Doctrine,SUP,44.96,14.65
+Runasapi,Push,runasapi,Illari,SUP,51.00,2.58
+Runasapi,Push,runasapi,Jetpack Cat,SUP,49.43,4.95
+Runasapi,Push,runasapi,Juno,SUP,52.78,22.80
+Runasapi,Push,runasapi,Kiriko,SUP,48.87,44.09
+Runasapi,Push,runasapi,Lifeweaver,SUP,52.32,5.26
+Runasapi,Push,runasapi,Lúcio,SUP,52.24,9.19
+Runasapi,Push,runasapi,Mercy,SUP,49.36,9.94
+Runasapi,Push,runasapi,Mizuki,SUP,47.98,5.92
+Runasapi,Push,runasapi,Moira,SUP,51.23,12.10
+Runasapi,Push,runasapi,Sombra,SUP,53.91,9.30
+Runasapi,Push,runasapi,Wuyang,SUP,56.23,3.90
+Runasapi,Push,runasapi,Zenyatta,SUP,52.44,8.38
+Aatlis,Flashpoint,aatlis,Anran,DPS,50.55,2.30
+Aatlis,Flashpoint,aatlis,Ashe,DPS,51.25,3.05
+Aatlis,Flashpoint,aatlis,Bastion,DPS,45.94,1.53
+Aatlis,Flashpoint,aatlis,Cassidy,DPS,49.07,20.17
+Aatlis,Flashpoint,aatlis,Echo,DPS,46.45,4.86
+Aatlis,Flashpoint,aatlis,Emre,DPS,51.03,1.57
+Aatlis,Flashpoint,aatlis,Freja,DPS,44.41,3.72
+Aatlis,Flashpoint,aatlis,Genji,DPS,54.85,19.69
+Aatlis,Flashpoint,aatlis,Hanzo,DPS,42.84,2.03
+Aatlis,Flashpoint,aatlis,Hudson,DPS,51.09,33.81
+Aatlis,Flashpoint,aatlis,Junkrat,DPS,55.04,3.38
+Aatlis,Flashpoint,aatlis,Mei,DPS,41.85,2.43
+Aatlis,Flashpoint,aatlis,Pharah,DPS,53.00,3.08
+Aatlis,Flashpoint,aatlis,Reaper,DPS,46.70,12.33
+Aatlis,Flashpoint,aatlis,Shion,DPS,54.81,26.56
+Aatlis,Flashpoint,aatlis,Sierra,DPS,44.40,2.08
+Aatlis,Flashpoint,aatlis,Sojourn,DPS,42.20,12.28
+Aatlis,Flashpoint,aatlis,Soldier: 76,DPS,47.21,7.80
+Aatlis,Flashpoint,aatlis,Symmetra,DPS,50.06,1.54
+Aatlis,Flashpoint,aatlis,Torbjörn,DPS,54.77,2.84
+Aatlis,Flashpoint,aatlis,Tracer,DPS,56.85,26.32
+Aatlis,Flashpoint,aatlis,Vendetta,DPS,53.89,3.57
+Aatlis,Flashpoint,aatlis,Venture,DPS,57.14,1.96
+Aatlis,Flashpoint,aatlis,Widowmaker,DPS,36.56,1.12
+Aatlis,Flashpoint,aatlis,D.Mon,TANK,58.26,3.95
+Aatlis,Flashpoint,aatlis,D.Va,TANK,45.02,3.34
+Aatlis,Flashpoint,aatlis,Domina,TANK,42.97,1.58
+Aatlis,Flashpoint,aatlis,Doomfist,TANK,50.24,14.74
+Aatlis,Flashpoint,aatlis,Hazard,TANK,47.68,11.02
+Aatlis,Flashpoint,aatlis,Junker Queen,TANK,59.33,15.49
+Aatlis,Flashpoint,aatlis,Mauga,TANK,48.34,6.40
+Aatlis,Flashpoint,aatlis,Orisa,TANK,45.24,6.79
+Aatlis,Flashpoint,aatlis,Ramattra,TANK,48.37,1.72
+Aatlis,Flashpoint,aatlis,Reinhardt,TANK,52.95,6.90
+Aatlis,Flashpoint,aatlis,Roadhog,TANK,52.52,3.52
+Aatlis,Flashpoint,aatlis,Sigma,TANK,42.11,2.20
+Aatlis,Flashpoint,aatlis,Winston,TANK,52.99,10.31
+Aatlis,Flashpoint,aatlis,Wrecking Ball,TANK,48.12,4.36
+Aatlis,Flashpoint,aatlis,Zarya,TANK,47.60,7.70
+Aatlis,Flashpoint,aatlis,Ana,SUP,42.58,17.11
+Aatlis,Flashpoint,aatlis,Baptiste,SUP,52.41,2.20
+Aatlis,Flashpoint,aatlis,Brigitte,SUP,58.16,31.20
+Aatlis,Flashpoint,aatlis,Doctrine,SUP,46.45,11.91
+Aatlis,Flashpoint,aatlis,Illari,SUP,55.16,2.41
+Aatlis,Flashpoint,aatlis,Jetpack Cat,SUP,46.96,4.76
+Aatlis,Flashpoint,aatlis,Juno,SUP,49.50,18.43
+Aatlis,Flashpoint,aatlis,Kiriko,SUP,48.04,45.16
+Aatlis,Flashpoint,aatlis,Lifeweaver,SUP,51.04,4.37
+Aatlis,Flashpoint,aatlis,Lúcio,SUP,55.35,10.80
+Aatlis,Flashpoint,aatlis,Mercy,SUP,51.23,9.12
+Aatlis,Flashpoint,aatlis,Mizuki,SUP,51.01,7.56
+Aatlis,Flashpoint,aatlis,Moira,SUP,49.82,14.85
+Aatlis,Flashpoint,aatlis,Sombra,SUP,54.51,9.96
+Aatlis,Flashpoint,aatlis,Wuyang,SUP,48.25,3.34
+Aatlis,Flashpoint,aatlis,Zenyatta,SUP,50.69,6.84
+New Junk City,Flashpoint,new-junk-city,Anran,DPS,53.64,2.28
+New Junk City,Flashpoint,new-junk-city,Ashe,DPS,52.76,3.35
+New Junk City,Flashpoint,new-junk-city,Bastion,DPS,49.27,1.61
+New Junk City,Flashpoint,new-junk-city,Cassidy,DPS,47.39,19.84
+New Junk City,Flashpoint,new-junk-city,Echo,DPS,45.80,5.15
+New Junk City,Flashpoint,new-junk-city,Emre,DPS,57.25,1.67
+New Junk City,Flashpoint,new-junk-city,Freja,DPS,49.09,3.60
+New Junk City,Flashpoint,new-junk-city,Genji,DPS,50.69,20.37
+New Junk City,Flashpoint,new-junk-city,Hanzo,DPS,48.76,2.14
+New Junk City,Flashpoint,new-junk-city,Hudson,DPS,46.42,33.22
+New Junk City,Flashpoint,new-junk-city,Junkrat,DPS,48.92,3.14
+New Junk City,Flashpoint,new-junk-city,Mei,DPS,47.87,2.67
+New Junk City,Flashpoint,new-junk-city,Pharah,DPS,54.18,2.56
+New Junk City,Flashpoint,new-junk-city,Reaper,DPS,51.50,10.63
+New Junk City,Flashpoint,new-junk-city,Shion,DPS,56.01,26.00
+New Junk City,Flashpoint,new-junk-city,Sierra,DPS,43.56,2.21
+New Junk City,Flashpoint,new-junk-city,Sojourn,DPS,51.12,12.67
+New Junk City,Flashpoint,new-junk-city,Soldier: 76,DPS,48.71,8.53
+New Junk City,Flashpoint,new-junk-city,Symmetra,DPS,45.50,1.39
+New Junk City,Flashpoint,new-junk-city,Torbjörn,DPS,52.36,2.86
+New Junk City,Flashpoint,new-junk-city,Tracer,DPS,54.63,27.58
+New Junk City,Flashpoint,new-junk-city,Vendetta,DPS,49.63,3.69
+New Junk City,Flashpoint,new-junk-city,Venture,DPS,52.91,1.80
+New Junk City,Flashpoint,new-junk-city,Widowmaker,DPS,45.97,1.06
+New Junk City,Flashpoint,new-junk-city,D.Mon,TANK,60.23,4.29
+New Junk City,Flashpoint,new-junk-city,D.Va,TANK,48.05,3.37
+New Junk City,Flashpoint,new-junk-city,Domina,TANK,47.90,1.76
+New Junk City,Flashpoint,new-junk-city,Doomfist,TANK,45.52,15.30
+New Junk City,Flashpoint,new-junk-city,Hazard,TANK,44.67,9.39
+New Junk City,Flashpoint,new-junk-city,Junker Queen,TANK,60.23,16.30
+New Junk City,Flashpoint,new-junk-city,Mauga,TANK,50.98,6.42
+New Junk City,Flashpoint,new-junk-city,Orisa,TANK,43.68,6.55
+New Junk City,Flashpoint,new-junk-city,Ramattra,TANK,51.76,1.76
+New Junk City,Flashpoint,new-junk-city,Reinhardt,TANK,53.10,7.08
+New Junk City,Flashpoint,new-junk-city,Roadhog,TANK,47.12,3.56
+New Junk City,Flashpoint,new-junk-city,Sigma,TANK,39.07,2.35
+New Junk City,Flashpoint,new-junk-city,Winston,TANK,55.00,9.24
+New Junk City,Flashpoint,new-junk-city,Wrecking Ball,TANK,57.67,4.56
+New Junk City,Flashpoint,new-junk-city,Zarya,TANK,43.58,8.06
+New Junk City,Flashpoint,new-junk-city,Ana,SUP,44.44,16.76
+New Junk City,Flashpoint,new-junk-city,Baptiste,SUP,46.70,2.47
+New Junk City,Flashpoint,new-junk-city,Brigitte,SUP,56.28,29.30
+New Junk City,Flashpoint,new-junk-city,Doctrine,SUP,45.86,12.87
+New Junk City,Flashpoint,new-junk-city,Illari,SUP,37.81,1.88
+New Junk City,Flashpoint,new-junk-city,Jetpack Cat,SUP,46.76,4.56
+New Junk City,Flashpoint,new-junk-city,Juno,SUP,49.75,19.10
+New Junk City,Flashpoint,new-junk-city,Kiriko,SUP,48.33,46.77
+New Junk City,Flashpoint,new-junk-city,Lifeweaver,SUP,55.29,4.32
+New Junk City,Flashpoint,new-junk-city,Lúcio,SUP,49.86,10.72
+New Junk City,Flashpoint,new-junk-city,Mercy,SUP,51.03,8.71
+New Junk City,Flashpoint,new-junk-city,Mizuki,SUP,52.13,7.51
+New Junk City,Flashpoint,new-junk-city,Moira,SUP,51.18,14.67
+New Junk City,Flashpoint,new-junk-city,Sombra,SUP,56.48,9.69
+New Junk City,Flashpoint,new-junk-city,Wuyang,SUP,51.39,3.57
+New Junk City,Flashpoint,new-junk-city,Zenyatta,SUP,49.50,7.10
+Suravasa,Flashpoint,suravasa,Anran,DPS,51.80,2.17
+Suravasa,Flashpoint,suravasa,Ashe,DPS,51.34,3.42
+Suravasa,Flashpoint,suravasa,Bastion,DPS,43.74,1.55
+Suravasa,Flashpoint,suravasa,Cassidy,DPS,47.67,20.14
+Suravasa,Flashpoint,suravasa,Echo,DPS,54.21,4.92
+Suravasa,Flashpoint,suravasa,Emre,DPS,48.30,1.78
+Suravasa,Flashpoint,suravasa,Freja,DPS,49.83,4.29
+Suravasa,Flashpoint,suravasa,Genji,DPS,51.21,20.80
+Suravasa,Flashpoint,suravasa,Hanzo,DPS,47.20,2.15
+Suravasa,Flashpoint,suravasa,Hudson,DPS,47.99,33.26
+Suravasa,Flashpoint,suravasa,Junkrat,DPS,56.42,3.19
+Suravasa,Flashpoint,suravasa,Mei,DPS,49.22,2.51
+Suravasa,Flashpoint,suravasa,Pharah,DPS,54.09,3.01
+Suravasa,Flashpoint,suravasa,Reaper,DPS,49.51,10.10
+Suravasa,Flashpoint,suravasa,Shion,DPS,53.72,25.75
+Suravasa,Flashpoint,suravasa,Sierra,DPS,44.41,2.09
+Suravasa,Flashpoint,suravasa,Sojourn,DPS,47.31,12.70
+Suravasa,Flashpoint,suravasa,Soldier: 76,DPS,49.16,8.41
+Suravasa,Flashpoint,suravasa,Symmetra,DPS,52.65,1.77
+Suravasa,Flashpoint,suravasa,Torbjörn,DPS,55.11,2.79
+Suravasa,Flashpoint,suravasa,Tracer,DPS,51.43,27.05
+Suravasa,Flashpoint,suravasa,Vendetta,DPS,56.29,3.37
+Suravasa,Flashpoint,suravasa,Venture,DPS,45.26,1.57
+Suravasa,Flashpoint,suravasa,Widowmaker,DPS,43.94,1.21
+Suravasa,Flashpoint,suravasa,D.Mon,TANK,49.96,3.77
+Suravasa,Flashpoint,suravasa,D.Va,TANK,48.51,3.64
+Suravasa,Flashpoint,suravasa,Domina,TANK,55.55,1.53
+Suravasa,Flashpoint,suravasa,Doomfist,TANK,55.25,15.16
+Suravasa,Flashpoint,suravasa,Hazard,TANK,51.48,9.00
+Suravasa,Flashpoint,suravasa,Junker Queen,TANK,55.75,14.08
+Suravasa,Flashpoint,suravasa,Mauga,TANK,53.17,6.08
+Suravasa,Flashpoint,suravasa,Orisa,TANK,41.24,6.84
+Suravasa,Flashpoint,suravasa,Ramattra,TANK,47.43,1.81
+Suravasa,Flashpoint,suravasa,Reinhardt,TANK,52.85,7.10
+Suravasa,Flashpoint,suravasa,Roadhog,TANK,44.10,3.66
+Suravasa,Flashpoint,suravasa,Sigma,TANK,42.92,2.36
+Suravasa,Flashpoint,suravasa,Winston,TANK,57.05,11.80
+Suravasa,Flashpoint,suravasa,Wrecking Ball,TANK,49.29,5.17
+Suravasa,Flashpoint,suravasa,Zarya,TANK,47.01,8.02
+Suravasa,Flashpoint,suravasa,Ana,SUP,41.27,18.59
+Suravasa,Flashpoint,suravasa,Baptiste,SUP,50.43,2.28
+Suravasa,Flashpoint,suravasa,Brigitte,SUP,55.77,26.14
+Suravasa,Flashpoint,suravasa,Doctrine,SUP,49.09,13.45
+Suravasa,Flashpoint,suravasa,Illari,SUP,52.54,2.19
+Suravasa,Flashpoint,suravasa,Jetpack Cat,SUP,46.14,4.76
+Suravasa,Flashpoint,suravasa,Juno,SUP,49.21,20.12
+Suravasa,Flashpoint,suravasa,Kiriko,SUP,49.07,45.03
+Suravasa,Flashpoint,suravasa,Lifeweaver,SUP,52.55,5.00
+Suravasa,Flashpoint,suravasa,Lúcio,SUP,53.91,10.67
+Suravasa,Flashpoint,suravasa,Mercy,SUP,49.91,9.68
+Suravasa,Flashpoint,suravasa,Mizuki,SUP,48.66,6.78
+Suravasa,Flashpoint,suravasa,Moira,SUP,51.44,13.88
+Suravasa,Flashpoint,suravasa,Sombra,SUP,55.40,9.97
+Suravasa,Flashpoint,suravasa,Wuyang,SUP,51.52,3.84
+Suravasa,Flashpoint,suravasa,Zenyatta,SUP,53.39,7.61
+Neon Junction,Hybrid,neon-junction,Anran,DPS,49.96,1.98
+Neon Junction,Hybrid,neon-junction,Ashe,DPS,53.45,8.69
+Neon Junction,Hybrid,neon-junction,Bastion,DPS,45.61,3.89
+Neon Junction,Hybrid,neon-junction,Cassidy,DPS,45.25,15.96
+Neon Junction,Hybrid,neon-junction,Echo,DPS,42.04,5.74
+Neon Junction,Hybrid,neon-junction,Emre,DPS,46.42,3.06
+Neon Junction,Hybrid,neon-junction,Freja,DPS,45.23,7.02
+Neon Junction,Hybrid,neon-junction,Genji,DPS,52.44,16.65
+Neon Junction,Hybrid,neon-junction,Hanzo,DPS,54.37,4.21
+Neon Junction,Hybrid,neon-junction,Hudson,DPS,51.09,29.03
+Neon Junction,Hybrid,neon-junction,Junkrat,DPS,49.43,4.98
+Neon Junction,Hybrid,neon-junction,Mei,DPS,50.80,4.18
+Neon Junction,Hybrid,neon-junction,Pharah,DPS,46.76,4.15
+Neon Junction,Hybrid,neon-junction,Reaper,DPS,47.08,9.01
+Neon Junction,Hybrid,neon-junction,Shion,DPS,53.75,19.99
+Neon Junction,Hybrid,neon-junction,Sierra,DPS,45.70,3.17
+Neon Junction,Hybrid,neon-junction,Sojourn,DPS,45.77,16.46
+Neon Junction,Hybrid,neon-junction,Soldier: 76,DPS,48.81,9.94
+Neon Junction,Hybrid,neon-junction,Symmetra,DPS,47.45,2.80
+Neon Junction,Hybrid,neon-junction,Torbjörn,DPS,52.34,5.18
+Neon Junction,Hybrid,neon-junction,Tracer,DPS,48.75,14.46
+Neon Junction,Hybrid,neon-junction,Vendetta,DPS,49.30,2.72
+Neon Junction,Hybrid,neon-junction,Venture,DPS,45.01,1.52
+Neon Junction,Hybrid,neon-junction,Widowmaker,DPS,49.81,5.21
+Neon Junction,Hybrid,neon-junction,D.Mon,TANK,45.46,3.41
+Neon Junction,Hybrid,neon-junction,D.Va,TANK,44.57,3.25
+Neon Junction,Hybrid,neon-junction,Domina,TANK,51.21,3.83
+Neon Junction,Hybrid,neon-junction,Doomfist,TANK,52.07,11.04
+Neon Junction,Hybrid,neon-junction,Hazard,TANK,48.69,5.94
+Neon Junction,Hybrid,neon-junction,Junker Queen,TANK,52.12,11.26
+Neon Junction,Hybrid,neon-junction,Mauga,TANK,43.14,6.11
+Neon Junction,Hybrid,neon-junction,Orisa,TANK,43.14,9.75
+Neon Junction,Hybrid,neon-junction,Ramattra,TANK,50.10,2.96
+Neon Junction,Hybrid,neon-junction,Reinhardt,TANK,53.33,9.82
+Neon Junction,Hybrid,neon-junction,Roadhog,TANK,48.61,4.07
+Neon Junction,Hybrid,neon-junction,Sigma,TANK,47.24,6.19
+Neon Junction,Hybrid,neon-junction,Winston,TANK,48.56,8.61
+Neon Junction,Hybrid,neon-junction,Wrecking Ball,TANK,48.03,4.09
+Neon Junction,Hybrid,neon-junction,Zarya,TANK,56.54,9.68
+Neon Junction,Hybrid,neon-junction,Ana,SUP,46.91,28.71
+Neon Junction,Hybrid,neon-junction,Baptiste,SUP,47.37,3.60
+Neon Junction,Hybrid,neon-junction,Brigitte,SUP,55.11,14.45
+Neon Junction,Hybrid,neon-junction,Doctrine,SUP,48.63,16.55
+Neon Junction,Hybrid,neon-junction,Illari,SUP,48.22,4.36
+Neon Junction,Hybrid,neon-junction,Jetpack Cat,SUP,42.96,3.36
+Neon Junction,Hybrid,neon-junction,Juno,SUP,51.24,20.04
+Neon Junction,Hybrid,neon-junction,Kiriko,SUP,47.30,42.46
+Neon Junction,Hybrid,neon-junction,Lifeweaver,SUP,47.93,5.93
+Neon Junction,Hybrid,neon-junction,Lúcio,SUP,50.58,5.88
+Neon Junction,Hybrid,neon-junction,Mercy,SUP,49.37,11.12
+Neon Junction,Hybrid,neon-junction,Mizuki,SUP,47.97,6.62
+Neon Junction,Hybrid,neon-junction,Moira,SUP,49.74,13.59
+Neon Junction,Hybrid,neon-junction,Sombra,SUP,49.29,6.67
+Neon Junction,Hybrid,neon-junction,Wuyang,SUP,51.45,4.57
+Neon Junction,Hybrid,neon-junction,Zenyatta,SUP,53.17,12.08

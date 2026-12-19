@@ -1,0 +1,9 @@
+{
+    "format": "6v6",
+    "allies": ["Orisa", "Sigma", "Echo", "Widowmaker", "Ana", "Sombra"],
+    "enemies": [],
+    "hidden": ["enemy1", "enemy2", "enemy3", "enemy4", "enemy5", "enemy6"],
+    "bans": ["Wrecking Ball", "Roadhog", "Anran", "Ashe"],
+    "map": "Watchpoint: Gibraltar",
+    "player_hero": "Orisa"
+}

@@ -9,6 +9,7 @@ Ferramenta de recomendação automática de heróis para **Overwatch**. O progra
 - **Captura automática** da tela de seleção com hotkey global (`TAB+1`)
 - **Captura da janela do jogo** (suporta multi-monitor e modo janela): localiza a janela do Overwatch e captura o retângulo do cliente; se a janela não for encontrada, cai automaticamente para o monitor primário
 - **Identificação de heróis** por template matching (janela deslizante com correlação normalizada `TM_CCOEFF_NORMED`, robusta a brilho/HDR/highlight)
+- **5v5 e 6v6**: o formato da partida é detectado automaticamente na captura
 - **Suporte aos bans do Competitivo**: heróis banidos são identificados e removidos automaticamente do ranking (tratados como indisponíveis, igual aos heróis já no seu time)
 - **Identificação automática do mapa** via OCR (Tesseract embutido) + fuzzy matching
 - **Suporte a múltiplas resoluções**: 720p, 1080p e 2K, com escalonamento automático e escolha inteligente do banco de templates pelo tamanho do retrato
@@ -39,9 +40,11 @@ OWPick/
 │   │   ├── resolution.py    # Matemática de resolução e recorte
 │   │   ├── models.py        # Dataclasses de domínio (Hero, Lineup, ...)
 │   │   ├── scoring.py       # MetaStrength + threat + ranking + presets
+│   │   ├── team_format.py   # Formato da partida (5v5/6v6)
 │   │   └── ports.py         # Protocolos (ScreenCapturer, MetaSource, ...)
 │   ├── infra/               # I/O: captura, matching, OCR, dados, updater
 │   │   ├── capture.py       # Captura (janela do jogo/mss) + recorte em memória
+│   │   ├── format_detect.py # Detecção automática 5v5/6v6
 │   │   ├── matching.py      # Template matching para identificar heróis
 │   │   ├── map_detect.py    # OCR + fuzzy match do nome do mapa
 │   │   ├── ocr_backends.py  # Backends de OCR (Tesseract padrão)
@@ -207,7 +210,7 @@ RANK  | HERO               |    META |      CTR |    SYN |    TOTAL
 
 A versão pronta para uso está disponível na página de [Releases do GitHub](https://github.com/DaviGiuberti/OWPick/releases).
 
-**Versão atual**: `1.2.19`
+**Versão atual**: `1.2.20`
 
 Para instalar:
 1. Baixe o arquivo **`OWPick Installer.exe`**

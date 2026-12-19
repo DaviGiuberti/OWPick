@@ -41,8 +41,9 @@ Uso
   --sem-historico      ignora as coletas de patches anteriores
   --meia-vida DIAS     meia-vida da recência (padrão 28)
 
-São ~93 páginas da região-alvo (3 tiers x 31) e ~62 por região auxiliar, com
-pausa de 1,5–3 s entre elas: ~12 min com as duas regiões auxiliares.
+São ~96 páginas da região-alvo (3 tiers x 32: o agregado + 31 mapas) e ~64 por
+região auxiliar, com pausa de 1,5–3 s entre elas: ~12 min com as duas regiões
+auxiliares (~224 páginas).
 """
 
 from __future__ import annotations

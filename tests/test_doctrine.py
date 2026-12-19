@@ -103,7 +103,9 @@ def test_nenhum_template_com_nome_orfao():
     orfaos = [
         str(p.relative_to(ASSETS))
         for p in ASSETS.rglob("*")
-        if p.suffix.lower() in _IMAGE_SUFFIXES and normalize_hero_name(p.stem) not in validos
+        if p.parent.name != matching.HIDDEN_TEMPLATES_DIR_NAME  # silhueta "?", não é herói
+        and p.suffix.lower() in _IMAGE_SUFFIXES
+        and normalize_hero_name(p.stem) not in validos
     ]
     assert orfaos == [], f"templates órfãos: {orfaos}"
 
@@ -207,9 +209,9 @@ def test_counters_ancorados_na_pesquisa(heroi, valor):
 
 
 # ---------------------------------------------------------------------------
-# Stats: presente nos 30 mapas (dados reais desde a coleta da v1.2.17)
+# Stats: presente em todos os mapas (dados reais desde a coleta da v1.2.17)
 # ---------------------------------------------------------------------------
-def test_stats_nos_30_mapas():
+def test_stats_em_todos_os_mapas():
     """Uma linha por mapa, como SUP. Os números mudam a cada coleta, então só se
     fixa o formato: numérico entre 0 e 100 ou célula vazia (ausência de dado)."""
     df = _repo_stats()

@@ -152,6 +152,10 @@ MAPS_DATA: list[tuple[str, str, str]] = [
     ("New Queen Street", "new-queen-street", "Push"),
     ("Runasapi", "runasapi", "Push"),
     # FLASHPOINT
+    # Aatlis (v1.2.19): estava no filtro de mapas da Blizzard e no competitivo,
+    # mas faltava aqui — o OCR o lia como "Ilios" (score 54.5, acima do limiar).
+    # O nome é o mesmo em PT-BR (e em es-MX): não precisa de alias.
+    ("Aatlis", "aatlis", "Flashpoint"),
     ("New Junk City", "new-junk-city", "Flashpoint"),
     ("Suravasa", "suravasa", "Flashpoint"),
     # RECENTE

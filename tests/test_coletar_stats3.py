@@ -51,7 +51,8 @@ _SELECT_MAPAS = (
     '<optgroup label="Control"><option value="all-maps">All Maps</option>'
     '<option value="ilios">Ilios</option></optgroup>'
     '<optgroup label="Escort"><option value="grimsvotn">Watchpoint: Grímsvötn</option></optgroup>'
-    '<optgroup label="Flashpoint"><option value="aatlis">Aatlis</option></optgroup>'
+    '<optgroup label="Flashpoint"><option value="aatlis">Aatlis</option>'
+    '<option value="mapa-futuro">Mapa Futuro</option></optgroup>'  # fictício
     "</select>"
 )
 
@@ -231,8 +232,9 @@ def test_datas_de_patch_e_inicio_do_patch():
 
 
 def test_mapas_da_blizzard_fora_do_projeto():
-    # grimsvotn é conhecido (via BLIZZARD_SLUGS); all-maps não é mapa.
-    assert c3.mapas_fora_do_projeto(_pagina_rates({})) == ["aatlis"]
+    # grimsvotn é conhecido (via BLIZZARD_SLUGS), o Aatlis entrou na v1.2.19 e
+    # all-maps não é mapa: sobra só o fictício.
+    assert c3.mapas_fora_do_projeto(_pagina_rates({})) == ["mapa-futuro"]
     assert c3.mapas_fora_do_projeto("<html></html>") == []
 
 
@@ -253,7 +255,7 @@ def test_coleta_descarta_paginas_ruins(mundo_pequeno):
         blizzard,
         lambda: pausas.append(1),
     )
-    assert novos == ["aatlis"]
+    assert novos == ["aatlis", "mapa-futuro"]  # o mundo pequeno só tem 10 mapas
     assert len(pausas) == len(blizzard.urls) == 2 * (1 + len(MAPAS_TESTE))
     assert any("map=grimsvotn&" in u for u in blizzard.urls)
     assert c3.PAGINA_AGREGADA in coleta["Master"]

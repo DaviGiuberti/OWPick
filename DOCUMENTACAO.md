@@ -13,6 +13,7 @@ OWPick é uma ferramenta desktop para jogadores de **Overwatch** que automatiza 
 - Captura automática da tela de seleção de heróis via hotkey global **configurável** (padrão `TAB+1`; opção 5 do menu captura uma nova combinação em tempo real e persiste em `settings.json`)
 - **Captura da janela do jogo** (multi-monitor / modo janela): localiza a janela do Overwatch via Win32 (`ctypes`/user32) e captura o retângulo do cliente; sem a janela, cai para o monitor primário. **Compatível apenas com resolução 16:9** (sem ultrawide/21:9)
 - Identificação de heróis por template matching com deslizamento vertical (`cv2.matchTemplate`, `TM_CCOEFF_NORMED` — correlação de média zero, robusta a brilho/HDR/highlight), com **limiar de confiança** por slot: slot cujo melhor score fica acima do limiar vira "não identificado" e é excluído das somas de counter/sinergia
+- **5v5 e 6v6 com detecção automática**: o formato é lido na própria captura (geometria da scoreboard) e define os slots, a role de cada um, o tamanho dos retratos e a região do nome do herói do jogador. Ver [`infra/format_detect.py`](#infraformat_detectpy)
 - **Suporte aos bans do modo Competitivo**: identifica os heróis banidos nos 5 slots de ban e os remove automaticamente do ranking (mesmo tratamento dos heróis já presentes no time). Os bans usam um banco de templates dedicado (`assets/heroes/bans/`, ícones 3D oficiais — arte diferente dos retratos do lineup) e matching direto, sem janela deslizante
 - Identificação automática do mapa via OCR (Tesseract embutido) + fuzzy match
 - **Detecção automática da role do jogador no TAB+1**: após a captura, o pipeline lê o **nome do herói que o jogador está usando** (exibido na scoreboard, logo abaixo do retrato) por OCR + fuzzy match contra `HEROES_ROLES` e usa a role desse herói em **todo o pipeline** (recorte do lineup, favoritos e ranking). **Fallback**: se o herói não for identificado com confiança, mantém a role escolhida manualmente (`Roles.txt`) — detecção automática primeiro, role manual como fallback
@@ -58,9 +59,11 @@ OWPick/
 │   │   ├── models.py        # Dataclasses (Hero, Lineup, BanList, CaptureResult, ...)
 │   │   ├── duo.py           # Regra de dupla de DPS por tank inimigo (coluna DUO)
 │   │   ├── scoring.py       # MetaStrength + threat weighting + ranking + presets (ModelWeights)
+│   │   ├── team_format.py   # Formato da partida (5v5/6v6): role de cada slot, slot do jogador
 │   │   └── ports.py         # Protocols (ScreenCapturer, MetaSource, MatrixSource)
 │   ├── infra/               # I/O: captura, matching, OCR, dados, persistência, updater
 │   │   ├── capture.py       # Screen capture (mss/janela do jogo) + recorte em memória
+│   │   ├── format_detect.py # Detecção automática 5v5/6v6 + borda da tabela
 │   │   ├── matching.py      # Template matching (OpenCV TM_CCOEFF_NORMED) + limiar de confiança
 │   │   ├── map_detect.py    # OCR + fuzzy match do mapa (token_set_ratio + aliases por idioma)
 │   │   ├── player_hero.py   # Detecção automática do herói/role do jogador (OCR do nome; reusa o OCR do mapa)
@@ -97,6 +100,8 @@ OWPick/
 │   ├── heroes/              # Templates de imagem dos heróis
 │   │   ├── 720p/dps|sup|tank/   # Retratos do lineup em 720p
 │   │   ├── 2k/dps|sup|tank/     # Retratos do lineup em 2K
+│   │   ├── oculto/              # Silhueta "?" de herói ainda não revelado
+│   │   ├── nomes/               # Imagem dos nomes de 3 letras (D.Va, Mei, Ana)
 │   │   └── bans/                # Ícones 3D oficiais (128px, pasta plana) — banco
 │   │                            # dedicado dos bans; serve todas as resoluções
 │   ├── ocr/                 # Tesseract OCR embutido (tesseract.exe + tessdata/)
@@ -197,10 +202,12 @@ current_map.txt   # Mapa identificado na última captura (fluxo CLI)
 | app | `pipeline.py` | Casos de uso: `run_pipeline()` compõe infra + core → `RankingResult` |
 | core | `core/scoring.py` | MetaStrength + threat weighting + sinergia + coluna DUO → `Recommendation` (puro) |
 | core | `core/duo.py` | Regra de dupla de DPS por tank inimigo: classes, regras e trio → termos da coluna DUO e da ameaça (puro) |
+| core | `core/team_format.py` | Composição do 5v5 e do 6v6: role de cada slot e slot do próprio jogador (puro) |
 | core | `core/heroes.py` | Heróis/mapas embutidos + normalização + `build_matrix_dict` |
 | core | `core/resolution.py` | Escala/interpolação, banco de templates, região do mapa |
 | core | `core/models.py` | Dataclasses de domínio; `Hero.from_name` normaliza na fronteira |
 | infra | `infra/capture.py` | Screen capture via MSS + recorte em memória |
+| infra | `infra/format_detect.py` | Detecção automática do formato (5v5/6v6) e da borda da tabela na captura |
 | infra | `infra/matching.py` | Template matching (OpenCV/NumPy/Pillow) |
 | infra | `infra/map_detect.py` | OCR + fuzzy match do mapa (`token_set_ratio` + aliases por idioma) |
 | infra | `infra/player_hero.py` | Detecção automática do herói/role do jogador (OCR do nome na scoreboard; reusa o OCR do `map_detect`) |
@@ -284,7 +291,8 @@ pipeline.run_pipeline(report, save_debug)
         ↓
 pipeline.analyze(full_img, role)
   - crop_capture(full, role): interpreta data/layouts/ow_hero_select.json —
-        10 slots × 4 variações de perk (pula o slot da role) + 5 slots de ban,
+        detecta o formato (5v5: 10 slots; 6v6: 12) e recorta os slots × variações
+        de perk (pula o slot da role) + 5 slots de ban,
         escalados por scale_and_clamp p/ a resolução atual (tudo em memória)
   - Em PARALELO (ThreadPoolExecutor, 2 workers):
       ├─ matching.match_bans(cap)   → BanList  (MAE direto vs assets/heroes/bans;
@@ -687,7 +695,7 @@ lidos dentro dele. `core` não importa `infra` nem `ui`.
 
 Fonte de verdade dos dados embutidos e da normalização:
 
-- `HEROES_ROLES` (24 DPS, 15 TANK, 16 SUP), `MAPS_DATA` (30 mapas), `SLOTS`, `VALID_ROLES`
+- `HEROES_ROLES` (24 DPS, 15 TANK, 16 SUP), `MAPS_DATA` (31 mapas), `SLOTS`, `VALID_ROLES`
 - `MAP_ALIASES` + `get_map_search_index()`: aliases por idioma (ex.: `"Rota 66"`)
   mapeados de volta ao nome **canônico** (chave do `stats_inputs.csv`) — só entram
   aliases ancorados em token distintivo (evita falso positivo com OCR ruidoso)
@@ -784,9 +792,46 @@ Puro: recebe as regras já lidas por parâmetro.
 |---|---|
 | `find_overwatch_client_rect()` | Localiza a janela do Overwatch via `ctypes`/user32 (`FindWindowW` + `GetClientRect`/`ClientToScreen`); `None` se ausente/minimizada |
 | `grab_screen()` | Captura o retângulo do cliente do jogo (multi-monitor/modo janela) ou **cai para o monitor primário**; avisa se o aspecto não for ~16:9 |
-| `crop_capture(img, role)` | **Interpreta o layout versionado** (`data/layouts/ow_hero_select.json`): 10 slots × 4 variações de perk (com `vertical_buffer`; pula o slot da role do jogador) + 5 slots de ban (recorte exato, sem buffer) — tudo **em memória** |
+| `crop_capture(img, role)` | **Interpreta o layout versionado** (`data/layouts/ow_hero_select.json`): detecta o formato e recorta os slots dele (10 no 5v5, 12 no 6v6) × variações de perk (4; no 6v6, mais a `medido`), com `vertical_buffer` e sem o slot da role do jogador, + 5 slots de ban (recorte exato, sem buffer) — tudo **em memória** |
 | `capture()` | `grab_screen` + `crop_capture` → `CaptureResult` |
 | `save_debug_artifacts(cap)` | Grava os PNGs em `cache/print/` (apenas `--debug` ou fluxo CLI) |
+
+#### `infra/format_detect.py`
+
+Decide se a captura é **5v5 ou 6v6** (`detect(full_img) -> TeamFormat`), sem
+configuração do usuário. No 6v6 a scoreboard tem outra geometria (base 720p):
+
+| | 5v5 | 6v6 |
+|---|---|---|
+| Ordem dos slots | 1 tank, 2 DPS, 2 suportes | 2 tanks, 2 DPS, 2 suportes |
+| Passo entre linhas / retrato | 44 px | 37,5 px (× 0,852) |
+| Topo do primeiro aliado / inimigo | 125 / 396 | 122,5 / 391 |
+| Retrato sem perk (borda esquerda) | 230 | 268 |
+| Slot do jogador (TANK / DPS / SUP) | ally1 / ally2 / ally4 | ally1 / ally3 / ally5 |
+| Região do nome do herói do jogador | 789, 238, 130×39 | 749, 242, 130×32 |
+
+Os bans e o nome do mapa ficam no mesmo lugar nos dois.
+
+**Como decide**: compara a cor mediana de três faixas horizontais (seção
+`format_detection` do layout): o *vão* entre os times (384–388), a *linha* inimiga
+(398–401) e a *sonda* (392,5–394,5), que já é tabela no 6v6 e ainda é vão no 5v5. Se
+a sonda se parece com a linha, é 6v6. A comparação é da captura contra ela mesma,
+então não depende das cores de time (daltonismo). Nas 9 capturas 5v5 e nos quadros
+6v6 do replay, a sonda fica a 0–9 (soma das diferenças RGB) do lado certo e a
+107–212 do outro. Sem contraste entre vão e linha (não é a scoreboard, ou o TAB ainda
+está abrindo ou fechando), vale **5v5**.
+
+`table_left` mede a borda esquerda da tabela no cabeçalho claro. A tabela é
+centralizada e alarga quando aparecem colunas de perk, então os retratos andam para a
+esquerda. No 5v5 as quatro posições foram medidas em captura. No 6v6 só a posição sem
+perk foi medida; as outras três são as do 5v5 × 0,852. Por isso o 6v6 tem uma
+**quinta variação** (`medido`), com a borda lida na própria captura.
+
+> **O que ainda não tem captura real**: retratos inimigos revelados e a tabela com
+> perks no 6v6. O replay de calibração (18/12/2026) é de antes de a partida começar.
+> `tests/test_team_format.py` cobre os dois casos com montagens. A **Fila Aberta 6v6**
+> com outra composição (ex.: 3 DPS e 1 tank) também não é suportada: a role de cada
+> slot é fixa em 2-2-2.
 
 #### `infra/matching.py`
 
@@ -809,6 +854,17 @@ Os dois limiares aceitam override via `settings.json`.
 4. Melhor variação de perk = menor score médio
 5. Slot com score acima do limiar → **não identificado** (`confident=False`),
    **excluído** do lineup (fora das somas de counter/sinergia) e reportado na saída
+
+6. **Silhueta "?"** (herói ainda não revelado): o slot é comparado também com
+   `assets/heroes/oculto/silhueta.png`; se ela casar melhor que qualquer herói, o slot
+   sai como `hidden` e fica fora do lineup. Nenhum limiar resolveria: a silhueta marca
+   0,35–0,45 contra Moira, Soldier: 76 e D.Mon, a mesma faixa de matches legítimos.
+   Antes disso, um TAB+1 antes de a partida começar dava um time inimigo inteiro de
+   heróis fantasmas, também no 5v5.
+
+No 6v6 o retrato é menor: `cap.portrait_scale` (0,852) entra na escala dos templates e
+na escolha do banco (em 1080p o 6v6 usa o banco 720p), e `cap.team_format` diz a role
+de cada slot.
 
 **Bans** (`match_bans(cap)`): matching **direto** (sem janela deslizante) contra o
 banco dedicado `assets/heroes/bans/` (ícones 3D oficiais, 128px, pasta plana):
@@ -834,6 +890,14 @@ o MAE; melhor MAE acima do limiar = slot **vazio**. Validação em captura real 
    aliases por idioma; devolve sempre o nome **canônico**
 5. `MIN_CONFIDENCE = 30.0` (override no settings): abaixo disso → `UNKNOWN`
    (MetaStrength neutro, ranking continua)
+
+> **Mapa que falta em `MAPS_DATA` não vira `UNKNOWN`.** Com o limiar em 30, um nome
+> fora da lista costuma casar com um mapa parecido: antes da v1.2.19, `"AATLIS"`
+> virava **Ilios** com score 54,5 (e `"ATLIS"`, 60), e o ranking usava o meta do
+> Ilios. Por isso um mapa novo do jogo deve entrar em `MAPS_DATA` logo (o
+> `coletar_stats3` avisa quando o filtro da Blizzard tem um mapa que o projeto não
+> tem). Ao adicionar o Aatlis, nenhuma de 2.248 variantes ruidosas dos outros
+> nomes e aliases passou a casar com ele.
 
 `executar()` é o fluxo CLI (lê `cache/print/full.png`, grava `current_map.txt`).
 
@@ -869,6 +933,23 @@ no lugar da manual.
 4. `MIN_CONFIDENCE = 60.0` (score do fuzzy): nenhuma tentativa acima do seu limiar
    → `None` (o pipeline usa a role manual como **fallback**). A role sai de
    `Hero.from_name(nome).role` (`HEROES_ROLES`)
+
+**Nomes de três letras: D.Va, Mei e Ana (v1.2.20)**. Neles cada letra errada custa um
+terço do score, e o OCR falhava em parte das resoluções: a D.Va em 5 e a Mei em 2 das
+combinações de captura × largura medidas, contra zero nos nomes maiores. É um **caso
+especial** de propósito: como a scoreboard escreve o nome sempre na mesma fonte, tamanho
+e cor, `match_short_name` compara a **imagem** do recorte com os modelos de
+`assets/heroes/nomes/` (`TM_CCOEFF_NORMED`) **antes** do OCR. Se um casar, o OCR nem roda.
+
+- **Limiar** `SHORT_NAME_MIN_SCORE = 0,87`. De 720p a 4K, o nome certo marca de 0,914
+  para cima; os outros nomes em captura real, no máximo 0,794 (Sierra contra Ana); o
+  pior nome montado com letras reais, 0,831 (Anran contra Ana).
+- **Margem vazia de 12 px** (em 2K) dos dois lados do modelo: impede que um pedaço de
+  nome maior case ("RRA" de SIERRA, "ANR" de ANRAN).
+- **Ana**: não há captura real dela como jogador. O modelo foi montado com o "A" e o "N"
+  do "HANZO" de `2k/full1.png`. Ao conseguir uma captura, vale trocar o modelo pelo
+  recorte real e adicioná-la a `NOMES_CURTOS` em `tests/test_player_hero.py`.
+- Modelo ausente ou abaixo do limiar: segue para o OCR, como antes.
 
 **A cascata de leituras (`_OCR_RECIPES`, v1.2.15)**: cada tentativa é um trio
 `(pré-processo, psm, limiar)` e a execução **para na primeira** que devolve um
@@ -983,8 +1064,8 @@ Leitura/cache dos dados do modelo (tudo `lru_cache`):
 #### `infra/validation.py`
 
 Validação dos dados na carga com **aviso claro do que falta**: `validate_matrix`
-(linhas E colunas ≡ `HEROES_ROLES` — pega órfãos/typos), `validate_stats` (30
-mapas × roles), `validate_templates` (retratos 720p/2k + ícone de ban para todo
+(linhas E colunas ≡ `HEROES_ROLES` — pega órfãos/typos), `validate_stats` (todos
+os mapas × roles), `validate_templates` (retratos 720p/2k + ícone de ban para todo
 herói), `validate_duo_rules` (regras de dupla: cada eixo cobre os DPS sem herói em
 duas classes, Flanker dentro do Médio, cada tank em exatamente uma regra, pares e
 trios só com classes, suportes e tanks válidos), `validate_all` + `report_problems`.
@@ -1187,7 +1268,7 @@ injetável para testes.
 > de dupla definidas pelo autor (**Médio**, **Flex** e **flanker**, as mesmas do
 > Genji), `Y(Mercy, Hudson) = −2`, counters contra todos e sinergias contra Tanks e
 > Suportes por pesquisa (ver [Tabela do Hudson](#tabela-do-hudson-pesquisa-v1219)),
-> templates do lineup tirados de um replay em 2K, ícone de ban e stats nos 30 mapas.
+> templates do lineup tirados de um replay em 2K, ícone de ban e stats nos 31 mapas.
 > Como não há patch anterior dele, as stats vêm do alto rank do patch atual e da
 > âncora de todos os ranks (ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano)).
 
@@ -1266,7 +1347,9 @@ vale 0:
 | **Enemy Threat**, jogando de **Suporte ou Tank** | exatamente **2 DPS aliados** (a dupla já formada) e **1 tank inimigo** | o `raw` do tank recebe `−λ·D(e)`, onde `D(e)` é o valor da dupla aliada, mais +2 do trio se a Zenyatta é aliada |
 
 Fora disso a regra vale **0**: Fila Aberta (ALL), DPS aliado ou tank inimigo não
-identificado, 2+ DPS aliados no ranking, 2+ tanks inimigos. Jogando de DPS a
+identificado, 2+ DPS aliados no ranking, 2+ tanks inimigos. No **6v6** são sempre 2
+tanks inimigos, então a coluna `DUO` aparece zerada (decisão do autor, 18/12/2026:
+a regra é só do 5v5). Jogando de DPS a
 ameaça não muda, porque a dupla depende do candidato e o `w_e` é um número por
 inimigo, calculado antes dos candidatos.
 
@@ -1677,12 +1760,14 @@ passar por cima das categorias**:
 (`|rating| < 3.0 → 0`, `< 11.5 → ±1`, `≥ 11.5 → ±2`). Guias só moveriam um valor
 com ≥ 2 fontes independentes contra o rating: nenhum par chegou lá (Cassidy e
 Doomfist, games.gg; Zenyatta, Ana e Widowmaker, dexerto — uma fonte cada), então
-**nenhum ajuste**.
+nenhum guia moveu um valor. O único ajuste é da **Domina**: rating +2.6 (ela fica
+com 65% das kills trocadas; 623 jogadores), abaixo do limiar, mas **+1 por decisão
+do autor**.
 
 | Quem countera o Hudson (`C(X, Hudson)`) | Valor |
 |---|---|
-| Symmetra, Brigitte, Shion, Moira (+6.5 / +6.0 / +4.5 / +4.5), D.Mon, Sombra, Junkrat, Kiriko, Reinhardt (+3.0, no limiar) | **+1** |
-| Os outros 35 (inclusive Anran, Wuyang, Lifeweaver −2.7, Cassidy, Doomfist, Zenyatta, Ana, Widowmaker) | 0 |
+| Symmetra, Brigitte, Shion, Moira (+6.5 / +6.0 / +4.5 / +4.5), D.Mon, Sombra, Junkrat, Kiriko, Reinhardt (+3.0, no limiar), Domina (+2.6, decisão do autor) | **+1** |
+| Os outros 34 (inclusive Anran, Wuyang, Lifeweaver −2.7, Cassidy, Doomfist, Zenyatta, Ana, Widowmaker) | 0 |
 | D.Va (−3.1, logo acima do limiar), Zarya, Soldier: 76, Jetpack Cat, Mercy, Mauga, Echo, Hazard, Doctrine (−9.8) | −1 (o Hudson leva vantagem) |
 | Wrecking Ball (−16.2) | **−2** |
 
@@ -1734,8 +1819,8 @@ patch"). Até um patch de correção de bugs zera a janela: em 12/12/2026 ela ti
 ~1,5 dia (patch de 11/12). Não existe série histórica pública por mapa em
 Mestre/GM (a Wayback Machine tem um snapshot por mapa, e o counterwatch tem ~200
 partidas do Hudson em Mestre). Em GM, **por mapa**, a amostra de começo de patch é
-minúscula: a coleta crua de 12/12 tinha 204 winrates de **0%** e 108 de **100%**,
-com desvio-padrão do winrate por role de 27–29 pp. Usado cru, o ruído decide o
+minúscula: a coleta crua de 12/12 tinha 213 winrates de **0%** e 122 de **100%**,
+com desvio-padrão do winrate por role de 28–30 pp. Usado cru, o ruído decide o
 MetaStrength.
 
 **O modelo.** O winrate do herói h no mapa m, em Mestre + GM, é
@@ -1758,10 +1843,13 @@ Todas as variâncias saem dos próprios dados, por máxima verossimilhança:
   pela identidade `pickrate_todos-os-mapas = Σ s · pickrate_mapa` (NNLS — no tier
   All ela fecha com erro de 0,02 pp de pickrate). O número de partidas cresce
   linearmente com `s`; γ < 1 é o achado empírico de que herói de pickrate baixa
-  aparece em mais partidas do que o tempo de jogo dele sugere (γ = 0,75 teve a
-  melhor verossimilhança e a calibração por faixa de pickrate fica entre 1,00 e
-  1,19). Em Mestre e GM as fatias são muito desiguais (Control 6–9%, Hollywood e
-  Junkertown 0,1–0,4% em GM).
+  aparece em mais partidas do que o tempo de jogo dele sugere (γ sai de uma grade
+  0,5–1,0 por verossimilhança: hoje 0,625, com 0,75 a 2,8 pontos; o z² médio por
+  faixa de pickrate fica em 0,86–1,24 no Mestre e 0,68–1,15 no GM, sendo 1 o
+  calibrado). Em Mestre e GM as fatias são muito desiguais (em GM: Control
+  6,1–8,9%; Havana, Numbani e Circuit Royal 0,6–0,7%). A identidade só fecha com
+  **todos** os mapas do filtro: enquanto o Aatlis faltava, a fatia dele era
+  absorvida pelos outros.
 - **Desvios verdadeiros** (τ_W², τ² do mapa): componentes de variância, com pisos
   `TAU_HEROI_MIN = 0,5 pp` e `TAU_MAPA_MIN = 1,0 pp` (no começo de patch o τ do
   mapa no alto rank não é identificável: a verossimilhança aponta 0).
@@ -1783,29 +1871,31 @@ renormalização para somar 100% por vaga em cada role e mapa (100 / 200 / 200).
 
 | Checagem | Resultado |
 |---|---|
-| Ruído de Mestre × GM (agregado, Americas) | z² médio 0,90: a diferença é só ruído — juntar os dois tiers é legítimo |
-| Américas × Europa (Mestre / GM) | z² médio 0,91 / 0,97: hoje a diferença é só ruído (deriva estimada ≤ piso) |
-| Américas × Ásia | z² 1,3–1,6, desvio extra 1,4–2,8 pp: a Ásia joga diferente e é rebaixada sozinha |
+| Ruído de Mestre × GM (agregado, Americas) | z² médio 0,96: a diferença é só ruído — juntar os dois tiers é legítimo |
+| Américas × Europa (Mestre / GM) | z² médio 0,92 / 1,01: hoje a diferença é só ruído (deriva estimada ≤ piso) |
+| Américas × Ásia | z² 1,26–1,66, desvio extra 1,2–3,3 pp: a Ásia joga diferente e é rebaixada sozinha |
 | β (efeito de mapa de todos os ranks → alto rank) | 1,0–1,2: o efeito de mapa de todos os ranks transfere |
-| Pickrate por mapa | desvio próprio do alto rank ≈ 9% relativo (tirá-lo custa 17 pontos de log-verossimilhança); peso mediano do dado por mapa 6,5% |
+| Pickrate por mapa | desvio próprio do alto rank ≈ 7% relativo (tirá-lo custa 10 pontos de log-verossimilhança); peso mediano do dado por mapa 4,1% |
 
 **Resultado da v1.2.19** (o diagnóstico que o `coletar_stats3` imprime):
 
 | Fonte | Peso médio |
 |---|---|
-| Nível do herói: todos os ranks (âncora) / Mestre+GM atual / Europa+Ásia / Season 5 | 41,8% / 24,5% / 31,1% / 2,5% |
-| Efeito do mapa: todos os ranks (prior) / outras regiões / Season 5 | 97,7% / 1,5% / 0,7% |
+| Nível do herói: todos os ranks (âncora) / Mestre+GM atual / Europa+Ásia / Season 5 | 38,8% / 26,2% / 32,2% / 2,9% |
+| Efeito do mapa: todos os ranks (prior) / outras regiões / Season 5 | 97,8% / 1,5% / 0,7% |
 | Dado **por mapa** de Mestre+GM do patch atual | 1,8% |
 
-Ruído: Mestre K = 21,3, GM K = 46,0 (GM tem ~metade da amostra relativa do
-Mestre). Season 5 (51 dias, variância ×3,53): deriva do herói 2,73 pp. Europa:
-deriva no piso (0,5 pp), peso 26,2% no herói. Ásia: deriva 3,14 pp no herói e
-7,14 pp no mapa, peso 4,9%. Incerteza mediana do winrate: **±1,35 pp**. O desvio do
-winrate por role ficou em 3,0–4,1 pp (o tier All tem 3,0–4,1), contra 27–29 pp do GM
-cru e 9–11 pp da Season 5 crua; o MetaStrength resultante tem correlação 0,88–0,92
-com o de todos os ranks (o alto rank reordena parte do ranking). Exemplos: Hanzo em Circuit Royal (GM cru 0%) → 52,8%;
-Moira em Circuit Royal (GM cru 0%) → 50,7%; Widowmaker em Junkertown (GM sem
-dado; Season 5 67,1%) → 52,4%.
+Ruído (γ = 0,625): Mestre K = 16,6, GM K = 35,8 (GM tem ~metade da amostra
+relativa do Mestre). Season 5 (51 dias, variância ×3,53): deriva do herói 2,64 pp,
+peso 2,9%. Europa: deriva no piso (0,5 pp), peso 27,4% no herói. Ásia: deriva
+3,36 pp no herói e 4,57 pp no mapa, peso 4,7%. Incerteza mediana do winrate:
+**±1,37 pp**; winrates de 34,5% a 60,9%. O desvio do winrate por role ficou em
+3,2–4,3 pp (o tier All cru tem 3,1–4,2), contra 28–30 pp do GM cru e 9–11 pp da
+Season 5 crua; o MetaStrength resultante tem correlação 0,86–0,93 (mediana 0,90)
+com o de todos os ranks, mapa a mapa (o alto rank reordena parte do ranking).
+Exemplos: Hanzo em Circuit Royal (GM cru 0%) → 53,0%; Moira em Circuit Royal (GM
+cru 0%) → 50,7%; Widowmaker em Junkertown (GM sem dado; Season 5 67,1%) → 52,6%;
+Hanzo no Aatlis (GM cru 26,7%, Mestre 9,9%) → 42,8%.
 
 > **O peso migra sozinho.** No começo de um patch quase tudo vem da âncora de todos
 > os ranks e do agregado do alto rank. À medida que a amostra cresce, o ruído
@@ -1815,7 +1905,7 @@ dado; Season 5 67,1%) → 52,4%.
 
 **Como publicar** (autor):
 
-    python tools/coletar_stats3.py            # ~12 min: 3 regiões, ~217 páginas
+    python tools/coletar_stats3.py            # ~12 min: 3 regiões, ~224 páginas
     # confira o diagnóstico impresso; depois commite data/stats_inputs.csv E data/stats_history/
 
 - O início do patch vem da página de patch notes (âncora `patch-AAAA-MM-DD`);
@@ -1823,13 +1913,16 @@ dado; Season 5 67,1%) → 52,4%.
 - Se a região-alvo vier incompleta (rede, layout), **nada** é gravado (código 1); uma
   região auxiliar ruim é só descartada. Página idêntica ao agregado (slug que a
   Blizzard não reconhece) é descartada com aviso, e mapas do filtro da Blizzard que
-  o projeto não tem são listados (hoje: **Aatlis**, Flashpoint).
+  o projeto não tem são listados — foi assim que o **Aatlis** apareceu (adicionado
+  na v1.2.19; hoje a lista vem vazia).
 - `--sem-coleta` reestima a partir de `data/stats_history/` sem rede (resultado
   idêntico byte a byte).
 - `data/stats_history/` **não** entra no executável. A coleta da Season 5
   (`2026-10-13_Americas.json`) foi reconstruída do CSV da v1.2.18 (só GM; o início
   do patch é aproximado; as linhas do Grímsvötn daquele CSV eram o agregado, então
-  viraram o "todos os mapas" dela).
+  viraram o "todos os mapas" dela). Ela não tem o Aatlis: mapa ausente numa fonte
+  antiga só não contribui (fica NaN). Nas coletas de 11/12 a página do Aatlis foi
+  baixada à parte no mesmo dia (campo `nota` do JSON).
 
 Testes: `tests/test_stats_bayes.py` (mundo sintético gerado pelo próprio modelo:
 encolhimento erra ~4× menos que o GM cru, recupera K, recência, região, robustez,
@@ -1837,7 +1930,7 @@ pickrate somando 100% por vaga) e `tests/test_coletar_stats3.py` (servidor falso
 da Blizzard, sem rede: patch notes, descarte de páginas ruins, histórico, pipeline
 completo, e os invariantes do CSV e do histórico publicados).
 
-### Mapas Suportados (30 total)
+### Mapas Suportados (31 total)
 
 | Modo | Mapas |
 |---|---|
@@ -1845,7 +1938,17 @@ completo, e os invariantes do CSV e do histórico publicados).
 | **Escort** (9) | Circuit Royal, Dorado, Havana, Junkertown, Rialto, Route 66, Shambali Monastery, Watchpoint: Gibraltar, Watchpoint: Grímsvötn |
 | **Hybrid** (8) | Blizzard World, Eichenwalde, Hollywood, King's Row, Midtown, Neon Junction, Numbani, Paraíso |
 | **Push** (4) | Colosseo, Esperança, New Queen Street, Runasapi |
-| **Flashpoint** (2) | New Junk City, Suravasa |
+| **Flashpoint** (3) | Aatlis, New Junk City, Suravasa |
+
+**Adicionar um mapa** (como o Aatlis na v1.2.19): uma tupla
+`(nome canônico, slug da Blizzard, modo)` em `MAPS_DATA`. Um alias em `MAP_ALIASES`
+só é necessário se o nome mudar no idioma do jogo (o Aatlis tem o mesmo nome em
+PT-BR). Se o slug do site for diferente do slug do projeto, ele vai em
+`BLIZZARD_SLUGS` do `coletar_stats2`, porque um slug desconhecido cai em silêncio
+no agregado. Depois disso, regenere o `stats_inputs.csv` pelo `coletar_stats3`.
+Um mapa sem linhas no CSV recebe MetaStrength neutro. Isso inclui o override de
+stats em `%APPDATA%` de quem baixou pela opção 4 antes do mapa existir: ele só
+se corrige ao usar a opção 4 de novo.
 
 ### Templates de Imagem
 
@@ -1886,6 +1989,10 @@ Convenções do banco de lineup (conferidas pelos testes):
 - **Um herói por role.** O matching compara cada slot só com a pasta da role do
   slot (`FILE_TO_CATEGORY`), então o template precisa estar na pasta da role
   **atual** do herói.
+
+A pasta `assets/heroes/oculto/` guarda a **silhueta "?"** (mediana de 30 recortes de um
+replay 6v6 em 2K). Não é um herói: entra no matching só para rejeitar slots ainda não
+revelados.
 
 Os templates dos **bans** ficam em `assets/heroes/bans/` (pasta plana, sem divisão por role ou resolução): um `.png` de 128×128 por herói com o **ícone 3D oficial** — a mesma arte exibida nos slots de ban da UI, que é diferente do retrato ilustrado do lineup. Os nomes de arquivo seguem a mesma convenção dos bancos existentes (`DVa.png`, `Soldier 76.png`, `Lúcio.png`, ...).
 
@@ -2165,7 +2272,7 @@ A ordem abaixo é a que a v1.2.14 (D.Mon) seguiu.
    [Classes de DPS e regras por tank](#classes-de-dps-e-regras-por-tank-coluna-duo).
    Suporte novo não entra aqui, a menos que vire suporte de um trio.
 6. **Stats**: rode `python tools/coletar_stats3.py` para regenerar
-   `data/stats_inputs.csv` com o herói novo nos 30 mapas e commite junto
+   `data/stats_inputs.csv` com o herói novo em todos os mapas e commite junto
    `data/stats_history/` (ver [Stats de meta](#stats-de-meta-mestre--gm-estimador-bayesiano)).
    Herói novo não tem patch anterior: o valor vem do alto rank do patch atual e
    da âncora de todos os ranks, e nenhuma célula sai vazia. Só os scrapers crus

@@ -17,7 +17,8 @@ from PIL import Image
 from owpick import paths
 from owpick.core import resolution
 from owpick.core.models import CaptureResult
-from owpick.infra import datasource, storage
+from owpick.core.team_format import FORMAT_5V5, TeamFormat
+from owpick.infra import datasource, format_detect, storage
 from owpick.log import get_logger
 
 log = get_logger("capture")
@@ -38,21 +39,20 @@ _FALLBACK_BASE = (1280, 720)
 
 DEBUG_SUBDIR = "print"  # subpasta dos artefatos de debug dentro do cache
 
+# Variação de perk extra do 6v6: em vez de uma coordenada fixa, usa a borda da
+# tabela medida na própria captura (format_detect.table_left).
+MEASURED_PERK = "medido"
+
 
 def debug_dir() -> str:
     """Destino dos artefatos de debug: %LOCALAPPDATA%\\OWPick\\cache\\print."""
     return paths.cache_file(DEBUG_SUBDIR)
 
 
-def _skip_files_for_role(role: str | None) -> set[str]:
+def _skip_files_for_role(role: str | None, fmt: TeamFormat = FORMAT_5V5) -> set[str]:
     """Slot do PRÓPRIO jogador, que não deve entrar na lista de aliados."""
-    if role == "DPS":
-        return {"ally2.png"}
-    if role == "SUP":
-        return {"ally4.png"}
-    if role in ("TANK", "ALL"):
-        return {"ally1.png"}
-    return set()
+    slot = fmt.player_slot(role)
+    return {slot} if slot else set()
 
 
 def find_overwatch_client_rect() -> dict[str, int] | None:
@@ -136,6 +136,10 @@ def crop_capture(
     A geometria vem do layout versionado (data/layouts/ow_hero_select.json);
     `layout` pode ser injetado nos testes. A escala é linear a partir da
     resolução-base do layout (mesma matemática da região do mapa).
+
+    O formato da partida (5v5/6v6) é detectado na própria imagem: cada um tem os
+    seus slots e o seu tamanho de retrato. No 6v6 entra uma variação de perk a
+    mais, com a borda esquerda MEDIDA na captura (ver format_detect.table_left).
     """
     if layout is None:
         layout = datasource.load_layout()
@@ -147,15 +151,24 @@ def crop_capture(
     full_w, full_h = full_img.size
     scale_x = full_w / base_w
     scale_y = full_h / base_h
-    skip_files = _skip_files_for_role(role)
+    fmt = format_detect.detect(full_img, layout)
+    skip_files = _skip_files_for_role(role, fmt)
 
-    lineup = layout.get("lineup", {})
+    base_lineup = layout.get("lineup", {})
+    lineup = layout.get("formats", {}).get(fmt.name, {}).get("lineup", base_lineup)
     buffer = lineup.get("vertical_buffer", 0)
     portrait = lineup.get("portrait", {})
     p_w = portrait.get("width", 44)
     p_h = portrait.get("height", 44)
     slots = lineup.get("slots", [])
-    perks = lineup.get("perks", [])
+    perks = list(lineup.get("perks", []))
+    # Retrato do formato em relação ao do 5v5: é a escala dos templates.
+    portrait_scale = p_w / base_lineup.get("portrait", {}).get("width", p_w)
+
+    offset = lineup.get("portrait_offset")
+    table_left = format_detect.table_left(full_img, layout) if offset is not None else None
+    if table_left is not None:
+        perks.append({"name": MEASURED_PERK, "left": table_left + offset})
 
     portraits: dict[str, dict[str, Image.Image]] = {}
     for perk in perks:
@@ -189,7 +202,14 @@ def crop_capture(
         )
         bans[b["name"]] = full_img.crop(box)
 
-    return CaptureResult(full=full_img, resolution=(full_w, full_h), portraits=portraits, bans=bans)
+    return CaptureResult(
+        full=full_img,
+        resolution=(full_w, full_h),
+        portraits=portraits,
+        bans=bans,
+        team_format=fmt,
+        portrait_scale=portrait_scale,
+    )
 
 
 def capture() -> CaptureResult:

@@ -23,13 +23,15 @@ from PIL import Image
 from owpick import settings
 from owpick.core import resolution
 from owpick.core.models import BanList, CaptureResult, Hero, Lineup, MatchResult
+from owpick.core.team_format import FORMAT_5V5
+from owpick.infra import capture
 from owpick.infra.resources import resource_path
 from owpick.log import get_logger
 
 log = get_logger("matching")
 
 templates_base_dir = Path(resource_path(os.path.join("assets", "heroes")))
-perks_names = ["0perk", "1perk", "2perk", "bug"]
+perks_names = ["0perk", "1perk", "2perk", "bug", "medido"]
 
 
 def watch_dir() -> Path:
@@ -60,18 +62,17 @@ BASE_WINDOW_HEIGHT = 42  # altura da janela/template em 720p
 # rejeitar por margem geraria falso-negativo.
 LINEUP_MATCH_MAX_SCORE = 0.70
 
-FILE_TO_CATEGORY = {
-    "ally1.png": "tank",
-    "enemy1.png": "tank",
-    "ally2.png": "dps",
-    "ally3.png": "dps",
-    "enemy2.png": "dps",
-    "enemy3.png": "dps",
-    "ally4.png": "sup",
-    "ally5.png": "sup",
-    "enemy4.png": "sup",
-    "enemy5.png": "sup",
-}
+# Role de cada slot no 5v5. No 6v6 a composição é outra: o matching usa a do
+# formato detectado na captura (cap.team_format).
+FILE_TO_CATEGORY = FORMAT_5V5.slot_categories()
+
+# Silhueta "?" que o jogo mostra no lugar do retrato enquanto o jogador não
+# revelou/escolheu o herói. Ela correlaciona com retratos reais (D.Mon 0.45,
+# Soldier: 76 0.37, Moira 0.35), abaixo do LINEUP_MATCH_MAX_SCORE e no mesmo nível
+# de matches legítimos — nenhum limiar a separa. Por isso ela é um template à
+# parte: slot que se parece mais com a silhueta do que com qualquer herói é
+# herói ainda não revelado.
+HIDDEN_TEMPLATES_DIR_NAME = "oculto"  # subpasta de assets/heroes/
 
 # --- Bans do competitivo -----------------------------------------------------
 # Os ícones de ban usam uma ARTE DIFERENTE dos retratos do TAB+1: são os ícones
@@ -249,14 +250,21 @@ def _best_against_templates(img_arr, templates):
 # Lineup — matching EM MEMÓRIA sobre um CaptureResult
 # ---------------------------------------------------------------------------
 def _match_slots(
-    crops: dict[str, Image.Image], templates_by_category, crop_size, window_height
+    crops: dict[str, Image.Image],
+    templates_by_category,
+    crop_size,
+    window_height,
+    slot_categories: dict[str, str] | None = None,
 ) -> list[tuple[str, str | None, float]]:
     """Roda o matching de uma variação de perk. Slots em ordem explícita por
-    nome (ally1..ally5, enemy1..enemy5) — a posição define aliado/inimigo."""
+    nome (ally1.., enemy1..) — a posição define aliado/inimigo e, pelo formato da
+    partida (`slot_categories`, 5v5 se ausente), a role."""
+    if slot_categories is None:
+        slot_categories = FILE_TO_CATEGORY
     crop_w = crop_size[0]
     results = []
     for slot_name in sorted(crops):
-        category = FILE_TO_CATEGORY.get(slot_name)
+        category = slot_categories.get(slot_name)
         if category is None:
             continue
         templates = templates_by_category.get(category, [])
@@ -271,11 +279,17 @@ def _match_slots(
 
 
 def lineup_templates_for(cap: CaptureResult):
-    """Banco/dimensões de templates do lineup para a resolução da captura."""
-    scale = resolution.resolution_scale(cap.width)
+    """Banco/dimensões de templates do lineup para o retrato da captura.
+
+    O tamanho do retrato depende da resolução E do formato (no 6v6 ele é ~15%
+    menor), então os dois entram na escala e na escolha do banco.
+    """
+    scale = resolution.resolution_scale(cap.width) * cap.portrait_scale
     crop_size, window_height = compute_dims(scale)
     template_size = (crop_size[0], window_height)
-    res_folder = resolution.template_bank_for_resolution(cap.width, resolution.BASE_PORTRAIT_PX)
+    res_folder = resolution.template_bank_for_resolution(
+        cap.width, resolution.BASE_PORTRAIT_PX * cap.portrait_scale
+    )
     log.debug(
         "resolução %dx%d escala %.4f banco=%s template_size=%s",
         cap.width,
@@ -288,6 +302,12 @@ def lineup_templates_for(cap: CaptureResult):
     return templates_by_category, crop_size, window_height
 
 
+@lru_cache(maxsize=1)
+def load_hidden_templates(templates_dir: Path, template_size) -> list:
+    """Silhueta(s) de herói não revelado, no tamanho dos templates do lineup."""
+    return load_templates_from_category(templates_dir, HIDDEN_TEMPLATES_DIR_NAME, template_size)
+
+
 def match_lineup(cap: CaptureResult) -> tuple[Lineup, dict[str, MatchResult]]:
     """
     Identifica os heróis do lineup a partir dos recortes em memória.
@@ -297,12 +317,16 @@ def match_lineup(cap: CaptureResult) -> tuple[Lineup, dict[str, MatchResult]]:
     MatchResult por slot.
     """
     templates_by_category, crop_size, window_height = lineup_templates_for(cap)
+    hidden_templates = load_hidden_templates(templates_base_dir, (crop_size[0], window_height))
+    slot_categories = cap.team_format.slot_categories()
 
     best_results: list[tuple[str, str | None, float]] = []
     best_avg = math.inf
     best_perk = None
     for perk_name, crops in cap.portraits.items():
-        results = _match_slots(crops, templates_by_category, crop_size, window_height)
+        results = _match_slots(
+            crops, templates_by_category, crop_size, window_height, slot_categories
+        )
         if not results:
             continue
         avg = float(np.mean([r[2] for r in results]))
@@ -320,6 +344,19 @@ def match_lineup(cap: CaptureResult) -> tuple[Lineup, dict[str, MatchResult]]:
     lineup = Lineup()
     slot_results: dict[str, MatchResult] = {}
     for slot_name, matched_name, score in best_results:
+        # Herói ainda não revelado: a silhueta "?" casa melhor que qualquer herói.
+        _name, hidden_score = find_best_match_sliding(
+            to_gray_array(cap.portraits[best_perk][slot_name]),
+            hidden_templates,
+            window_height,
+            crop_size[0],
+        )
+        if hidden_score < score:
+            log.debug("%s: silhueta (score=%.4f)", slot_name, hidden_score)
+            slot_results[slot_name] = MatchResult(
+                hero=None, score=hidden_score, confident=False, hidden=True
+            )
+            continue
         # Limiar de confiança: um score acima de LINEUP_MATCH_MAX_SCORE indica que
         # o melhor template ainda está longe do recorte (slot sem retrato / lixo).
         # Nesse caso o slot é NÃO identificado e não entra no lineup — assim é
@@ -438,14 +475,19 @@ def load_capture_from_dir(watch: Path | None = None) -> CaptureResult | None:
         print(f"AVISO: falha ao ler {full_path}: {e}")
         return None
 
+    # O formato vem da imagem, não dos arquivos: a pasta pode ter sobras (ally6,
+    # enemy6) de uma captura 6v6 anterior. Só os slots do formato atual entram.
+    reference = capture.crop_capture(full, role=None)
+    slot_categories = reference.team_format.slot_categories()
+
     portraits: dict[str, dict[str, Image.Image]] = {}
     for perk in perks_names:
         perk_dir = watch / perk
-        if not perk_dir.is_dir():
+        if perk not in reference.portraits or not perk_dir.is_dir():
             continue
         crops: dict[str, Image.Image] = {}
         for p in sorted(perk_dir.iterdir(), key=lambda x: x.name):
-            if p.name in FILE_TO_CATEGORY:
+            if p.name in slot_categories:
                 try:
                     with Image.open(p) as img:
                         crops[p.name] = img.convert("RGB")
@@ -466,7 +508,14 @@ def load_capture_from_dir(watch: Path | None = None) -> CaptureResult | None:
                 except Exception as e:  # noqa: BLE001
                     print(f"  ban{i}: falha ao abrir ({e}) -> pulando")
 
-    return CaptureResult(full=full, resolution=full.size, portraits=portraits, bans=bans)
+    return CaptureResult(
+        full=full,
+        resolution=full.size,
+        portraits=portraits,
+        bans=bans,
+        team_format=reference.team_format,
+        portrait_scale=reference.portrait_scale,
+    )
 
 
 def executar():

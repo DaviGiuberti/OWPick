@@ -37,6 +37,46 @@
   "player_hero": {
     "name_region": { "left": 789, "top": 238, "width": 130, "height": 39 }
   },
+  "format_detection": {
+    "description": "Faixas comparadas para decidir 5v5 x 6v6 (infra/format_detect.py) e cabecalho da tabela.",
+    "columns": { "left": 270, "width": 290 },
+    "gap": { "top": 384, "height": 4 },
+    "probe": { "top": 392.5, "height": 2 },
+    "row": { "top": 398, "height": 3 },
+    "header": { "top": 105.5, "height": 2, "inside_x": 300 }
+  },
+  "formats": {
+    "6v6": {
+      "lineup": {
+        "vertical_buffer": 7,
+        "portrait": { "width": 37.5, "height": 37.5 },
+        "portrait_offset": 15.5,
+        "slots": [
+          { "name": "ally1.png", "top": 122.5 },
+          { "name": "ally2.png", "top": 160 },
+          { "name": "ally3.png", "top": 197.5 },
+          { "name": "ally4.png", "top": 235 },
+          { "name": "ally5.png", "top": 272.5 },
+          { "name": "ally6.png", "top": 310 },
+          { "name": "enemy1.png", "top": 391 },
+          { "name": "enemy2.png", "top": 428.5 },
+          { "name": "enemy3.png", "top": 466 },
+          { "name": "enemy4.png", "top": 503.5 },
+          { "name": "enemy5.png", "top": 541 },
+          { "name": "enemy6.png", "top": 578.5 }
+        ],
+        "perks": [
+          { "name": "0perk", "left": 268 },
+          { "name": "1perk", "left": 257 },
+          { "name": "bug", "left": 252.5 },
+          { "name": "2perk", "left": 240 }
+        ]
+      },
+      "player_hero": {
+        "name_region": { "left": 749, "top": 242, "width": 130, "height": 32 }
+      }
+    }
+  },
   "map_region_anchors": {
     "2k": {
       "map_region": { "left": 2104, "top": 38, "width": 269, "height": 50 },

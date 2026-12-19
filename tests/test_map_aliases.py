@@ -45,3 +45,22 @@ def test_ocr_ptbr_resolve_para_canonico(ocr, canonical):
 def test_ocr_ingles_ainda_funciona():
     name, _score = map_detect.identify_map("NEON JUNCTION")
     assert name == "Neon Junction"
+
+
+@pytest.mark.parametrize(
+    ("ocr", "canonical"),
+    [
+        # Aatlis (v1.2.19): antes de entrar em MAPS_DATA, "AATLIS" virava Ilios
+        # com score 54.5 — acima do MIN_CONFIDENCE, ou seja, um mapa errado em
+        # vez de UNKNOWN. O nome é o mesmo em PT-BR.
+        ("AATLIS", "Aatlis"),
+        ("ATLIS", "Aatlis"),
+        ("COMPETITIVE | AATLIS", "Aatlis"),
+        # e o Ilios continua sendo o Ilios
+        ("ILIOS", "Ilios"),
+    ],
+)
+def test_ocr_aatlis_nao_vira_ilios(ocr, canonical):
+    name, score = map_detect.identify_map(ocr)
+    assert name == canonical
+    assert score >= map_detect.MIN_CONFIDENCE

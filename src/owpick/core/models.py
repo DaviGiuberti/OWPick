@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from typing import TYPE_CHECKING
 
 from owpick.core import heroes
+from owpick.core.team_format import FORMAT_5V5, TeamFormat
 
 if TYPE_CHECKING:
     from PIL.Image import Image
@@ -44,6 +45,7 @@ class MatchResult:
     hero: Hero | None
     score: float
     confident: bool = True  # preparado p/ limiar de confiança do lineup (tarefa 4.1)
+    hidden: bool = False  # o jogo ainda mostra a silhueta "?" (herói não revelado)
 
 
 @dataclass
@@ -99,12 +101,16 @@ class CaptureResult:
 
     portraits: {variação_de_perk: {nome_do_slot(ex.: "ally1.png"): recorte}}
     bans:      {"ban1.png"..: recorte exato do slot de ban}
+    team_format:    5v5 ou 6v6, detectado na captura (define a role de cada slot)
+    portrait_scale: tamanho do retrato em relação ao do 5v5 (o do 6v6 é menor)
     """
 
     full: Image
     resolution: tuple[int, int]
     portraits: dict[str, dict[str, Image]] = field(default_factory=dict)
     bans: dict[str, Image] = field(default_factory=dict)
+    team_format: TeamFormat = FORMAT_5V5
+    portrait_scale: float = 1.0
 
     @property
     def width(self) -> int:

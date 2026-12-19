@@ -19,20 +19,25 @@ já existente (os três heróis das fixtures leem com fuzzy score 100).
 
 from __future__ import annotations
 
+import os
 import re
 import unicodedata
 from collections.abc import Callable
+from functools import lru_cache
 
 import cv2
 import numpy as np
 from PIL import ImageOps
 from PIL.Image import Image, fromarray
+from PIL.Image import open as open_image
 from rapidfuzz import fuzz, process
 
 from owpick.core import resolution
 from owpick.core.heroes import HERO_NAME_PUNCTUATION, get_all_heroes
 from owpick.core.models import Hero
-from owpick.infra import datasource, map_detect, ocr_backends
+from owpick.core.team_format import FORMAT_5V5, TeamFormat
+from owpick.infra import datasource, format_detect, map_detect, ocr_backends
+from owpick.infra.resources import resource_path
 from owpick.log import get_logger
 
 log = get_logger("player_hero")
@@ -78,6 +83,22 @@ _LOCAL_CONTRAST_UPSCALE = 3
 _QUIET_ZONE_PX = 25
 
 
+# Caso especial dos nomes de TRÊS letras (v1.2.20). Neles cada letra errada custa
+# um terço do score, e o OCR falhava em parte das resoluções (D.Va e Mei). Como a
+# scoreboard escreve o nome sempre na mesma fonte, tamanho e cor, esses três são
+# reconhecidos pela IMAGEM do nome, antes do OCR. Os modelos estão na escala 2K e
+# têm 12 px vazios de cada lado: é o que impede um PEDAÇO de nome maior de casar
+# ("RRA" de SIERRA e "ANR" de ANRAN se parecem com ANA).
+SHORT_NAMES_DIR = os.path.join("assets", "heroes", "nomes")
+SHORT_NAME_FILES = {"D.Va": "DVa.png", "Mei": "Mei.png", "Ana": "Ana.png"}
+_SHORT_NAME_BASE_WIDTH = 2560  # largura da captura em que os modelos foram tirados
+
+# Correlação mínima (TM_CCOEFF_NORMED). Calibração, de 720p a 4K: o nome certo marca
+# de 0.914 para cima; os outros nomes em captura real, no máximo 0.794 (Sierra
+# contra Ana); o pior nome montado com letras reais, 0.831 (Anran contra Ana).
+SHORT_NAME_MIN_SCORE = 0.87
+
+
 def _strip_upper(s: str) -> str:
     """Maiúsculas, sem acentos (NFKD) e sem pontuação — para o fuzzy match.
 
@@ -116,15 +137,21 @@ def _strip_upper(s: str) -> str:
     return " ".join(token for token in s.upper().split() if _ALNUM.search(token))
 
 
-def name_region(full_w: int, full_h: int, layout: dict | None = None) -> tuple[int, int, int, int]:
+def name_region(
+    full_w: int, full_h: int, layout: dict | None = None, fmt: TeamFormat = FORMAT_5V5
+) -> tuple[int, int, int, int]:
     """Caixa de recorte (l, t, r, b) do nome do herói para a resolução atual.
 
     Escala linear a partir da base do layout via resolution.scale_and_clamp — o
     mesmo mecanismo usado pelos recortes de retratos/bans em capture.crop_capture.
+    No 6v6 a tabela é mais estreita e o painel do herói fica mais à esquerda, então
+    o formato pode trazer a sua própria região.
     """
     if layout is None:
         layout = datasource.load_layout()
-    region = layout.get("player_hero", {}).get("name_region", _FALLBACK_NAME_REGION)
+    base_section = layout.get("player_hero", {})
+    section = layout.get("formats", {}).get(fmt.name, {}).get("player_hero", base_section)
+    region = section.get("name_region", _FALLBACK_NAME_REGION)
     base = layout.get("base_resolution", {})
     base_w = base.get("width", 1280)
     base_h = base.get("height", 720)
@@ -218,15 +245,50 @@ def identify_hero(ocr_text: str) -> tuple[str, float]:
     return matched, float(best_score)
 
 
+@lru_cache(maxsize=1)
+def _short_name_templates() -> dict[str, np.ndarray]:
+    """{nome canônico: modelo em cinza, escala 2K}. Arquivo ausente: só o OCR."""
+    templates = {}
+    for name, filename in SHORT_NAME_FILES.items():
+        try:
+            with open_image(resource_path(os.path.join(SHORT_NAMES_DIR, filename))) as img:
+                templates[name] = np.asarray(img.convert("L"))
+        except OSError:
+            log.warning("modelo do nome %s não encontrado; seguindo só com o OCR", name)
+    return templates
+
+
+def match_short_name(full_img: Image, region: tuple[int, int, int, int]) -> tuple[str, float]:
+    """(nome, correlação) do nome de três letras que melhor casa; "" abaixo do limiar."""
+    crop = np.asarray(full_img.crop(region).convert("L"))
+    scale = full_img.width / _SHORT_NAME_BASE_WIDTH
+    interpolation = cv2.INTER_AREA if scale < 1 else cv2.INTER_CUBIC
+    best_name, best_score = "", 0.0
+    for name, template in _short_name_templates().items():
+        height, width = (round(side * scale) for side in template.shape)
+        if height > crop.shape[0] or width > crop.shape[1] or min(height, width) < 1:
+            continue
+        resized = cv2.resize(template, (width, height), interpolation=interpolation)
+        score = float(cv2.matchTemplate(crop, resized, cv2.TM_CCOEFF_NORMED).max())
+        if score > best_score:
+            best_name, best_score = name, score
+    log.debug("nome curto: melhor='%s' (%.3f)", best_name, best_score)
+    return (best_name if best_score >= SHORT_NAME_MIN_SCORE else "", best_score)
+
+
 def read_hero_name(full_img: Image) -> tuple[str, float]:
     """(nome_canônico, score) do herói lido na scoreboard — "" se nenhum passou.
 
-    Percorre _OCR_RECIPES em ordem e PARA na primeira tentativa cujo nome atinja
+    D.Va, Mei e Ana são tentados primeiro pela imagem do nome (match_short_name);
+    se um deles casar, o OCR nem roda. Para os demais, percorre _OCR_RECIPES em ordem e PARA na primeira tentativa cujo nome atinja
     o limiar daquela tentativa. Cada tentativa reusa o mesmo recorte e o mesmo
     backend (map_detect.extract_text_from_image), trocando só o pré-processo e o
     psm — nada de OCR duplicado aqui.
     """
-    region = name_region(*full_img.size)
+    region = name_region(*full_img.size, fmt=format_detect.detect(full_img))
+    short_name, correlation = match_short_name(full_img, region)
+    if short_name:
+        return short_name, 100.0 * correlation
     for recipe, preprocess, psm, threshold in _OCR_RECIPES:
         ocr_text = map_detect.extract_text_from_image(
             full_img, region, preprocess=preprocess, psm=psm

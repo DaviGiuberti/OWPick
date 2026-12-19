@@ -13,8 +13,10 @@ Matrizes — pesquisa da v1.2.19 (DOCUMENTACAO.md, "Tabela do Hudson"):
 - **counters** contra os outros 54 heróis: counter rating do counterwatch.gg na
   Season 6 (16.746 partidas), convertido com os limiares calibrados na D.Mon
   (|r| < 3.0 -> 0, < 11.5 -> ±1, >= 11.5 -> ±2) e espelhado (antissimétrico).
-  Nenhum guia teve 2 fontes independentes contra o rating, então nenhum ajuste.
-  A diagonal vale 0, como na maior parte da planilha;
+  Nenhum guia teve 2 fontes independentes contra o rating. O único ajuste é a
+  **Domina**: rating +2.6, abaixo do limiar, mas +1 por decisão do autor (ela
+  leva vantagem sobre o Hudson). A diagonal vale 0, como na maior parte da
+  planilha;
 - **sinergias** só contra Tanks e Suportes: dado de dupla do counterwatch (2
   pontos) e guias (1 ponto); sem evidência, a média dos DPS de perfil mais
   próximo (Venture, Shion, Genji, Reaper, Vendetta), arredondada para o neutro.
@@ -184,6 +186,8 @@ def test_counters_completos_antissimetricos_e_na_escala():
         ("Junkrat", 1),
         ("Kiriko", 1),
         ("Reinhardt", 1),  # rating +3.0, exatamente no limiar
+        # Rating +2.6 (abaixo do limiar, daria 0): +1 por decisão do autor.
+        ("Domina", 1),
         # Abaixo do limiar. Cassidy e Doomfist (games.gg) e Zenyatta, Ana e
         # Widowmaker (dexerto) têm uma fonte só: não movem o valor.
         ("Anran", 0),
@@ -326,7 +330,7 @@ def test_dupla_do_hudson_vale_a_do_genji(tank, parceiro):
 # ---------------------------------------------------------------------------
 # Stats
 # ---------------------------------------------------------------------------
-def test_stats_nos_30_mapas_como_dps():
+def test_stats_em_todos_os_mapas_como_dps():
     df = _repo_stats()
     meus = df[df["hero"] == HERO]
     assert len(meus) == len(heroes.get_map_names())
