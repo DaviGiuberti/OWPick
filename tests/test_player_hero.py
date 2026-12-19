@@ -203,8 +203,10 @@ def test_preprocesso_padrao_sozinho_nao_le_o_nome_da_fixture_2k():
     assert player_hero.identify_hero(texto)[1] < player_hero.MIN_CONFIDENCE
 
 
-def test_contraste_local_le_o_nome_curto():
-    """O recipe alternativo lê "MEI" no recorte em que o padrão falha."""
+def test_contraste_local_le_o_nome_curto(monkeypatch):
+    """O recipe alternativo lê "MEI" no recorte em que o padrão falha (sem o caso
+    especial dos nomes curtos, que desde a v1.2.20 responde antes do OCR)."""
+    monkeypatch.setattr(player_hero, "_short_name_templates", dict)
     with Image.open(FIXTURES_DIR / "2k" / "full2.jpg") as img:
         img.load()
     full = img.convert("RGB")
@@ -241,6 +243,92 @@ def test_contraste_local_produz_texto_preto_sobre_branco():
     # Fundo branco (a margem/quiet zone) e traço preto: maioria branca.
     assert binario.convert("L").getpixel((0, 0)) == 255
     assert 0 in cores
+
+
+# ---------------------------------------------------------------------------
+# Caso especial dos nomes de três letras (v1.2.20): D.Va, Mei e Ana
+# ---------------------------------------------------------------------------
+LARGURAS = [1280, 1366, 1600, 1920, 2560, 3840]
+NOMES_CURTOS = [
+    ("720p/full4.jpeg", "D.Va"),
+    ("1080p/full2.jpeg", "D.Va"),
+    ("1080p/full3.png", "D.Va"),
+    ("2k/full4.png", "D.Va"),  # 6v6
+    ("2k/full2.jpg", "Mei"),
+]
+NOMES_LONGOS = [
+    "720p/full1.png",  # Sierra: "RRA" se parece com ANA
+    "720p/full2.png",  # Mizuki
+    "720p/full3.png",  # Hanzo
+    "1080p/full1.png",  # Reaper
+    "2k/full1.png",  # Hanzo
+    "2k/full3.png",  # Orisa (6v6)
+]
+
+
+def _abre(nome: str, largura: int) -> Image.Image:
+    with Image.open(FIXTURES_DIR / nome) as img:
+        full = img.convert("RGB")
+    if largura == full.width:
+        return full
+    return full.resize((largura, round(largura * 9 / 16)), Image.Resampling.LANCZOS)
+
+
+def _sem_ocr(*_args, **_kwargs):
+    raise AssertionError("o OCR não deveria rodar")
+
+
+@pytest.mark.parametrize("largura", LARGURAS)
+@pytest.mark.parametrize("nome,heroi", NOMES_CURTOS)
+def test_nome_curto_em_todas_as_resolucoes_sem_ocr(nome, heroi, largura, monkeypatch):
+    monkeypatch.setattr(player_hero.map_detect, "extract_text_from_image", _sem_ocr)
+    hero = player_hero.detect(_abre(nome, largura))
+    assert hero is not None and hero.name == heroi
+
+
+@pytest.mark.parametrize("largura", LARGURAS)
+@pytest.mark.parametrize("base", ["2k/full1.png", "2k/full3.png"])  # 5v5 e 6v6
+def test_ana_montada(base, largura, monkeypatch):
+    """Não há captura real de Ana: cola o nome montado (letras do "HANZO" real)
+    sobre o nome de uma captura 2K e reescala a tela inteira."""
+    monkeypatch.setattr(player_hero.map_detect, "extract_text_from_image", _sem_ocr)
+    full = _abre(base, 2560)
+    fmt = player_hero.format_detect.detect(full)
+    left, top, right, bottom = player_hero.name_region(*full.size, fmt=fmt)
+    full.paste((14, 18, 32), (left, top, right, bottom))
+    modelo = Image.fromarray(player_hero._short_name_templates()["Ana"]).convert("RGB")
+    full.paste(modelo, (left + 2, top + 7))
+    if largura != 2560:
+        full = full.resize((largura, round(largura * 9 / 16)), Image.Resampling.LANCZOS)
+    hero = player_hero.detect(full)
+    assert hero is not None and (hero.name, hero.role) == ("Ana", "SUP")
+
+
+@pytest.mark.parametrize("largura", LARGURAS)
+@pytest.mark.parametrize("nome", NOMES_LONGOS)
+def test_nome_longo_nao_vira_nome_curto(nome, largura):
+    full = _abre(nome, largura)
+    regiao = player_hero.name_region(*full.size, fmt=player_hero.format_detect.detect(full))
+    assert player_hero.match_short_name(full, regiao)[0] == ""
+
+
+@pytest.mark.parametrize("largura", LARGURAS)
+@pytest.mark.parametrize("nome", ["anran", "domina", "hazard"])
+def test_nomes_parecidos_com_ana_montados(nome, largura):
+    """Os mais parecidos com ANA, montados com letras reais da scoreboard."""
+    with Image.open(FIXTURES_DIR / "nomes" / f"{nome}_montado.png") as img:
+        recorte = img.convert("RGB")
+    tela = Image.new("RGB", (2560, 1440), (18, 18, 18))
+    tela.paste(recorte, (1578, 476))
+    if largura != 2560:
+        tela = tela.resize((largura, round(largura * 9 / 16)), Image.Resampling.LANCZOS)
+    assert player_hero.match_short_name(tela, player_hero.name_region(*tela.size))[0] == ""
+
+
+def test_sem_os_modelos_o_ocr_continua_valendo(monkeypatch):
+    monkeypatch.setattr(player_hero, "_short_name_templates", dict)
+    hero = player_hero.detect(_abre("1080p/full2.jpeg", 1920))
+    assert hero is not None and hero.name == "D.Va"
 
 
 def test_pontuacao_nao_penaliza_nenhum_nome_canonico():
